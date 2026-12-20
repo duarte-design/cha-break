@@ -202,6 +202,13 @@ function lessonPrompt(t, n){
 ${profileLine()}
 Course "${tr.name}". Goal: ${tr.goal || 'competence'}. Starting level: ${tr.level || 'unknown'}. ${langRule(lang)}
 Write chapter ${n} of ${tr.stops.length}: "${st.title}"${st.objective ? ` (objective: ${st.objective})` : ''}.
+${st.ep ? `This chapter follows ${tr.series || 'the podcast'}, Episode ${st.ep}: "${st.full || st.title}".${st.desc ? ` Episode notes: ${String(st.desc).slice(0,600)}` : ''}
+- Teach exactly this episode's grammar point, nothing else, so the chapter pairs with listening to it. Don't preview later episodes.
+- The learner is intermediate and already knows everything the series taught before Episode ${st.ep} (N5 particles, masu forms, adjectives, basic verbs). No beginner review, no re-teaching of basics; use them freely in examples.
+- Show the pattern as a formula first (e.g. "verb て-form + います"), then how it's built for each verb group if relevant, then when a native uses it and how it differs from the closest pattern the learner already knows.
+- Every Japanese sentence in kanji with kana, plus romaji and English, polite form first, then the casual version where natural.
+- Don't claim to quote or summarise the episode itself; you haven't heard it.
+- "deeper": a shadowing task for the episode: listen, pause after each example, repeat aloud, then make 3 sentences of your own about your family or work.` : ''}
 Before: ${prev}. ${next ? `Next: ${next.title} (don't teach it yet).` : 'Final chapter: synthesise the course.'}
 ${weak.length ? `Weave in brief retrieval of: ${weak.join(' | ')}` : ''}
 ${notes.length ? `Learner notes: ${notes.join(' | ')}` : ''}
@@ -537,7 +544,7 @@ function renderLesson(id, mode){
  cur = L || null; curId = id;
  if (!L){
   const can = tr.kind === 'generated' || true;
-  $('#vLesson').innerHTML = top + `<p class="kick" style="margin-top:14px">${esc(tr.name)} · chapter ${n} of ${tr.stops.length}</p><h1>${esc(stop.title)}</h1>${stop.objective?`<p style="font:19px/1.5 var(--serif)">${esc(stop.objective)}</p>`:''}
+  $('#vLesson').innerHTML = top + `<p class="kick" style="margin-top:14px">${esc(tr.name)} · chapter ${n} of ${tr.stops.length}</p><h1>${esc(stop.title)}</h1>${stop.objective?`<p style="font:19px/1.5 var(--serif)">${esc(stop.objective)}</p>`:''}${epLink(tr, n)}
   <div class="card" id="genBox">${busy.has(id) ? thinking('Dona Marocas is writing this chapter… (30 to 60 seconds)') : `<p>Not written yet. Dona Marocas can write it now, shaped by what you found hard so far.</p><button type="button" class="btn lamp wide" data-gen="${esc(id)}">Write it now</button>`}</div>${pn}`;
   if (tr.kind === 'generated' && !busy.has(id) && !genFailed.has(id) && can) writeNow(id);
   return;
@@ -555,6 +562,7 @@ function renderLesson(id, mode){
  $('#vLesson').innerHTML = top + `<div class="prog"><i id="pbar"></i></div>
  <p class="kick">${esc(tr.name)} · chapter ${n} of ${tr.stops.length} · ${+L.minutes||6} min${isDone(id)?' · done':''}</p><h1>${esc(L.title)}</h1>
  ${L.stand?`<p style="font:italic 19px/1.5 var(--serif);color:var(--ink2)">${esc(L.stand)}</p>`:''}
+ ${epLink(tr, n)}
  <div class="btns" style="margin:4px 0 18px"><button type="button" class="chip" data-listen>▶ Listen</button><span class="small" style="align-self:center">Tap any paragraph to have it explained differently.</span></div>
  ${L.pre ? `<div class="card soft">${mcq(L.pre,'pre','Before you read: take a guess')}<p class="small" style="margin:0">Guessing first, even wrongly, makes the answer stick better.</p></div>` : ''}
  <div class="lesson" id="lbody">${body}</div><span id="paraHint" hidden>Press Enter to explain this differently or ask about it</span>
@@ -572,6 +580,8 @@ function renderLesson(id, mode){
  if (session.on && session.lesson === id) session.inLesson = true;
 }
 const genFailed = new Set();
+function epLink(tr, n){ const st = (tr.stops||[]).find(s => s.n === n); if (!st || !st.ep) return ''; const u = safeUrl(st.url);
+ return `<div class="card soft eplink"><span class="grow"><span class="small">${esc(tr.series || 'Podcast')} · Episode ${esc(st.ep)}</span><br><b>${esc(st.title)}</b></span>${u ? `<a class="btn sm lamp" href="${esc(u)}" target="_blank" rel="noopener">Listen on Spotify</a>` : ''}</div>`; }
 async function writeNow(id){
  const box = $('#genBox'); if (box) box.innerHTML = thinking('Dona Marocas is writing this chapter… (30 to 60 seconds)');
  const [t,n] = splitId(id); const L = await genLesson(t, n); if (L) genFailed.delete(id); else genFailed.add(id);

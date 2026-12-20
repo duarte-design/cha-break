@@ -269,3 +269,4 @@ body.playing .toast{bottom:calc(140px + env(safe-area-inset-bottom))}
  body.playing .toast{bottom:100px}
  .rate4{bottom:16px}
 }
+.eplink{display:flex;align-items:center;gap:12px;margin:0 0 16px}
