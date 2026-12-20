@@ -8,9 +8,11 @@ const stars = (r) => `<span class="stars" aria-hidden="true"><span style="width:
 export function layout(ctx, { path, title, description, body, jsonld = [], ogType = 'website', canonical = true, bodyClass = '', noindex = false, searchMeta = '' }) {
   const { cfg, cats } = ctx;
   const brand = cfg.brand.name;
-  const r = (to) => rel(path, to);
+  const abs404 = path === '404.html' && cfg.siteUrl;
+  const r = (to) => (abs404 ? `${cfg.siteUrl}/${to}` : rel(path, to));
   const url = `${cfg.siteUrl}/${path}`.replace(/index\.html$/, '');
-  const fullTitle = title.includes(brand) ? title : `${title} | ${brand}`;
+  const withBrand = `${title} | ${brand}`;
+  const fullTitle = title.includes(brand) || withBrand.length > 62 ? title : withBrand;
   const nav = cfg.nav.map((s) => cats.find((c) => c.slug === s)).filter(Boolean);
   const ld = jsonld.length ? `<script type="application/ld+json">${JSON.stringify(jsonld.length === 1 ? jsonld[0] : jsonld).replace(/</g, '\\u003c')}</script>` : '';
   const analytics = cfg.analytics?.goatcounter ? `<script data-goatcounter="https://${esc(cfg.analytics.goatcounter)}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`
@@ -19,7 +21,7 @@ export function layout(ctx, { path, title, description, body, jsonld = [], ogTyp
 <html lang="${esc(cfg.lang)}">
 <head>
 <meta charset="utf-8">
-${path === '404.html' && cfg.siteUrl ? `<base href="${esc(cfg.siteUrl)}/">` : ''}
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 ${searchMeta ? `<meta name="claude:search" content="${esc(searchMeta)}">` : ''}
@@ -31,13 +33,13 @@ ${canonical && cfg.siteUrl ? `<link rel="canonical" href="${esc(url)}">` : ''}
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:site_name" content="${esc(brand)}">
 <meta property="og:locale" content="pt_BR">
-${cfg.siteUrl ? `<meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${esc(cfg.siteUrl)}/assets/og.png">` : ''}
+${cfg.siteUrl ? `<meta property="og:url" content="${esc(url)}">${ctx.hasOg ? `<meta property="og:image" content="${esc(cfg.siteUrl)}/assets/og.png">` : ''}` : ''}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1740b8">
+<meta name="theme-color" content="#F1F3EC" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0E1311" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${r('assets/favicon.svg')}" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="${esc(brand)}" href="${r('feed.xml')}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,500..900;1,500..900&family=Chivo:ital,wght@0,400..800;1,400..800&family=Sofia+Sans+Condensed:wght@500..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${r('assets/site.css')}">
 ${ld}
 </head>
@@ -45,13 +47,14 @@ ${ld}
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <div class="top-in">
-    <a class="logo" href="${r('')}" aria-label="${esc(brand)}, página inicial">${logoMark()}<span>${esc(brand)}</span></a>
-    <form class="top-search" action="${r('busca/')}" role="search"><label class="vh" for="q-top">Buscar guias</label><input id="q-top" name="q" type="search" placeholder="Buscar: air fryer, cadeirinha…" autocomplete="off"><button type="submit" aria-label="Buscar">${searchIcon()}</button></form>
+    <a class="logo" href="${r('')}" aria-label="${esc(brand)}, página inicial">${logoMark()}${wordmark(brand)}</a>
+    <form class="top-search" action="${r('busca/')}" role="search" aria-label="Busca no cabeçalho"><label class="vh" for="q-top">Buscar guias</label><input id="q-top" name="q" type="search" placeholder="Buscar: air fryer, cadeirinha…" autocomplete="off"><button type="submit" aria-label="Buscar">${searchIcon()}</button></form>
   </div>
   <nav class="nav" aria-label="Categorias"><div class="nav-in">
+    <a class="nav-busca" href="${r('busca/')}">Buscar</a>
     ${nav.map((c) => `<a href="${r(`categoria/${c.slug}/`)}">${esc(c.name)}</a>`).join('')}
     <a href="${r('ofertas/')}">Ofertas</a>
-    <a href="${r('bancada/')}">Bancada da ${esc(cfg.brand.founder)}</a>
+    <a href="${r('bancada/')}">Bancada de testes</a>
   </div></nav>
 </header>
 <main id="conteudo" tabindex="-1">
@@ -64,23 +67,31 @@ ${analytics}
 </html>`;
 }
 
-export const logoMark = () => `<svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" class="m1"/><path d="M8 15h24" class="m2" stroke-width="3" stroke-linecap="round"/><path d="M11 15v6M15 15v8M19 15v6M23 15v8M27 15v6" class="m2" stroke-width="2.4" stroke-linecap="round"/><path d="M13 29l4.5 4L28 24" class="m3" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+// Logo symbol: a pocket comb seen flat. Coarse teeth in ink on the left, fine teeth in zarcão on
+// the right: the fine side is the brand. Classes m1 spine, guards and coarse teeth, m3 fine teeth.
+export const logoMark = () => `<svg class="mark" viewBox="0 0 54 40" aria-hidden="true" focusable="false"><path class="m1" d="M0 3a3 3 0 0 1 3-3h48a3 3 0 0 1 3 3v8H0zM0 11h5v29H0zM8.5 11h4v27h-4zM16 11h4v27h-4zM23.5 11h4v27h-4zM51 11h3v29h-3z"/><path class="m3" d="M31 11h1.6v27H31zM34.3 11h1.6v27h-1.6zM37.6 11h1.6v27h-1.6zM40.9 11h1.6v27h-1.6zM44.2 11h1.6v27h-1.6zM47.5 11h1.6v27h-1.6z"/></svg>`;
+// Wordmark: the first word heavy, the last one light and italic ("Pente" thick, "Fino" fine).
+export const wordmark = (brand) => {
+  const words = String(brand).trim().split(/\s+/);
+  const last = words.length > 1 ? words.pop() : '';
+  return `<span class="wm"><b>${esc(words.join(' '))}</b>${last ? ` <i>${esc(last)}</i>` : ''}</span>`;
+};
 const searchIcon = () => `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
 
 function footer(ctx, path) {
   const { cfg, cats } = ctx;
-  const r = (to) => rel(path, to);
+  const r = (to) => (path === '404.html' && cfg.siteUrl ? `${cfg.siteUrl}/${to}` : rel(path, to));
   const s = cfg.social || {};
   const socials = [['whatsappChannel', 'Canal no WhatsApp'], ['instagram', 'Instagram'], ['telegram', 'Telegram'], ['tiktok', 'TikTok'], ['pinterest', 'Pinterest'], ['youtube', 'YouTube']]
     .filter(([k]) => s[k]).map(([k, l]) => `<a href="${esc(s[k])}" rel="noopener" target="_blank">${l}</a>`).join('');
   return `<footer class="foot">
   <div class="foot-in">
     <div class="foot-brand">
-      <a class="logo" href="${r('')}">${logoMark()}<span>${esc(cfg.brand.name)}</span></a>
-      <p>${esc(cfg.brand.tagline)}. Feito em ${esc(cfg.brand.city)} por ${esc(cfg.brand.founder)}, com ajuda de agentes de IA que leem tudo antes da gente.</p>
+      <a class="logo" href="${r('')}">${logoMark()}${wordmark(cfg.brand.name)}</a>
+      <p>${esc(cfg.brand.tagline)}. Método publicado, fontes citadas, revisão contínua.</p>
       ${newsletterForm(ctx, 'foot', path)}
     </div>
-    <nav aria-label="Categorias"><h2>Guias</h2>${cats.map((c) => `<a href="${r(`categoria/${c.slug}/`)}">${esc(c.name)}</a>`).join('')}<a href="${r('ofertas/')}">Ofertas da semana</a></nav>
+    <nav aria-label="Guias"><h2>Guias</h2>${cats.map((c) => `<a href="${r(`categoria/${c.slug}/`)}">${esc(c.name)}</a>`).join('')}<a href="${r('ofertas/')}">Ofertas da semana</a></nav>
     <nav aria-label="Sobre"><h2>${esc(cfg.brand.name)}</h2>
       <a href="${r('sobre/')}">Quem somos</a><a href="${r('como-avaliamos/')}">Como avaliamos</a><a href="${r('bancada/')}">Bancada de testes</a>
       <a href="${r('como-ganhamos-dinheiro/')}">Como ganhamos dinheiro</a><a href="${r('uso-de-ia/')}">Uso de IA</a>
@@ -109,10 +120,24 @@ export function newsletterForm(ctx, id, from = '') {
 }
 
 // ---------- shared pieces ----------
+// Portuguese contraction before a store name: "na Amazon", "no Mercado Livre", "nas Casas Bahia".
+const STORE_PREP = { mercadolivre: 'no', kabum: 'no', carrefour: 'no', pontofrio: 'no', casasbahia: 'nas', americanas: 'nas', drogariaspacheco: 'nas' };
+const storePrep = (store) => STORE_PREP[store] || 'na';
+
+// The Carimbo: the status stamp. It is decorative, so the same status is always written out in
+// plain text next to it. Only two states exist: "Analisado" and "Testado".
+const stamp = (g) => {
+  const t = g.status === 'testado';
+  return `<span class="stamp ${t ? 'stamp-t' : 'stamp-a'}" aria-hidden="true"><b>${t ? 'Testado' : 'Analisado'}</b><small>${t ? 'na bancada' : 'sem teste prático'}</small></span>`;
+};
+
 function buyButtons(pick, ctx, { primaryOnly = false } = {}) {
   const offers = pick.offers || [];
   if (!offers.length) return `<p class="muted small">Sem loja verificada no momento.</p>`;
-  const btn = (o, i) => `<a class="${i === 0 ? 'btn btn-buy' : 'btn btn-alt'}" href="${esc(affiliateUrl(o, ctx.cfg))}" rel="sponsored nofollow noopener" target="_blank" data-store="${esc(o.store)}" data-pick="${esc(pick.id)}">${i === 0 ? 'Ver preço na ' : ''}${esc(storeLabel(o.store, ctx.cfg))}</a>`;
+  const btn = (o, i) => {
+    const where = `${storePrep(o.store)} ${storeLabel(o.store, ctx.cfg)}`;
+    return `<a class="${i === 0 ? 'btn btn-buy' : 'btn btn-alt'}" href="${esc(affiliateUrl(o, ctx.cfg))}" rel="sponsored nofollow noopener" target="_blank" data-store="${esc(o.store)}" data-pick="${esc(pick.id)}" aria-label="Ver ${esc(where)}: ${esc(pick.name)} (abre em nova aba)">Ver ${esc(where)}</a>`;
+  };
   return `<div class="buy">${(primaryOnly ? offers.slice(0, 2) : offers).map(btn).join('')}</div>`;
 }
 
@@ -138,18 +163,16 @@ function pickCard(pick, g, ctx) {
     <p class="pc-sum">${inline(pick.summary)}</p>
     ${consensusLine(pick, ctx)}
     ${priceLine(pick, ctx)}
-    ${pick.melissa?.tested ? `<p class="tested-mini">Testado em casa pela ${esc(ctx.cfg.brand.founder)}</p>` : ''}
+    ${pick.melissa?.tested ? `<p class="tested-mini">Testado pela nossa equipe</p>` : ''}
     ${buyButtons(pick, ctx, { primaryOnly: true })}
   </article>`;
 }
 
 function statusBadge(g, ctx) {
   const n = ctx.cfg.brand.founder;
-  if (g.status === 'testado') return `<p class="status status-t">${checkIcon()}<span><strong>Testado em casa pela ${esc(n)}</strong> e cruzado com ${g.reviewsAnalyzed ? `${fmtInt(g.reviewsAnalyzed, ctx.cfg)} avaliações de clientes e ` : ''}${g.sourcesCount || g.sources.length} fontes.</span></p>`;
-  return `<p class="status">${scanIcon()}<span><strong>Analisado:</strong> ${g.reviewsAnalyzed ? `${fmtInt(g.reviewsAnalyzed, ctx.cfg)} avaliações de clientes e ` : ''}${g.sourcesCount || g.sources.length} fontes, entre testes de laboratório e análises publicadas. <a href="${rel(g.slug + '/', 'bancada/')}">Ainda não testado em casa</a>.</span></p>`;
+  if (g.status === 'testado') return `<p class="status status-t">${stamp(g)}<span><strong>Testado pela nossa equipe</strong> e cruzado com ${g.reviewsAnalyzed ? `${fmtInt(g.reviewsAnalyzed, ctx.cfg)} avaliações de clientes e ` : ''}${g.sourcesCount || g.sources.length} fontes.</span></p>`;
+  return `<p class="status">${stamp(g)}<span><strong>Analisado:</strong> ${g.reviewsAnalyzed ? `${fmtInt(g.reviewsAnalyzed, ctx.cfg)} avaliações de clientes e ` : ''}${g.sourcesCount || g.sources.length} fontes, entre testes de laboratório e análises publicadas. <a href="${rel(g.slug + '/', 'bancada/')}">Ainda sem teste prático</a>.</span></p>`;
 }
-const checkIcon = () => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" class="b-bg"/><path d="M7 12.5l3.2 3L17 8.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const scanIcon = () => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" class="b-bg"/><path d="M7 9h10M7 12h10M7 15h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
 
 // ---------- guide page ----------
 export function guidePage(g, ctx) {
@@ -180,15 +203,15 @@ export function guidePage(g, ctx) {
         <nav class="crumbs" aria-label="Você está em"><a href="${r('')}">Início</a><span aria-hidden="true">/</span><a href="${r(`categoria/${cat.slug}/`)}">${esc(cat.name)}</a></nav>
         <h1>${esc(g.title)}</h1>
         <p class="dek">${inline(g.dek)}</p>
-        <p class="byline">Por <a href="${r('sobre/')}">${tested ? esc(founder) + ' e equipe ' + esc(cfg.brand.name) : 'Equipe ' + esc(cfg.brand.name)}</a> <span aria-hidden="true">·</span> Atualizado em <time datetime="${g.updated}">${fmtDate(g.updated, cfg)}</time> <span aria-hidden="true">·</span> ${g.readingMinutes || 8} min de leitura</p>
-        ${statusBadge(g, ctx)}
+        <p class="byline">Por <a href="${r('sobre/')}">Equipe ${esc(cfg.brand.name)}</a> <span aria-hidden="true">·</span> Atualizado em <time datetime="${g.updated}">${fmtDate(g.updated, cfg)}</time> <span aria-hidden="true">·</span> ${g.readingMinutes || 8} min de leitura</p>
       </div>
-      <div class="g-art">${art(key, { label: g.title })}</div>
+      <div class="g-fig">${art(key, { label: g.title })}</div>
+      ${statusBadge(g, ctx)}
     </div>
   </header>
   <p class="disclosure"><span>Quando você compra por links nesta página, podemos ganhar uma comissão. Isso nunca muda o que recomendamos.</span> <a href="${r('como-ganhamos-dinheiro/')}">Como ganhamos dinheiro</a></p>
 
-  <section class="picks" aria-label="Nossas escolhas"><div class="picks-in">${picks.map((p) => pickCard(p, g, ctx)).join('')}</div></section>
+  <section class="picks" aria-labelledby="quadro"><div class="picks-in"><h2 class="picks-h" id="quadro">Quadro de indicações</h2><div class="picks-list">${picks.map((p) => pickCard(p, g, ctx)).join('')}</div></div></section>
 
   <div class="g-body">
     <aside class="toc" aria-label="Nesta página"><details open><summary>Nesta página</summary><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></details></aside>
@@ -211,8 +234,8 @@ export function guidePage(g, ctx) {
         <ol class="sources">${(g.sources || []).map((s) => `<li><a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.label)}</a>${s.asOf ? ` <span class="muted">(consultado em ${fmtShortDate(s.asOf, cfg)})</span>` : ''}</li>`).join('')}</ol>
       </section>
       <section class="g-end">
-        <p><strong>Achou um erro ou um preço desatualizado?</strong> <a href="${r('contato/')}">Conta pra gente</a>. Corrigimos e registramos a mudança aqui.</p>
-        ${(g.changelog || []).length ? `<h3>Histórico deste guia</h3><ul class="log">${g.changelog.map((c) => `<li><time datetime="${c.date}">${fmtShortDate(c.date, cfg)}</time> ${inline(c.note)}</li>`).join('')}</ul>` : `<p class="muted small">Publicado em ${fmtDate(g.published, cfg)}.</p>`}
+        <p><strong>Achou um erro ou um preço desatualizado?</strong> <a href="${r('contato/')}">Fale com a redação</a>. Corrigimos e registramos a mudança aqui.</p>
+        ${(g.changelog || []).length ? `<h3>Livro de registro deste guia</h3><ul class="log">${g.changelog.map((c) => `<li><time datetime="${c.date}">${fmtShortDate(c.date, cfg)}</time> ${inline(c.note)}</li>`).join('')}</ul>` : `<p class="muted small">Publicado em ${fmtDate(g.published, cfg)}.</p>`}
         ${newsletterForm(ctx, 'guide', path)}
       </section>
     </div>
@@ -233,8 +256,8 @@ function trustText(g, ctx) {
     `O ${esc(cfg.brand.name)} é independente: nenhuma marca paga para aparecer aqui e nenhuma vê o guia antes de você. Ganhamos uma comissão quando você compra por nossos links, e a regra da casa é simples: a comissão nunca decide uma escolha.`,
     `Para este guia, ${g.reviewsAnalyzed ? `consideramos ${fmtInt(g.reviewsAnalyzed, cfg)} avaliações de clientes em lojas brasileiras, ` : ''}lemos ${g.sourcesCount || g.sources.length} fontes, entre testes de laboratório, análises especializadas e o histórico de reclamações das marcas, e descartamos padrões típicos de avaliação comprada. Agentes de IA fazem a primeira leitura; as escolhas seguem o nosso <a href="${rel(g.slug + '/', 'como-avaliamos/')}">método público</a>.`,
     tested.length
-      ? `${esc(n)}, fundadora do ${esc(cfg.brand.name)} e mãe de duas crianças pequenas, testou em casa ${tested.map((p) => esc(p.name)).join(', ')}, na rotina real da família.`
-      : `${esc(n)}, fundadora do ${esc(cfg.brand.name)} e mãe de duas crianças pequenas, ainda não testou estes modelos em casa. Quando testar, você vai ver o selo "Testado em casa" e as fotos dela aqui. Acompanhe na <a href="${rel(g.slug + '/', 'bancada/')}">bancada de testes</a>.`,
+      ? `Nossa equipe testou na prática ${tested.map((p) => esc(p.name)).join(', ')}, com protocolo fixo e medições registradas.`
+      : `Este guia ainda não passou por teste prático da nossa equipe. Quando passar, ele recebe o carimbo "Testado" com medições e fotos. Acompanhe na <a href="${rel(g.slug + '/', 'bancada/')}">bancada de testes</a>.`,
   ];
   return parts.map((p) => `<p>${p}</p>`).join('');
 }
@@ -255,7 +278,7 @@ function pickDetail(p, g, ctx) {
       <p class="small"><strong>Para quem:</strong> ${inline(p.goodFor)}</p>
       ${buyButtons(p, ctx)}
     </div>
-    ${p.melissa?.tested ? `<aside class="mel"><p class="mel-h">${checkIcon()} Teste em casa da ${esc(founder)}${p.melissa.days ? `, ${p.melissa.days} dias de uso` : ''}</p>${P([p.melissa.verdict])}${p.melissa.score != null ? `<p class="mel-score">Nota da ${esc(founder)}: <strong>${fmtDec(p.melissa.score, 1, cfg)}</strong>/10</p>` : ''}${(p.melissa.photos || []).map((ph) => `<figure><img src="${esc(rel(g.slug + '/', ph.src))}" alt="${esc(ph.alt || '')}" loading="lazy"><figcaption>${esc(ph.caption || '')}</figcaption></figure>`).join('')}</aside>` : ''}
+    ${p.melissa?.tested ? `<aside class="mel"><p class="mel-h">Teste prático da equipe${p.melissa.days ? `, ${p.melissa.days} dias de uso` : ''}</p>${P([p.melissa.verdict])}${p.melissa.score != null ? `<p class="mel-score">Nota do teste: <strong>${fmtDec(p.melissa.score, 1, cfg)}</strong>/10</p>` : ''}${p.melissa.sourcing ? `<p class="mel-src">${p.melissa.sourcing === 'comprado' ? 'Produto comprado pela equipe' : `Produto ${esc(p.melissa.sourcing)}`}</p>` : ''}${(p.melissa.photos || []).map((ph) => `<figure><img src="${esc(rel(g.slug + '/', ph.src))}" alt="${esc(ph.alt || '')}" loading="lazy"><figcaption>${esc(ph.caption || '')}</figcaption></figure>`).join('')}</aside>` : ''}
     ${P(p.why)}
     <div class="pc2">
       <div><h3>O que gostamos</h3><ul class="pros">${p.pros.map((x) => `<li>${inline(x)}</li>`).join('')}</ul></div>
@@ -276,7 +299,7 @@ function comparison(picks, ctx) {
   const cols = keys.slice(0, 4);
   return `<section id="comparativo"><h2>Comparativo</h2>
   <div class="scroll"><table class="cmp stack"><thead><tr><th scope="col">Modelo</th><th scope="col">Clientes</th>${cfg.display?.showPriceRanges ? '<th scope="col">Preço</th>' : ''}${cols.map((k) => `<th scope="col">${esc(k)}</th>`).join('')}</tr></thead><tbody>
-  ${picks.map((p) => { const c = consensus(p, cfg); return `<tr><td><a href="#escolha-${esc(p.id)}"><strong>${esc(p.name)}</strong></a><br><span class="chip chip-${p.role} chip-s">${ROLE[p.role].label}</span></td><td>${c ? `${fmtDec(c.mean, 1, cfg)}${c.count ? ` <small>(${fmtInt(c.count, cfg)})</small>` : ''}` : '<span class="muted">sem dados</span>'}</td>${cfg.display?.showPriceRanges ? `<td>${p.price ? (p.price.min === p.price.max ? fmtMoney(p.price.min, cfg) : `${fmtMoney(p.price.min, cfg)} a ${fmtMoney(p.price.max, cfg)}`) : '<span class="muted">varia</span>'}</td>` : ''}${cols.map((k) => `<td>${esc(p.specs?.[k] || '')}</td>`).join('')}</tr>`; }).join('')}
+  ${picks.map((p) => { const c = consensus(p, cfg); return `<tr><td><a href="#escolha-${esc(p.id)}"><strong>${esc(p.name)}</strong></a><br><span class="chip chip-${p.role} chip-s">${ROLE[p.role].label}</span></td><td data-l="Clientes">${c ? `${fmtDec(c.mean, 1, cfg)}${c.count ? ` <small>(${fmtInt(c.count, cfg)})</small>` : ''}` : '<span class="muted">sem dados</span>'}</td>${cfg.display?.showPriceRanges ? `<td data-l="Preço">${p.price ? (p.price.min === p.price.max ? fmtMoney(p.price.min, cfg) : `${fmtMoney(p.price.min, cfg)} a ${fmtMoney(p.price.max, cfg)}`) : '<span class="muted">varia</span>'}</td>` : ''}${cols.map((k) => `<td data-l="${esc(k)}">${esc(p.specs?.[k] || '')}</td>`).join('')}</tr>`; }).join('')}
   </tbody></table></div></section>`;
 }
 
@@ -289,7 +312,7 @@ function guideJsonLd(g, ctx, picks, cat) {
     {
       '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.metaDescription,
       datePublished: g.published, dateModified: g.updated, inLanguage: 'pt-BR', mainEntityOfPage: url,
-      author: tested ? [{ '@type': 'Person', name: cfg.brand.founder }, org] : org, publisher: org,
+      author: org, publisher: org,
     },
     {
       '@context': 'https://schema.org', '@type': 'ItemList', name: g.title,
@@ -297,8 +320,8 @@ function guideJsonLd(g, ctx, picks, cat) {
         '@type': 'ListItem', position: i + 1, url: `${url}#escolha-${p.id}`,
         item: {
           '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: p.brand }, ...(p.model ? { model: p.model } : {}),
-          review: { '@type': 'Review', author: p.melissa?.tested ? { '@type': 'Person', name: cfg.brand.founder } : org, reviewBody: p.summary,
-            ...(p.melissa?.tested && p.melissa.score != null ? { reviewRating: { '@type': 'Rating', ratingValue: p.melissa.score, bestRating: 10, worstRating: 0 } } : {}) },
+          description: p.summary,
+          ...(p.melissa?.tested && p.melissa.score != null ? { review: { '@type': 'Review', author: org, reviewBody: p.summary, reviewRating: { '@type': 'Rating', ratingValue: p.melissa.score, bestRating: 10, worstRating: 0 } } } : {}),
         },
       })),
     },
@@ -320,9 +343,9 @@ export function guideCard(g, ctx, from, withKeys = false) {
     <span class="gc-art">${art(artKey(g.slug, g.category))}</span>
     <span class="gc-body">
       <span class="gc-t">${esc(g.title)}</span>
-      ${top ? `<span class="gc-p"><span class="chip chip-top chip-s">Escolha</span> ${esc(top.name)}</span>` : ''}
-      ${budget ? `<span class="gc-p"><span class="chip chip-budget chip-s">Em conta</span> ${esc(budget.name)}</span>` : ''}
-      <span class="gc-m">${g.status === 'testado' ? 'Testado em casa' : 'Analisado'} · ${fmtDate(g.updated, ctx.cfg)}</span>
+      ${top ? `<span class="gc-p"><span class="chip chip-top chip-s">${ROLE.top.short}</span> ${esc(top.name)}</span>` : ''}
+      ${budget ? `<span class="gc-p"><span class="chip chip-budget chip-s">${ROLE.budget.short}</span> ${esc(budget.name)}</span>` : ''}
+      <span class="gc-m">${g.status === 'testado' ? 'Testado pela equipe' : 'Analisado'} · ${fmtDate(g.updated, ctx.cfg)}</span>
     </span>
   </a>`;
 }
@@ -332,66 +355,91 @@ export function homePage(ctx) {
   const { cfg, guides, cats, bench, deals } = ctx;
   const path = '';
   const r = (to) => rel(path, to);
-  const totalReviews = guides.reduce((a, g) => a + (g.reviewsAnalyzed || 0), 0);
-  const totalSources = guides.reduce((a, g) => a + (g.sourcesCount || g.sources?.length || 0), 0);
-  const featured = [...guides].sort((a, b) => (b.updated || '').localeCompare(a.updated || '')).slice(0, 6);
+  const sorted = [...guides].sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
+  const lead = sorted[0];
+  // The newest guide is shown as the "ficha" on the front page; the index lists the ones after it.
+  const featured = sorted.length > 1 ? sorted.slice(1, 7) : sorted;
   const testing = (bench?.now || []).slice(0, 3);
+  const queued = (bench?.next || []).slice(0, 3);
+  const benchRows = (items) => `<ul class="bench-now">${items.map((t) => `<li><strong>${esc(t.product)}</strong><span>${esc(t.note || '')}</span></li>`).join('')}</ul>`;
+  const ficha = (g) => {
+    const top = g.picks.find((p) => p.role === 'top');
+    const budget = g.picks.find((p) => p.role === 'budget');
+    const base = `${g.reviewsAnalyzed ? `${fmtInt(g.reviewsAnalyzed, cfg)} avaliações de clientes e ` : ''}${g.sourcesCount || g.sources?.length || 0} fontes`;
+    return `<aside class="ficha" aria-labelledby="ficha-nome"><div class="ficha-in">
+      <p class="ficha-h"><strong id="ficha-nome">Ficha de conferência</strong><span>Guia mais recente</span></p>
+      <div class="ficha-fig">${art(artKey(g.slug, g.category))}${stamp(g)}</div>
+      <h2 class="ficha-t"><a href="${r(`${g.slug}/`)}">${esc(g.title)}</a></h2>
+      <dl class="rows">
+        ${top ? `<div><dt>${ROLE.top.label}</dt><dd>${esc(top.name)}</dd></div>` : ''}
+        ${budget ? `<div><dt>${ROLE.budget.label}</dt><dd>${esc(budget.name)}</dd></div>` : ''}
+        <div><dt>Situação</dt><dd>${g.status === 'testado' ? 'Testado pela equipe' : 'Analisado, ainda sem teste prático'}</dd></div>
+        <div><dt>Base</dt><dd>${base}</dd></div>
+        <div><dt>Revisão</dt><dd><time datetime="${g.updated}">${fmtShortDate(g.updated, cfg)}</time></dd></div>
+      </dl>
+    </div></aside>`;
+  };
   const body = `
-<section class="hero">
-  <div class="hero-in">
-    <div class="hero-text">
-      <h1>Compre certo da primeira vez.</h1>
-      <p class="lead">O ${esc(cfg.brand.name)} lê milhares de avaliações, testes de laboratório e reclamações para indicar o melhor produto para a sua casa e a sua família. E a ${esc(cfg.brand.founder)} testa os finalistas em casa, com duas crianças por perto.</p>
-      <form class="hero-search" action="${r('busca/')}" role="search"><label class="vh" for="q-hero">O que você quer comprar?</label><input id="q-hero" name="q" type="search" placeholder="O que você quer comprar?" autocomplete="off"><button class="btn" type="submit">Buscar</button></form>
-      <ul class="hero-stats">
-        <li><strong>${fmtInt(guides.length, cfg)}</strong> guias</li>
-        ${totalReviews ? `<li><strong>${fmtInt(totalReviews, cfg)}</strong> avaliações analisadas</li>` : ''}
-        <li><strong>${fmtInt(totalSources, cfg)}</strong> fontes lidas</li>
-        <li><strong>0</strong> marcas pagando para aparecer</li>
-      </ul>
+<section class="front">
+  <div class="front-in">
+    <ul class="dateline">
+      <li>Guias de compra independentes</li>
+      ${lead ? `<li>Última revisão em <time datetime="${lead.updated}">${fmtDate(lead.updated, cfg)}</time></li>` : ''}
+      <li>${fmtInt(guides.length, cfg)} ${guides.length === 1 ? 'guia publicado' : 'guias publicados'}</li>
+      <li>Nenhuma marca paga para aparecer</li>
+    </ul>
+    <div class="front-grid">
+      <div class="front-text">
+        <h1>Antes da compra, <em>o pente fino.</em></h1>
+        <p class="lead">O ${esc(cfg.brand.name)} confere avaliações de clientes, testes de laboratório e reclamações registradas antes de indicar um produto. Cada guia cita as fontes, explica o método e traz a data da última revisão.</p>
+        <form class="find" action="${r('busca/')}" role="search" aria-label="Busca na página inicial"><label for="q-hero">O que você quer comprar?</label><div class="find-row"><input id="q-hero" name="q" type="search" placeholder="Ex.: air fryer, ventilador, cadeirinha" autocomplete="off"><button class="btn" type="submit">Buscar</button></div></form>
+      </div>
+      ${lead ? ficha(lead) : ''}
     </div>
-    <div class="hero-art">${heroArt(cfg.brand.name)}</div>
   </div>
+  ${heroArt(cfg.brand.name)}
 </section>
 
-<section class="band"><div class="band-in">
-  <div class="sec-h"><h2>Guias novos e atualizados</h2><a href="${r('busca/')}">Ver todos</a></div>
+<section class="band"><div class="band-in split">
+  <div class="sec-h"><h2>Guias novos e atualizados</h2><a href="${r('busca/')}">Ver todos os guias</a></div>
   <div class="grid-g">${featured.map((g) => guideCard(g, ctx, path)).join('')}</div>
 </div></section>
 
-${deals?.items?.length ? `<section class="band band-alt"><div class="band-in"><div class="sec-h"><h2>Ofertas em produtos que recomendamos</h2><a href="${r('ofertas/')}">Todas as ofertas</a></div>${dealsList(deals.items.slice(0, 4), ctx, path)}</div></section>` : ''}
+${deals?.items?.length ? `<section class="band"><div class="band-in split"><div class="sec-h"><h2>Ofertas em produtos que recomendamos</h2><a href="${r('ofertas/')}">Todas as ofertas</a></div>${dealsList(deals.items.slice(0, 4), ctx, path)}</div></section>` : ''}
 
-<section class="band band-alt"><div class="band-in">
+<section class="band"><div class="band-in split">
   <div class="sec-h"><h2>Por categoria</h2></div>
-  <div class="grid-c">${cats.map((c) => { const n = guides.filter((g) => g.category === c.slug).length; return `<a class="cc" href="${r(`categoria/${c.slug}/`)}"><span class="cc-art">${art(c.icon)}</span><span><strong>${esc(c.name)}</strong><span class="muted small">${n} ${n === 1 ? 'guia' : 'guias'}</span></span></a>`; }).join('')}</div>
+  <ol class="dir">${cats.map((c) => { const n = guides.filter((g) => g.category === c.slug).length; return `<li><a href="${r(`categoria/${c.slug}/`)}"><span class="dir-n">${esc(c.name)}</span><span class="dir-c">${n ? `${n} ${n === 1 ? 'guia' : 'guias'}` : 'Em preparo'}</span><span class="dir-b">${esc(c.blurb)}</span></a></li>`; }).join('')}</ol>
 </div></section>
 
-<section class="band"><div class="band-in how">
-  <div class="sec-h"><h2>Como a gente escolhe</h2><a href="${r('como-avaliamos/')}">O método completo</a></div>
-  <div class="steps">
-    <div class="step"><h3>Lemos tudo</h3><p>Avaliações de clientes nas maiores lojas do Brasil, testes de laboratório, análises especializadas e o Reclame Aqui. Agentes de IA fazem a primeira leitura e descartam avaliação suspeita.</p></div>
-    <div class="step"><h3>Testamos em casa</h3><p>A ${esc(cfg.brand.founder)} leva os finalistas para a rotina da família: cozinha de verdade, faxina de verdade, criança de verdade. Quando um guia passa por isso, ele ganha o selo "Testado em casa".</p></div>
-    <div class="step"><h3>Atualizamos sempre</h3><p>Preço muda, modelo sai de linha, reclamação aparece. Revisamos cada guia periodicamente e mostramos a data e o histórico de mudanças.</p></div>
+<section class="band"><div class="band-in split how">
+  <div class="sec-h"><h2>O método, em três passadas</h2><a href="${r('como-avaliamos/')}">O método completo</a></div>
+  <ol class="passes">
+    <li><h3>Primeira passada: leitura</h3><p>Avaliações de clientes nas maiores lojas do Brasil, testes de laboratório, análises especializadas e o Reclame Aqui. Agentes de IA fazem a primeira leitura e descartam avaliação suspeita.</p></li>
+    <li><h3>Segunda passada: bancada</h3><p>Os finalistas passam por testes práticos com protocolo fixo e medições registradas. Só depois dessa etapa o guia recebe o carimbo "Testado".</p></li>
+    <li><h3>Terceira passada: revisão</h3><p>Preço muda, modelo sai de linha, reclamação aparece. Revisamos cada guia periodicamente e mostramos a data e o registro de mudanças.</p></li>
+  </ol>
+</div></section>
+
+<section class="band"><div class="band-in split">
+  <div class="sec-h"><h2>Na bancada de testes</h2><a href="${r('bancada/')}">Ver a bancada</a></div>
+  <div class="printout">
+    ${testing.length ? `<h3>Testando agora</h3>${benchRows(testing)}` : `<p>Os primeiros testes práticos começam em janeiro. Sugestões de produtos para a bancada chegam pela <a href="${r('contato/')}">página de contato</a>.</p>`}
+    ${queued.length ? `<h3>Próximos da fila</h3>${benchRows(queued)}` : ''}
   </div>
 </div></section>
 
-<section class="band band-deep"><div class="band-in bench-cta">
-  <div>
-    <h2>Na bancada da ${esc(cfg.brand.founder)}</h2>
-    ${testing.length ? `<ul class="bench-now">${testing.map((t) => `<li><strong>${esc(t.product)}</strong><span>${esc(t.note || '')}</span></li>`).join('')}</ul>` : `<p>Os primeiros testes em casa começam em janeiro. Quer sugerir um produto para ela testar?</p>`}
-    <p><a class="btn btn-y" href="${r('bancada/')}">Ver a bancada</a></p>
-  </div>
-  <div class="bench-art">${art('airfryer')}</div>
-</div></section>
-
-<section class="band"><div class="band-in nl-band">${newsletterForm(ctx, 'home', path)}</div></section>`;
+<section class="band"><div class="band-in split">
+  <div class="sec-h"><h2>Boletim</h2></div>
+  <div class="nl-band">${newsletterForm(ctx, 'home', path)}</div>
+</div></section>`;
 
   return layout(ctx, {
-    path: 'index.html', title: `${cfg.brand.name}: guias de compra para casa e família`, description: `${cfg.brand.tagline}. Recomendações independentes, baseadas em milhares de avaliações e testes em casa.`,
+    path: 'index.html', title: `${cfg.brand.name}: guias de compra para casa e família`, description: `${cfg.brand.tagline}. Recomendações independentes, baseadas em avaliações de clientes, testes publicados e método transparente.`,
     body, bodyClass: 'page-home',
-    searchMeta: ctx.preview ? `${cfg.brand.name} é um site brasileiro de guias de compra para casa e família, no estilo das grandes publicações de recomendação de produtos. O leitor encontra a melhor escolha, a mais em conta e a de upgrade em cada categoria, com notas de clientes, testes publicados e testes em casa. Visual editorial em branco, azul de azulejo e amarelo ipê, com ilustrações de produtos.` : '',
+    searchMeta: ctx.preview ? `${cfg.brand.name} é um site brasileiro de guias de compra para casa e família, no estilo das grandes publicações de recomendação de produtos. O leitor encontra a melhor escolha, a mais em conta e a de upgrade em cada categoria, com notas de clientes, testes publicados e testes em casa. Visual de relatório impresso: papel de formulário, tinta preta e zarcão, com desenhos de manual.` : '',
     jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.brand.name, url: cfg.siteUrl, inLanguage: 'pt-BR', potentialAction: { '@type': 'SearchAction', target: `${cfg.siteUrl}/busca/?q={search_term_string}`, 'query-input': 'required name=search_term_string' } },
-      { '@context': 'https://schema.org', '@type': 'Organization', name: cfg.brand.name, url: cfg.siteUrl, founder: { '@type': 'Person', name: cfg.brand.founder } }],
+      { '@context': 'https://schema.org', '@type': 'Organization', name: cfg.brand.name, url: cfg.siteUrl}],
   });
 }
 
@@ -421,7 +469,7 @@ function dealsList(items, ctx, from) {
     const href = affiliateUrl({ store: d.store, url: d.url, affiliateUrl: d.affiliateUrl }, cfg);
     return `<li class="deal">
       <div class="deal-t"><strong>${esc(d.title || p?.name || '')}</strong>${g ? `<a class="small" href="${rel(from, `${g.slug}/#escolha-${d.pick}`)}">${p ? ROLE[p.role].label : 'Recomendado'} em ${esc(g.title.replace(/^[AO]s? melhor(es)? /i, ''))}</a>` : ''}</div>
-      <div class="deal-p">${d.price != null ? `<strong>${fmtMoney(d.price, cfg)}</strong>` : ''}${d.was != null ? ` <s>${fmtMoney(d.was, cfg)}</s>` : ''}${d.note ? `<span class="small">${esc(d.note)}</span>` : ''}<span class="muted small">Vista em ${fmtShortDate(d.found, cfg)} na ${esc(storeLabel(d.store, cfg))}</span></div>
+      <div class="deal-p">${d.price != null ? `<strong>${fmtMoney(d.price, cfg)}</strong>` : ''}${d.was != null ? ` <s>${fmtMoney(d.was, cfg)}</s>` : ''}${d.note ? `<span class="small">${esc(d.note)}</span>` : ''}<span class="muted small">Vista em ${fmtShortDate(d.found, cfg)} ${storePrep(d.store)} ${esc(storeLabel(d.store, cfg))}</span></div>
       <a class="btn btn-buy" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank" data-store="${esc(d.store)}" data-pick="${esc(d.pick || '')}">Ver oferta</a>
     </li>`; }).join('')}</ul>`;
 }
@@ -451,8 +499,8 @@ export function benchPage(ctx) {
   const row = (t) => `<li><strong>${esc(t.product)}</strong>${t.guide ? ` <a class="small" href="${rel(path, `${t.guide}/`)}">ver guia</a>` : ''}${t.note ? `<span>${esc(t.note)}</span>` : ''}${t.since ? `<span class="muted small">Desde ${fmtShortDate(t.since, ctx.cfg)}</span>` : ''}</li>`;
   const body = `
 <section class="cat-head"><div class="cat-head-in"><div>
-  <h1>Bancada da ${esc(n)}</h1>
-  <p class="lead">${esc(b.intro || `Aqui fica o que a ${n} está testando em casa, o que vem depois e o que já passou pelo teste. Nada é teste de laboratório: é a vida real de uma família com duas crianças pequenas, com método e anotação.`)}</p>
+  <h1>Bancada de testes</h1>
+  <p class="lead">${esc(b.intro || 'O que está em teste agora, o que vem depois e o que já foi concluído, com o protocolo usado em cada categoria.')}</p>
 </div><div class="cat-art">${art('monitor')}</div></div></section>
 <section class="band"><div class="band-in bench-cols">
   <div><h2>Testando agora</h2>${b.now?.length ? `<ul class="bench-list">${b.now.map(row).join('')}</ul>` : '<p class="empty">Os primeiros testes começam em janeiro.</p>'}</div>
@@ -465,7 +513,7 @@ export function benchPage(ctx) {
   <h2>De onde vêm os produtos</h2>
   <p>${inline(b.sourcing || 'Compramos os produtos que testamos. Quando uma marca empresta ou envia um produto, avisamos no guia, devolvemos ou doamos depois do teste, e a marca não vê nada antes da publicação.')}</p>
 </div></section>`;
-  return layout(ctx, { path, title: `Bancada de testes da ${n}`, description: `O que a ${n} está testando em casa agora, a fila de testes e os resultados.`, body });
+  return layout(ctx, { path, title: 'Bancada de testes', description: 'O que a nossa equipe está testando agora, a fila de testes e os resultados.', body });
 }
 
 // ---------- search ----------
@@ -474,7 +522,7 @@ export function searchPage(ctx) {
   const body = `
 <section class="cat-head"><div class="cat-head-in"><div>
   <h1>Buscar guias</h1>
-  <form class="hero-search" action="./" role="search" id="search-form"><label class="vh" for="q">O que você procura?</label><input id="q" name="q" type="search" placeholder="Ex.: air fryer, ventilador silencioso, cadeirinha isofix" autocomplete="off"><button class="btn" type="submit">Buscar</button></form>
+  <form class="find" action="./" role="search" id="search-form" aria-label="Busca de guias"><label for="q">O que você procura?</label><div class="find-row"><input id="q" name="q" type="search" placeholder="Ex.: air fryer, ventilador silencioso, cadeirinha isofix" autocomplete="off"><button class="btn" type="submit">Buscar</button></div></form>
   <p class="muted small" id="search-status" role="status" aria-live="polite"></p>
 </div></div></section>
 <section class="band"><div class="band-in"><div class="grid-g" id="search-results">${ctx.guides.map((g) => guideCard(g, ctx, path, true)).join('')}</div></div></section>`;
@@ -491,7 +539,7 @@ export function staticPage(pg, ctx) {
 }
 
 export function notFoundPage(ctx) {
-  const body = `<section class="cat-head"><div class="cat-head-in"><div><h1>Página não encontrada</h1><p class="lead">Esse endereço não existe mais, ou nunca existiu. Tente a busca ou volte ao início.</p><form class="hero-search" action="busca/" role="search"><label class="vh" for="q404">Buscar</label><input id="q404" name="q" type="search" placeholder="O que você procura?"><button class="btn" type="submit">Buscar</button></form><p><a href="./">Voltar ao início</a></p></div><div class="cat-art">${art('box')}</div></div></section>`;
+  const body = `<section class="cat-head"><div class="cat-head-in"><div><h1>Página não encontrada</h1><p class="lead">Esse endereço não existe mais, ou nunca existiu. Tente a busca ou volte ao início.</p><form class="find" action="busca/" role="search" aria-label="Busca de guias"><label for="q404">O que você procura?</label><div class="find-row"><input id="q404" name="q" type="search" placeholder="Ex.: air fryer, ventilador, cadeirinha" autocomplete="off"><button class="btn" type="submit">Buscar</button></div></form><p><a href="./">Voltar ao início</a></p></div><div class="cat-art">${art('box')}</div></div></section>`;
   return layout(ctx, { path: '404.html', title: 'Página não encontrada', description: 'Página não encontrada', body, canonical: false, noindex: true });
 }
 

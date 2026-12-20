@@ -2,7 +2,7 @@
 
 Hoje é {{hoje}}. Escreva o guia "{{titulo}}" (slug `{{slug}}`, categoria `{{categoria}}`).
 Buscas que este guia precisa responder: {{palavras}}.
-Ideia de teste em casa para depois: {{teste}}.
+Ideia de teste prático da equipe para depois (ainda não realizado; descreva só como plano, em `upcoming`): {{teste}}.
 
 Método:
 1. Pesquise com a busca na web e leia páginas com a ferramenta de leitura. Descubra os modelos realmente à venda no Brasil agora e os mais vendidos (listas de mais vendidos do Mercado Livre, Magalu, Amazon), sem citar nota ou preço da Amazon.

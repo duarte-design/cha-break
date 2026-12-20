@@ -6,7 +6,7 @@ How to read the tags: **estimate** is the research agent's own judgment. **Not v
 
 ## The answer
 
-The site can record its first commission within weeks, at a running cost of a few dollars a month. Cash lands about February to March 2027. Three things need you before launch: the name check, the entity and tax choice, and whether guides may publish without a human read.
+The site can record its first commission within weeks. Running it costs about US$ 11 a month in API fees (estimate), plus the products Melissa buys to test. Cash lands about February to March 2027. Three things need you before launch: the name check, the entity and tax choice, and whether guides may publish without a human read.
 
 ## 1. Goal and north-star metric
 

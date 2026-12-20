@@ -11,6 +11,7 @@ Regras:
 Saída: UM bloco ```json no formato:
 { "observations": [ { "guide": "slug", "pick": "id", "store": "mercadolivre", "price": 399, "url": "https://...", "seen": "{{hoje}}" } ],
   "deals": [ { "guide": "slug", "pick": "id", "store": "magalu", "url": "https://...", "price": 349, "was": 429, "note": "menor preço que vimos em 60 dias", "found": "{{hoje}}" } ] }
+O campo `note` é texto público: voz de equipe editorial, sem citar pessoas.
 Nenhum texto depois do bloco.
 
 Produtos:

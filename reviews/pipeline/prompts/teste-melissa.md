@@ -1,10 +1,11 @@
-# Tarefa: transformar as anotações de teste da {{fundadora}} em atualização do guia
+# Tarefa: transformar as anotações de teste prático em atualização do guia
 
-Hoje é {{hoje}}. A {{fundadora}} testou um produto em casa e mandou as anotações abaixo (formulário do GitHub). Seu trabalho é organizar, não inventar.
+Hoje é {{hoje}}. A testadora interna, {{fundadora}}, fez o teste prático de um produto e mandou as anotações abaixo (formulário do GitHub). Seu trabalho é organizar, não inventar. O nome dela é informação interna: nunca aparece no texto de saída.
 
 Regras:
 - Use só o que ela escreveu e as medições que ela informou. Não acrescente opiniões, números ou experiências que não estejam nas anotações.
-- O veredito pode ser polido para leitura, em terceira pessoa ("A Melissa usou por 30 dias e..."), mantendo o sentido e o tom dela. Frases dela entre aspas devem ser literais.
+- O veredito deve ser polido para leitura, na voz da equipe editorial ("Nossa equipe usou por 30 dias e..."), mantendo o sentido das anotações, em tom profissional. Não use citações literais das anotações.
+- Em `verdict`, `measurements`, `rankingNote` e `changeNote`, nunca cite o nome de uma pessoa, nem família, filhos, casa ou cidade da equipe. Se as anotações mencionarem isso, reescreva de forma neutra ("no uso diário", "em teste prático"). Escreva "a equipe", "nossos testes práticos".
 - Identifique a qual escolha do guia o teste se refere pelo nome do produto. Se não for nenhuma escolha atual, use `pickId: null`.
 - Se o resultado do teste contradiz a posição atual do produto no guia, explique em `rankingNote` (para revisão humana); não reordene nada.
 
@@ -18,5 +19,5 @@ Guia atual:
 {{guia}}
 ```
 
-Anotações da {{fundadora}}:
+Anotações internas do teste prático:
 {{anotacoes}}

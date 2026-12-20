@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "Pente Fino",
-    "tagline": "Guias de compra para casa e família, com método e sem enrolação",
+    "tagline": "Guias de compra independentes, com método e fontes",
     "founder": "Melissa",
     "city": "Curitiba",
     "email": "contato@exemplo.com.br",
@@ -135,7 +135,8 @@
       "protetor-solar",
       "repelente",
       "berco",
-      "andador"
+      "andador",
+      "carrinho-de-bebe"
     ]
   }
 }

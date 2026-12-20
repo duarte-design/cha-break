@@ -2,7 +2,7 @@
 // Optional: posts to a Telegram channel when TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are set.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, loadConfig, loadGuides, todayISO, daysBetween, brandify, affiliateUrl, storeLabel, fmtMoney, ROLE } from '../build/lib.mjs';
+import { ROOT, loadConfig, loadGuides, todayISO, daysBetween, brandify, affiliateUrl, storeLabel, fmtMoney, ROLE, storeHostOk } from '../build/lib.mjs';
 import { run, prompt, webTools, extractJSON, logUsage, summary } from './lib/agent.mjs';
 import { writeJSON, readOpt } from './lib/content.mjs';
 
@@ -31,18 +31,20 @@ try { out = extractJSON(res.text); } catch (e) { summary(`Resposta sem JSON vál
 
 const okUrl = (u) => { try { return /^https?:$/.test(new URL(u).protocol); } catch { return false; } };
 const known = (o) => items.some((i) => i.guide === o.guide && i.pick === o.pick);
-const obs = (out.observations || []).filter((o) => known(o) && o.store !== 'amazon' && typeof o.price === 'number' && o.price > 0 && okUrl(o.url));
+const obs = (out.observations || []).filter((o) => known(o) && o.store !== 'amazon' && typeof o.price === 'number' && o.price > 0 && okUrl(o.url) && storeHostOk(o.store, o.url));
 if (obs.length) fs.appendFileSync(PRICES, obs.map((o) => JSON.stringify({ guide: o.guide, pick: o.pick, store: o.store, price: o.price, url: o.url, seen: today })).join('\n') + '\n');
 
 // We re-check the deal rule ourselves instead of trusting the model.
 const fresh = (out.deals || []).filter((d) => {
   const it = items.find((i) => i.guide === d.guide && i.pick === d.pick);
-  if (!it || d.store === 'amazon' || typeof d.price !== 'number' || !okUrl(d.url)) return false;
+  if (!it || d.store === 'amazon' || typeof d.price !== 'number' || !okUrl(d.url) || !storeHostOk(d.store, d.url)) return false;
   const g = guides.find((x) => x.slug === d.guide);
   const p = g.picks.find((x) => x.id === d.pick);
   const ref = it.historyMedian ?? p.price?.min;
-  return ref ? d.price <= (it.historyMedian ? ref * 0.88 : ref * 0.97) : false;
-}).map((d) => ({ guide: d.guide, pick: d.pick, store: d.store, url: d.url, price: d.price, was: typeof d.was === 'number' ? d.was : null, note: d.note || '', found: today }));
+  d.ref = ref;
+  // Below half the reference is almost always an installment, an accessory or a listing error.
+  return ref ? d.price >= ref * 0.5 && d.price <= (it.historyMedian ? ref * 0.88 : ref * 0.97) : false;
+}).map((d) => ({ guide: d.guide, pick: d.pick, store: d.store, url: d.url, price: d.price, was: Math.round(d.ref), note: String(d.note || '').slice(0, 140), found: today }));
 
 const prev = readOpt('content/deals.json', { items: [] }).items.filter((d) => daysBetween(d.found, today) <= 3 && !fresh.some((f) => f.guide === d.guide && f.pick === d.pick));
 const all = [...fresh, ...prev];

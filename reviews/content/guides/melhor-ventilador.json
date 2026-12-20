@@ -265,9 +265,9 @@
     "Relatos de compradores nas grandes lojas, com atenção aos padrões de reclamação que se repetem."
   ],
   "howWeAnalyzed": [
-    "Este guia ainda não inclui teste em casa: ele junta o que já foi medido e publicado. Lemos os testes do Canaltech (que mediu ruído a 2 metros, velocidade do vento e consumo de vários modelos de 40 cm), a comparação do GDM com os cinco ventiladores de 40 cm mais vendidos, as comparações lado a lado do AnalisaMelhor, os testes de segurança do Idec e as regras do Inmetro para etiquetagem de ventiladores.",
+    "Este guia ainda não inclui teste prático da equipe: ele reúne o que já foi medido e publicado. Lemos os testes do Canaltech (que mediu ruído a 2 metros, velocidade do vento e consumo de vários modelos de 40 cm), a comparação do GDM com os cinco ventiladores de 40 cm mais vendidos, as comparações lado a lado do AnalisaMelhor, os testes de segurança do Idec e as regras do Inmetro para etiquetagem de ventiladores.",
     "Lemos também avaliações de clientes em páginas de produto de grandes lojas online em dezembro de 2026, olhando principalmente os padrões que se repetem nos relatos negativos. Não exibimos notas de lojas neste guia porque não temos números que possamos publicar. Descartamos números de ruído de fabricante, que não seguem um padrão comum, e não usamos números que não conseguimos confirmar: onde falta dado, escrevemos não informado.",
-    "Quando a Melissa testar os finalistas em casa, com decibelímetro e medidor de consumo na tomada, este guia vai mudar de status e mostrar os resultados."
+    "Quando os finalistas passarem pelo teste prático da equipe, com decibelímetro e medidor de consumo na tomada, este guia vai mudar de status e mostrar os resultados."
   ],
   "sections": [
     {
@@ -378,9 +378,9 @@
     }
   ],
   "upcoming": [
-    "Teste em casa planejado para janeiro de 2027: as três escolhas lado a lado no mesmo quarto, com decibelímetro a 1 e 2 metros e medidor de consumo na tomada nas três velocidades.",
+    "Teste prático planejado para janeiro de 2027: as três escolhas lado a lado no mesmo quarto, com decibelímetro a 1 e 2 metros e medidor de consumo na tomada nas três velocidades.",
     "Vamos acompanhar os preços durante as ondas de calor de janeiro e fevereiro, quando costumam subir, e atualizar o guia.",
-    "Queremos incluir um circulador recomendado assim que houver teste brasileiro confiável, e acompanhar a chegada de modelos com motor DC a preços acessíveis."
+    "Pretendemos incluir um circulador recomendado assim que houver teste brasileiro confiável, e acompanhar a chegada de modelos com motor DC a preços acessíveis."
   ],
   "sources": [
     { "label": "Canaltech: review do Mondial VTX-40-8P Turbo", "url": "https://canaltech.com.br/ventiladores/analise/review-mondial-vtx-40-8p-turbo-o-ventilador-de-8-pas-e-bom/", "asOf": "2026-12-20" },

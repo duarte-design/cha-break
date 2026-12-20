@@ -4,7 +4,7 @@
   "title": "A melhor cadeirinha de carro",
   "seoTitle": "Melhor cadeirinha de carro 2026: o que os testes mostram",
   "metaDescription": "Cruzamos testes de colisão, regras do Contran e do Inmetro e as mais vendidas no Brasil para indicar a cadeirinha de carro certa para cada bolso.",
-  "dek": "Para a maioria das famílias, a compra mais segura é uma conversível i-Size com ISOFIX, que deixa a criança de costas até perto dos 4 anos. Mostramos qual escolher e o que os testes dizem.",
+  "dek": "Para a maioria das famílias, a melhor escolha é uma conversível i-Size com ISOFIX, que deixa a criança de costas até perto dos 4 anos. Mostramos qual escolher e o que os testes dizem.",
   "published": "2026-12-20",
   "updated": "2026-12-20",
   "status": "analisado",
@@ -32,7 +32,8 @@
         "De costas até 105 cm, perto dos 4 anos",
         "4 de 5 estrelas no PESRI (Latin NCAP), instalada com ISOFIX",
         "Giro de 360° facilita colocar a criança e apertar o cinto",
-        "ISOFIX com perna de apoio reduz erro de instalação"
+        "ISOFIX com perna de apoio reduz erro de instalação",
+        "Trava que impede o giro acidental do assento"
       ],
       "cons": [
         "Pesada: não é para ficar trocando de carro toda semana",
@@ -43,11 +44,12 @@
       "specs": {
         "Norma": "ECE R129 (i-Size)",
         "Altura da criança": "40 a 105 cm",
-        "Peso máximo": "até 19 kg, segundo o anúncio da loja oficial",
+        "Peso máximo": "19 kg (indicativo, segundo a Joie)",
         "Posições": "de costas de 40 a 105 cm; de frente a partir de 76 cm",
-        "Fixação": "ISOFIX com perna de apoio",
+        "Fixação": "ISOFIX retrátil com perna de apoio",
         "Giro": "360°",
-        "Certificação no Brasil": "confira o selo do Inmetro na etiqueta antes de pagar"
+        "Certificação no Brasil": "confira o selo do Inmetro na etiqueta antes de pagar",
+        "Trava de giro": "Smart Ride, que impede o assento de girar sem querer"
       },
       "price": {
         "min": 1899,
@@ -55,7 +57,9 @@
         "asOf": "2026-12-20",
         "note": "preço visto na loja oficial da Joie no Mercado Livre; não conseguimos confirmar outras lojas"
       },
-      "consensus": { "sources": [] },
+      "consensus": {
+        "sources": []
+      },
       "expert": [
         {
           "outlet": "PESRI (Latin NCAP)",
@@ -118,7 +122,7 @@
       ],
       "specs": {
         "Faixa de peso": "0 a 36 kg",
-        "Fixação": "ISOFIX",
+        "Fixação": "ISOFIX (obrigatório nas fases de 0 a 18 kg, segundo o anúncio)",
         "Giro": "360°",
         "Limite de uso de costas": "não informado nas fontes que consultamos",
         "Certificação no Brasil": "Inmetro (confira o selo na etiqueta)"
@@ -129,11 +133,24 @@
         "asOf": "2026-12-20",
         "note": "preço visto no Mercado Livre, em anúncio marcado como mais vendido; muda toda semana"
       },
-      "consensus": { "sources": [] },
+      "consensus": {
+        "sources": []
+      },
       "expert": [],
       "complaints": [],
       "reputation": null,
-      "offers": [],
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B0B9CLH2W2",
+          "url": "https://www.amazon.com.br/dp/B0B9CLH2W2"
+        },
+        {
+          "store": "amazon",
+          "asin": "B0B9CKG7S1",
+          "url": "https://www.amazon.com.br/dp/B0B9CKG7S1"
+        }
+      ],
       "melissa": {
         "tested": false
       }
@@ -176,7 +193,9 @@
         "asOf": "2026-12-20",
         "note": "preço do bebê conforto Pebble 360 Pro com base no Pix (Drogasil e Magalu); não achamos preço brasileiro da Pearl 360 Pro"
       },
-      "consensus": { "sources": [] },
+      "consensus": {
+        "sources": []
+      },
       "expert": [
         {
           "outlet": "PESRI (Latin NCAP), rodada 2025",
@@ -221,8 +240,8 @@
     "Preço: comparamos o que cada real a mais compra em segurança comprovada."
   ],
   "howWeAnalyzed": [
-    "Ainda não instalamos estas cadeirinhas nos nossos carros. Este guia agrega testes de laboratório publicados e informações de lojas, e diz com clareza o que cada fonte mostra. Lemos os resultados do PESRI de 2023 e 2025, os testes do ADAC dos modelos que também são vendidos aqui, o resultado do Latin NCAP de um carro testado com a nossa escolha principal e as reportagens sobre os testes da Proteste com o Latin NCAP.",
-    "Para saber o que as famílias brasileiras compram, olhamos os selos de mais vendido do Mercado Livre e os preços em lojas grandes. Não conseguimos ler as páginas de avaliação de clientes das lojas a tempo desta versão, então não somamos notas nem números de avaliações: quando não temos o dado, deixamos em branco em vez de chutar. Na próxima atualização entram as notas por loja e as reclamações recorrentes.",
+    "Estas cadeirinhas ainda não passaram por teste prático de instalação da equipe. Este guia agrega testes de laboratório publicados e informações de lojas, e diz com clareza o que cada fonte mostra. Lemos os resultados do PESRI de 2023 e 2025, os testes do ADAC dos modelos que também são vendidos aqui, o resultado do Latin NCAP de um carro testado com a nossa escolha principal e as reportagens sobre os testes da Proteste com o Latin NCAP.",
+    "Para saber o que as famílias brasileiras compram, olhamos os selos de mais vendido do Mercado Livre e os preços em lojas grandes. Não conseguimos ler as páginas de avaliação de clientes das lojas a tempo desta versão, então não somamos notas nem números de avaliações: quando não temos o dado, deixamos em branco em vez de estimar. Na próxima atualização entram as notas por loja e as reclamações recorrentes.",
     "Para a parte de regras, partimos do texto da Resolução 819/2021 do Contran e de reportagens que explicam a divergência entre a lei e o que recomendam as sociedades de pediatria."
   ],
   "sections": [
@@ -246,14 +265,14 @@
       "h": "Inmetro, R44 e i-Size (R129): o que as etiquetas querem dizer",
       "body": [
         "Toda cadeirinha vendida legalmente no Brasil precisa da certificação compulsória do Inmetro, com o selo na etiqueta do produto. É o seu filtro número um: sem selo, não compre, por mais barata ou bonita que seja. Cuidado com versões americanas vendidas por importadoras e com compras feitas no exterior, que podem não ter a certificação brasileira.",
-        "Além do selo, a etiqueta diz qual norma europeia a cadeirinha segue. A antiga, R44, divide por grupos de peso (0+, 1, 2 e 3). A nova, R129 ou i-Size, usa a altura da criança, exige viajar de costas até pelo menos 15 meses, inclui teste de impacto lateral e usa bonecos com mais sensores. A União Europeia parou de vender cadeirinhas R44 em setembro de 2024. Nas reportagens sobre os testes da Proteste, a entidade apontou que a certificação do Inmetro não exigia teste de impacto lateral; por isso a etiqueta R129 é um bom sinal extra."
+        "Além do selo, a etiqueta diz qual norma europeia a cadeirinha segue. A antiga, R44, divide por grupos de peso (0+, 1, 2 e 3). A nova, R129 ou i-Size, usa a altura da criança, exige viajar de costas até pelo menos 15 meses, inclui teste de impacto lateral e usa bonecos com mais sensores. Nas reportagens sobre os testes da Proteste, a entidade apontou que a certificação do Inmetro não exigia teste de impacto lateral; por isso a etiqueta R129 é um bom sinal extra."
       ]
     },
     {
       "h": "ISOFIX, perna de apoio e top tether",
       "body": [
         "ISOFIX são duas argolas de metal presas à estrutura do carro, escondidas entre o assento e o encosto do banco de trás. A cadeirinha encaixa nelas com dois conectores rígidos e, em geral, mostra um indicador verde quando está bem presa. Para impedir que ela gire para a frente numa batida, existe um terceiro ponto: a perna de apoio, que vai até o assoalho, ou o top tether, uma cinta presa atrás do encosto.",
-        "Os testes do Latin NCAP mostram que o ISOFIX nem sempre protege mais que uma cadeirinha bem presa com o cinto. A grande vantagem dele é reduzir os erros de instalação, que são comuns. A maioria dos carros fabricados no Brasil a partir de 2020 tem ISOFIX; procure as argolas ou confira no manual. Se o assoalho do seu carro tem um compartimento com tampa no banco de trás, verifique no manual da cadeirinha se a perna de apoio pode ser usada ali."
+        "Os testes do Latin NCAP mostram que o ISOFIX nem sempre protege mais que uma cadeirinha bem presa com o cinto. A grande vantagem dele é reduzir os erros de instalação, que são comuns. Boa parte dos carros mais novos vendidos no Brasil tem ISOFIX; procure as argolas ou confira no manual. Se o assoalho do seu carro tem um compartimento com tampa no banco de trás, verifique no manual da cadeirinha se a perna de apoio pode ser usada ali."
       ]
     },
     {
@@ -301,7 +320,7 @@
     },
     {
       "name": "Cybex Anoris T i-Size",
-      "why": "Única voltada para a frente com 5 estrelas no PESRI 2025, com airbag integrado. Só que ela é usada de frente, e a gente prefere manter a criança de costas até os 4 anos; também não confirmamos venda oficial no Brasil."
+      "why": "Única voltada para a frente com 5 estrelas no PESRI 2025, com airbag integrado. Porém, ela é usada de frente, e nossa recomendação é manter a criança de costas até os 4 anos; também não confirmamos venda oficial no Brasil."
     }
   ],
   "care": [
@@ -333,7 +352,7 @@
     },
     {
       "q": "Como saber se meu carro tem ISOFIX?",
-      "a": "Procure duas argolas de metal entre o assento e o encosto do banco de trás; muitos carros têm uma etiqueta ou um botão de tecido marcando o ponto. A maioria dos carros fabricados no Brasil a partir de 2020 tem. Na dúvida, o manual do carro mostra."
+      "a": "Procure duas argolas de metal entre o assento e o encosto do banco de trás; muitos carros têm uma etiqueta ou um botão de tecido marcando o ponto. Boa parte dos carros mais novos tem. Na dúvida, o manual do carro mostra."
     },
     {
       "q": "Qual a multa por transportar criança sem cadeirinha?",
@@ -349,7 +368,7 @@
     }
   ],
   "upcoming": [
-    "Instalar as escolhas em três carros populares no Brasil (um hatch compacto, um SUV compacto e um sedã) para medir espaço de costas, tempo de instalação e facilidade de apertar o cinto.",
+    "Teste prático de instalação das escolhas em três carros populares no Brasil (um hatch compacto, um SUV compacto e um sedã) para medir espaço de costas, tempo de instalação e facilidade de apertar o cinto.",
     "Confirmar as estrelas do PESRI 2025 dos modelos Maxi-Cosi e Joie vendidos aqui e atualizar a escolha upgrade.",
     "Somar as notas de clientes por loja e as reclamações recorrentes de cada marca.",
     "Guia separado de assento de elevação para crianças de 4 a 10 anos."
@@ -366,13 +385,13 @@
       "asOf": "2026-12-20"
     },
     {
-      "label": "Times Brasil: testes de segurança apontam as cadeirinhas mais confiáveis (dez. 2025)",
-      "url": "https://timesbrasil.com.br/empresas-e-negocios/transporte/testes-seguranca-apontam-cadeirinhas-mais-confiaveis-veja-o-ranking/",
+      "label": "Joie: ficha oficial da i-Spin 360 (América Latina)",
+      "url": "https://joiebaby.com/latam/cycle-collection/silla-coche-giratoria-bebe-ispin360",
       "asOf": "2026-12-20"
     },
     {
-      "label": "Proteste: novos resultados de testes de sistemas de retenção infantil na América Latina",
-      "url": "https://seudireito.proteste.org.br/novos-resultados-de-testes-do-sistema-de-retencao-infantil-para-a-america-latina-e-o-caribe/",
+      "label": "Times Brasil: testes de segurança apontam as cadeirinhas mais confiáveis (dez. 2025)",
+      "url": "https://timesbrasil.com.br/empresas-e-negocios/transporte/testes-seguranca-apontam-cadeirinhas-mais-confiaveis-veja-o-ranking/",
       "asOf": "2026-12-20"
     },
     {

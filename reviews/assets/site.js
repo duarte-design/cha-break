@@ -33,7 +33,7 @@
       let shown = 0;
       for (const c of cards) {
         const hay = norm(c.dataset.k || c.textContent);
-        const ok = !terms.length || terms.every((t) => hay.includes(t) || hay.includes(t.replace(/s$/, '')));
+        const ok = !terms.length || terms.every((t) => hay.includes(t) || hay.includes(t.replace(/(oes|aes|es|s)$/, '')) || hay.includes(t.replace(/oes$/, 'ao')));
         c.hidden = !ok;
         if (ok) shown++;
       }

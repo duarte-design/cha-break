@@ -80,10 +80,10 @@ export function brandify(value, brand) {
 }
 
 export const ROLE = {
-  top: { label: 'Nossa escolha', short: 'Escolha', order: 0 },
-  budget: { label: 'Mais em conta', short: 'Em conta', order: 1 },
-  upgrade: { label: 'Vale o upgrade', short: 'Upgrade', order: 2 },
-  'also-great': { label: 'Também ótimo', short: 'Também ótimo', order: 3 },
+  top: { label: 'Indicação principal', short: 'Principal', order: 0 },
+  budget: { label: 'Indicação econômica', short: 'Econômica', order: 1 },
+  upgrade: { label: 'Um degrau acima', short: 'Degrau acima', order: 2 },
+  'also-great': { label: 'Boa alternativa', short: 'Alternativa', order: 3 },
 };
 
 // Customer consensus: count-weighted mean of store ratings, plus a Bayesian-adjusted value
@@ -103,10 +103,26 @@ export function consensus(pick, cfg) {
 }
 
 // Affiliate links: config decides tags; content only stores the plain product URL.
+// Each store's official hostnames: a buy link must point to the store it names.
+export const STORE_HOSTS = {
+  amazon: ['amazon.com.br', 'amzn.to'], mercadolivre: ['mercadolivre.com.br', 'mercadolivre.com', 'mercadolibre.com'],
+  magalu: ['magazineluiza.com.br', 'magazinevoce.com.br', 'magalu.com'], shopee: ['shopee.com.br'], kabum: ['kabum.com.br'],
+  casasbahia: ['casasbahia.com.br'], fastshop: ['fastshop.com.br'], americanas: ['americanas.com.br'], carrefour: ['carrefour.com.br'],
+  pontofrio: ['pontofrio.com.br'], leroymerlin: ['leroymerlin.com.br'], drogasil: ['drogasil.com.br'], drogariasaopaulo: ['drogariasaopaulo.com.br'],
+  drogariaspacheco: ['drogariaspacheco.com.br'], belezanaweb: ['belezanaweb.com.br'], centauro: ['centauro.com.br'], netshoes: ['netshoes.com.br'],
+};
+export function storeHostOk(store, u) {
+  let h; try { const x = new URL(u); if (x.protocol !== 'https:') return false; h = x.hostname.toLowerCase(); } catch { return false; }
+  const hosts = STORE_HOSTS[store];
+  if (!hosts) return store === 'loja'; // generic "loja" offers: any https store page, flagged as a warning by the validator
+  return hosts.some((d) => h === d || h.endsWith(`.${d}`));
+}
+export const safeHref = (u) => { try { return /^https?:$/.test(new URL(u).protocol) ? u : '#'; } catch { return '#'; } };
+
 export function affiliateUrl(offer, cfg) {
-  if (offer.affiliateUrl) return offer.affiliateUrl;
   let url;
-  try { url = new URL(offer.url); } catch { return offer.url || '#'; }
+  try { url = new URL(offer.url); } catch { return '#'; }
+  if (!/^https?:$/.test(url.protocol)) return '#';
   const a = cfg.affiliates?.[offer.store] || {};
   if (offer.store === 'magalu' && a.magazineVoce && /magazineluiza\.com\.br$/.test(url.hostname)) {
     url = new URL(`https://www.magazinevoce.com.br/magazine${a.magazineVoce}${url.pathname}`);

@@ -9,9 +9,9 @@
   "updated": "2026-12-20",
   "status": "analisado",
   "readingMinutes": 13,
-  "bottomLine": "Para ver o bebê de outro cômodo sem depender de Wi-Fi, a Motorola VM483 é a nossa escolha: marca com operação no Brasil, rádio próprio sem internet e preço entre R$ 449 e R$ 519. Se você prefere usar o celular e gastar pouco, uma câmera Wi-Fi de marca grande como a TP-Link Tapo C200 resolve, desde que você siga o nosso checklist de segurança. Quem quer as duas coisas, tela dedicada e app, pode subir para a Motorola PIP1510. Nenhum desses modelos passou ainda pelas nossas mãos, e dizemos abaixo o que conseguimos e o que não conseguimos confirmar.",
-  "reviewsAnalyzed": 0,
-  "sourcesCount": 9,
+  "bottomLine": "Para ver o bebê de outro cômodo sem depender de Wi-Fi, a Motorola VM483 é a nossa escolha: marca com operação no Brasil, rádio próprio sem internet e preço entre R$ 449 e R$ 519. Se você prefere usar o celular e gastar pouco, uma câmera Wi-Fi de marca grande como a TP-Link Tapo C200, vista a partir de R$ 152,90, resolve, desde que você siga o nosso checklist de segurança. Quem quer as duas coisas, tela dedicada e app, pode subir para a Motorola PIP1510. Nenhum desses modelos passou ainda pelas nossas mãos, e dizemos abaixo o que conseguimos e o que não conseguimos confirmar.",
+  "reviewsAnalyzed": null,
+  "sourcesCount": 12,
   "picks": [
     {
       "id": "motorola-vm483",
@@ -19,11 +19,12 @@
       "name": "Motorola VM483",
       "brand": "Motorola",
       "model": "VM483",
-      "summary": "Babá eletrônica com tela própria e rádio digital, sem Wi-Fi, de uma marca com operação no Brasil e preço intermediário.",
+      "summary": "Babá eletrônica com tela própria e rádio digital, sem Wi-Fi, de uma marca com operação no Brasil; a tela é pequena e a bateria não é o forte.",
       "why": [
         "A VM483 é o tipo de babá eletrônica que recomendamos para a maioria das casas: câmera e tela que conversam direto por rádio digital na faixa de 2,4 GHz, sem passar pela internet. Isso quer dizer que não há conta, aplicativo nem servidor no meio do caminho, e que ela continua funcionando quando o Wi-Fi ou a operadora caem de madrugada.",
         "Entre os modelos sem Wi-Fi que aparecem nos guias de compra brasileiros de 2026, ela se destaca por vir de uma fabricante com operação real no Brasil, o que facilita garantia e assistência, num mercado em que muitas babás campeãs de venda são de marcas que só existem em marketplace. O preço visto ficou entre R$ 449 e R$ 519.",
-        "O que ainda não conseguimos confirmar: não encontramos teste de laboratório independente deste modelo, e as fichas técnicas publicadas divergem sobre o tamanho da tela. Antes de comprar, confira na página da loja o tamanho da tela, a duração da bateria e o selo da Anatel. Quando a testarmos em casa, atualizamos este guia com alcance real, autonomia e qualidade da imagem noturna."
+        "Ela tem zoom digital, visão noturna, canções de ninar e alcance anunciado de até 300 metros em campo aberto, segundo o TechTudo. Os defeitos são reais: a tela tem só 2,8 polegadas, e a lista de babás Motorola do TechTudo de 2026 aponta a bateria e a captação de ruído de fundo como pontos fracos. Há também relatos de compradores sobre perda de sinal entre câmera e tela. Por isso, deixe a tela na tomada à noite e teste o alcance no cômodo mais distante assim que receber.",
+        "Não encontramos teste de laboratório independente deste modelo. Quando a testarmos em casa, atualizamos este guia com alcance real, autonomia e qualidade da imagem noturna."
       ],
       "goodFor": "Quem quer ver o bebê de outro cômodo, sem depender de internet e sem criar conta em aplicativo.",
       "pros": [
@@ -35,13 +36,16 @@
       "cons": [
         "Não dá para ver o bebê de fora de casa",
         "Sem teste de laboratório independente que tenhamos encontrado",
-        "Fichas técnicas divergem sobre o tamanho da tela: confira antes de comprar"
+        "Tela pequena, de 2,8 polegadas",
+        "Bateria e captação de ruído de fundo apontadas como pontos fracos pelo TechTudo",
+        "Relatos de perda de sinal entre câmera e tela"
       ],
       "specs": {
         "Conexão": "rádio digital 2,4 GHz, sem Wi-Fi",
-        "Tela": "não confirmado (as fontes divergem)",
-        "Bateria da tela": "não informado",
-        "Alcance": "não informado",
+        "Tela": "LCD de 2,8 polegadas",
+        "Recursos": "zoom digital, visão noturna, canções de ninar",
+        "Alcance": "até 300 m em campo aberto, segundo o fabricante",
+        "Bateria da tela": "não informado; apontada como ponto fraco",
         "Homologação Anatel": "confira o selo na embalagem ou no anúncio"
       },
       "price": {
@@ -50,9 +54,27 @@
         "asOf": "2026-12-20",
         "note": "faixa citada em guia de compras brasileiro de 2026; confira na loja"
       },
-      "consensus": { "sources": [] },
-      "expert": [],
-      "complaints": [],
+      "consensus": {
+        "sources": []
+      },
+      "expert": [
+        {
+          "outlet": "TechTudo (2026)",
+          "verdict": "Incluída na lista de babás Motorola por funcionar sem Wi-Fi; bateria e captação de ruído de fundo aparecem como pontos fracos.",
+          "url": "https://www.techtudo.com.br/listas/2026/05/babas-eletronicas-da-motorola-para-deixar-sua-rotina-mais-pratica-edqualcomprarie.ghtml",
+          "score": null
+        },
+        {
+          "outlet": "TechTudo (2024)",
+          "verdict": "Destaca o alcance de até 300 metros em área aberta e as canções de ninar embutidas.",
+          "url": "https://www.techtudo.com.br/listas/2024/06/baba-eletronica-motorola-modelos-para-monitorar-os-filhos-edqualcomprar.ghtml",
+          "score": null
+        }
+      ],
+      "complaints": [
+        "Perda de sinal e de sincronia entre câmera e tela, segundo relatos de compradores reunidos pelo site Joia da Mamãe",
+        "Bateria da tela que dura pouco (TechTudo, 2026)"
+      ],
       "reputation": null,
       "offers": [],
       "melissa": {
@@ -67,9 +89,9 @@
       "model": "Tapo C200",
       "summary": "Câmera Wi-Fi de marca grande, com gravação em cartão e aplicativo próprio, que faz o papel de babá eletrônica no celular por bem menos.",
       "why": [
-        "Se você prefere ver o bebê no celular, inclusive do trabalho, uma câmera Wi-Fi de segurança doméstica faz o serviço por uma fração do preço de uma babá dedicada. A Tapo C200 é uma das mais conhecidas dessa categoria: gira para os lados e para cima e para baixo pelo aplicativo, tem visão noturna infravermelha, áudio nos dois sentidos e alerta de movimento e de som.",
-        "Ela pesa a favor na parte de privacidade por um motivo simples: grava num cartão microSD dentro da própria câmera e funciona sem assinatura de nuvem. O aplicativo da TP-Link permite verificação em duas etapas, e a empresa tem representação no Brasil. Isso não a torna imune a falhas, por isso siga o checklist de segurança deste guia, a começar por senha exclusiva e atualizações automáticas.",
-        "As limitações são as de qualquer câmera Wi-Fi: depende do roteador, tem alguns segundos de atraso e o alerta chega pelo celular, que pode estar no silencioso ou em modo economia de bateria. Não conseguimos confirmar o preço atual nas lojas brasileiras a tempo desta versão."
+        "Se você prefere ver o bebê no celular, inclusive do trabalho, uma câmera Wi-Fi de segurança doméstica faz o serviço por uma fração do preço de uma babá dedicada. A Tapo C200 é uma das mais conhecidas dessa categoria: filma em Full HD (1080p), gira 360° na horizontal e 114° na vertical pelo aplicativo, tem visão noturna, áudio nos dois sentidos e alerta de movimento, segundo a ficha oficial da TP-Link.",
+        "Ela pesa a favor na parte de privacidade por um motivo simples: grava num cartão microSD de até 512 GB dentro da própria câmera, e a nuvem é opcional. O aplicativo da TP-Link permite verificação em duas etapas, e a empresa tem representação no Brasil. Isso não a torna imune a falhas, por isso siga o checklist de segurança deste guia, a começar por senha exclusiva e atualizações automáticas.",
+        "As limitações são as de qualquer câmera Wi-Fi: depende do roteador, tem alguns segundos de atraso e o alerta chega pelo celular, que pode estar no silencioso ou em modo economia de bateria. O menor preço que vimos foi R$ 152,90, no comparador Zoom."
       ],
       "goodFor": "Quem quer ver o bebê no celular, de casa ou de fora, gastando pouco.",
       "pros": [
@@ -82,22 +104,37 @@
         "Depende do Wi-Fi e da internet",
         "Alertas dependem do celular, que pode silenciar o app",
         "Exige cuidado com senha, atualizações e acessos compartilhados",
-        "Preço atual não confirmado por nós"
+        "Sem tela dedicada: o celular vira o monitor"
       ],
       "specs": {
         "Tipo": "câmera Wi-Fi com aplicativo (Tapo)",
+        "Resolução": "Full HD (1080p)",
+        "Giro": "360° na horizontal e 114° na vertical",
         "Wi-Fi": "2,4 GHz",
-        "Gravação": "cartão microSD; nuvem opcional",
-        "Visão noturna": "infravermelha",
+        "Gravação": "cartão microSD de até 512 GB; nuvem opcional",
+        "Visão noturna": "sim",
         "Áudio": "nos dois sentidos",
         "Homologação Anatel": "confira o selo na embalagem ou no anúncio"
       },
-      "price": null,
-      "consensus": { "sources": [] },
+      "price": {
+        "min": 153,
+        "max": 153,
+        "asOf": "2026-12-20",
+        "note": "menor preço visto no comparador Zoom; muda toda semana"
+      },
+      "consensus": {
+        "sources": []
+      },
       "expert": [],
       "complaints": [],
       "reputation": null,
-      "offers": [],
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B07XLML2YS",
+          "url": "https://www.amazon.com.br/dp/B07XLML2YS"
+        }
+      ],
       "melissa": {
         "tested": false
       }
@@ -133,7 +170,9 @@
         "Homologação Anatel": "confira o selo na embalagem ou no anúncio"
       },
       "price": null,
-      "consensus": { "sources": [] },
+      "consensus": {
+        "sources": []
+      },
       "expert": [],
       "complaints": [],
       "reputation": null,
@@ -153,10 +192,10 @@
         "A TakTark virou a marca mais vista nas listas de babá eletrônica do Brasil, e a BM813 aparece com selo de mais vendida no Mercado Livre e como a mais bem avaliada entre as sem Wi-Fi em guias de compra de 2026. Como a nossa escolha principal, ela usa rádio próprio entre câmera e tela, sem internet no meio.",
         "Ela não é a escolha principal porque a TakTark é uma marca vendida principalmente em marketplace, e não conseguimos confirmar ficha técnica, homologação da Anatel nem a estrutura de assistência no Brasil. Para referência de preço, modelos TakTark com tela de 3,2 e 4,3 polegadas apareciam entre R$ 399,99 e R$ 469,99 num ranking brasileiro, e o modelo BM603 a partir de R$ 303."
       ],
-      "goodFor": "Quem quer uma babá com tela própria e sem Wi-Fi, bem colocada nos guias de compra, e aceita uma marca de marketplace.",
+      "goodFor": "Quem quer uma babá com tela própria e sem Wi-Fi, bem avaliada por quem comprou, e aceita uma marca de marketplace.",
       "pros": [
         "Sem Wi-Fi: funciona sem internet e sem conta",
-        "Uma das mais vendidas do Mercado Livre e bem avaliada em guias de compra de 2026",
+        "Uma das mais vendidas e bem avaliadas do Mercado Livre",
         "Linha com várias opções de tela e preço"
       ],
       "cons": [
@@ -171,7 +210,9 @@
         "Homologação Anatel": "confira no anúncio"
       },
       "price": null,
-      "consensus": { "sources": [] },
+      "consensus": {
+        "sources": []
+      },
       "expert": [],
       "complaints": [],
       "reputation": null,
@@ -213,7 +254,7 @@
     {
       "h": "Privacidade: o que pode dar errado com câmera Wi-Fi",
       "body": [
-        "Câmera conectada é um computador com lente apontada para o seu filho. Os riscos mais comuns não são hackers sofisticados: são senhas fracas ou repetidas de outros serviços vazados, aparelhos sem atualização e contas compartilhadas com gente que não precisava mais ter acesso. Já houve também, no exterior, falhas em servidores de marcas grandes que mostraram imagens de câmeras de um cliente para outro, corrigidas depois.",
+        "Câmera conectada é um computador com lente apontada para o seu filho. Os riscos mais comuns não são hackers sofisticados: são senhas fracas ou repetidas de outros serviços vazados, aparelhos sem atualização e contas compartilhadas com gente que não precisava mais ter acesso.",
         "Por isso preferimos câmeras que gravam em cartão de memória dentro do próprio aparelho, que funcionam sem assinatura de nuvem, que oferecem verificação em duas etapas no aplicativo e que recebem atualizações com frequência. Fuja de câmeras genéricas sem marca, vendidas como lâmpada ou mini câmera, que usam aplicativos de terceiros sem política de privacidade clara."
       ]
     },
@@ -234,7 +275,7 @@
     {
       "h": "Fio longe do berço: a regra de 1 metro",
       "body": [
-        "O risco físico mais sério de uma babá eletrônica é o cabo de energia. Bebês puxam e se enroscam em fios, e há casos de estrangulamento registrados no exterior. Instale a câmera e o cabo a pelo menos 1 metro do berço, de preferência na parede, com canaleta. Nunca prenda a câmera na grade do berço.",
+        "O risco físico mais sério de uma babá eletrônica é o cabo de energia. Bebês puxam e se enroscam em fios, com risco de estrangulamento. Instale a câmera e o cabo a pelo menos 1 metro do berço, de preferência na parede, com canaleta. Nunca prenda a câmera na grade do berço.",
         "Também não vale confiar em monitor de respiração ou de batimentos para prevenir morte súbita. A Academia Americana de Pediatria orienta não usar esses aparelhos com esse objetivo, porque não há evidência de que reduzam o risco. O que reduz o risco são as regras de sono seguro."
       ]
     },
@@ -272,7 +313,7 @@
     },
     {
       "name": "Monitores com sensor de respiração (meia ou faixa)",
-      "why": "Prometem alertar se o bebê parar de respirar, mas a Academia Americana de Pediatria orienta não usá-los para prevenir morte súbita, e os modelos mais famosos não são vendidos oficialmente no Brasil."
+      "why": "Prometem alertar se o bebê parar de respirar, mas a Academia Americana de Pediatria orienta não usar monitores de respiração como estratégia contra a morte súbita e evitar produtos que prometem reduzir esse risco."
     }
   ],
   "care": [
@@ -345,11 +386,6 @@
       "asOf": "2026-12-20"
     },
     {
-      "label": "Famyle: tipos e faixas de preço de babá eletrônica",
-      "url": "https://blog.famyle.com/tudo-sobre-baba-eletronica/",
-      "asOf": "2026-12-20"
-    },
-    {
       "label": "Techinter: as melhores babás eletrônicas para 2026",
       "url": "https://techinter.com.br/casa-inteligente/cameras-wifi/melhores-babas-eletronicas/",
       "asOf": "2026-12-20"
@@ -360,13 +396,33 @@
       "asOf": "2026-12-20"
     },
     {
-      "label": "Melhores para Comprar: Wi-Fi ou monitor dedicado",
-      "url": "https://melhoresparacomprar.com.br/melhor-baba-eletronica-2026",
+      "label": "TechTudo: babás eletrônicas da Motorola (mai. 2026)",
+      "url": "https://www.techtudo.com.br/listas/2026/05/babas-eletronicas-da-motorola-para-deixar-sua-rotina-mais-pratica-edqualcomprarie.ghtml",
       "asOf": "2026-12-20"
     },
     {
-      "label": "my-best Brasil: babás eletrônicas",
-      "url": "https://br.my-best.com/13164",
+      "label": "TechTudo: babás eletrônicas Motorola (2024)",
+      "url": "https://www.techtudo.com.br/listas/2024/06/baba-eletronica-motorola-modelos-para-monitorar-os-filhos-edqualcomprar.ghtml",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "TP-Link: ficha oficial da Tapo C200",
+      "url": "https://www.tapo.com/br/product/smart-camera/tapo-c200/",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Joia da Mamãe: a Motorola VM483 vale a pena?",
+      "url": "https://joiadamamae.com.br/baba-eletronica-motorola-vm483-vale-a-pena/",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Lei 13.709/2018 (LGPD), texto compilado no Planalto",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Academia Americana de Pediatria: recomendações de sono seguro (2022)",
+      "url": "https://www.aap.org/en/news-room/news-releases/aap/2022/american-academy-of-pediatrics-updates-safe-sleep-recommendations-back-is-best",
       "asOf": "2026-12-20"
     }
   ],

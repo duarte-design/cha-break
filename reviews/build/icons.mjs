@@ -1,136 +1,142 @@
-// Hand-drawn SVG product illustrations, one per product type. Colours come from CSS classes
-// (see .ill in site.css) so they follow light and dark themes.
-// Classes: ig ground shadow, ia body, is shadow plane, ih highlight, ic cobalt, icd deep cobalt,
-// iy ipê yellow, ik ink, iw glass.
+// Product drawings in the house style: owner's-manual line art. One ink line weight, sheet-white
+// bodies, shading by fine parallel hatching (the comb motif) and one zarcão part per drawing.
+// Colours and stroke widths come from CSS classes (see .ill in site.css), so the drawings follow
+// the light and dark schemes.
+// Classes: o body outline, k solid ink, z zarcão spot, s sheet fill, b tinted part, l line,
+// f fine line (hatching and detail), zl zarcão line.
+
+// Ground: a baseline plus two fine strokes, the way a draftsman marks the floor.
+const G = (a = 36, b = 204, y = 160) => `<path class="l" d="M${a} ${y}H${b}"/><path class="f" d="M${a + 16} ${y + 6}H${b - 16}M${a + 40} ${y + 11}H${b - 40}"/>`;
+
+const spokes = Array.from({ length: 16 }, (_, i) => {
+  const a = (i * Math.PI) / 8 + 0.2;
+  return `M${(120 + 13 * Math.cos(a)).toFixed(1)} ${(70 + 13 * Math.sin(a)).toFixed(1)}L${(120 + 55 * Math.cos(a)).toFixed(1)} ${(70 + 55 * Math.sin(a)).toFixed(1)}`;
+}).join('');
 
 const A = {
   airfryer: `
-  <ellipse class="ig" cx="118" cy="163" rx="82" ry="9"/>
-  <path class="ia" d="M64 60c0-22 16-36 40-36h32c24 0 40 14 40 36v84c0 10-6 16-16 16H80c-10 0-16-6-16-16z"/>
-  <path class="is" d="M150 26c16 4 26 16 26 34v84c0 10-6 16-16 16h-8z"/>
-  <path class="ih" d="M74 64c0-16 10-28 28-30" fill="none" stroke-width="5" stroke-linecap="round"/>
-  <g class="sk" stroke-width="3" stroke-linecap="round" opacity=".35"><path d="M100 34h40M104 42h32"/></g>
-  <rect class="ik" x="88" y="52" width="64" height="20" rx="8"/>
-  <circle class="iy" cx="100" cy="62" r="4"/><rect class="iw" x="110" y="58" width="16" height="8" rx="2"/><circle class="ic" cx="140" cy="62" r="5"/>
-  <rect class="is" x="70" y="86" width="100" height="66" rx="14"/>
-  <rect class="ia" x="74" y="90" width="92" height="58" rx="12"/>
-  <path class="ik" d="M98 108h44c6 0 10 4 10 10v2c0 5-4 8-9 8H97c-5 0-9-3-9-8v-2c0-6 4-10 10-10z"/>
-  <rect class="ic" x="100" y="114" width="40" height="5" rx="2.5"/>
-  <path class="ih" d="M80 98h40" stroke-width="3" stroke-linecap="round" opacity=".7"/>`,
+  ${G()}
+  <path class="o" d="M70 159V62c0-24 15-38 38-38h24c23 0 38 14 38 38v97z"/>
+  <path class="f" d="M158 58v97M164 64v91"/>
+  <path class="f" d="M106 33h28M110 38h20"/>
+  <rect class="k" x="90" y="46" width="56" height="18" rx="2"/>
+  <rect class="s" x="96" y="51" width="20" height="8"/>
+  <circle class="z" cx="134" cy="55" r="5.5"/>
+  <rect class="o" x="80" y="80" width="70" height="66" rx="4"/>
+  <path class="k" d="M97 98h36v14a5 5 0 0 1-5 5h-26a5 5 0 0 1-5-5z"/>
+  <path class="f" d="M88 136h54"/>`,
 
   vacuum: `
-  <ellipse class="ig" cx="120" cy="152" rx="96" ry="15"/>
-  <ellipse class="ik" cx="120" cy="128" rx="88" ry="30"/>
-  <ellipse class="ia" cx="120" cy="114" rx="88" ry="30"/>
-  <path class="is" d="M168 90c14 6 22 14 22 24 0 14-20 26-48 30 20-8 30-18 30-30 0-9-1-17-4-24z"/>
-  <ellipse class="ih" cx="96" cy="106" rx="40" ry="10"/>
-  <ellipse class="ic" cx="120" cy="102" rx="22" ry="9"/>
-  <ellipse class="icd" cx="120" cy="98" rx="15" ry="5"/>
-  <path d="M40 122c22 22 58 30 80 30s58-8 80-30" fill="none" class="sc" stroke-width="6" stroke-linecap="round"/>
-  <circle class="iy" cx="98" cy="126" r="4"/><circle class="iy" cx="142" cy="126" r="4"/>
-  <g class="sy" stroke-width="3" stroke-linecap="round"><path d="M52 146l-18 6M52 146l-14-12M52 146l-2 16M52 146l12 10"/></g>`,
+  ${G(22, 218, 161)}
+  <path class="o" d="M32 108v16c0 19 39 34 88 34s88-15 88-34v-16"/>
+  <path class="f" d="M168 143v11M177 139v12M186 134v12M194 128v11M201 120v10"/>
+  <ellipse class="o" cx="120" cy="108" rx="88" ry="33"/>
+  <path class="f" d="M50 121c14 10 39 16 70 16s56-6 70-16"/>
+  <path class="o" d="M97 92v9c0 5 10 9 23 9s23-4 23-9v-9"/>
+  <ellipse class="z" cx="120" cy="92" rx="23" ry="8.5"/>
+  <circle class="k" cx="120" cy="125" r="3.5"/>
+  <path class="f" d="M60 150l-17 5M60 150l-7 12M60 150l-19-4"/>`,
 
   purifier: `
-  <ellipse class="ig" cx="118" cy="163" rx="70" ry="8"/>
-  <rect class="ia" x="72" y="20" width="84" height="136" rx="18"/>
-  <path class="is" d="M134 21c13 2 22 10 22 22v92c0 12-9 20-22 21z"/>
-  <rect class="ic" x="72" y="20" width="84" height="26" rx="13"/>
-  <rect class="icd" x="72" y="36" width="84" height="10"/>
-  <rect class="iy" x="86" y="58" width="28" height="12" rx="3"/>
-  <circle class="ic" cx="134" cy="64" r="6"/>
-  <rect class="ik" x="98" y="88" width="34" height="14" rx="5"/>
-  <rect class="ik" x="108" y="100" width="10" height="12" rx="2"/>
-  <path class="ic" d="M113 116c3 4 4 6 4 8a4 4 0 0 1-8 0c0-2 1-4 4-8z"/>
-  <path class="iw" d="M96 130h34l-4 30h-26z"/>
-  <path class="ic" d="M98 144h30l-2 16h-26z" opacity=".55"/>`,
+  ${G()}
+  <rect class="o" x="76" y="20" width="88" height="139" rx="6"/>
+  <path class="k" d="M76 26a6 6 0 0 1 6-6h76a6 6 0 0 1 6 6v16H76z"/>
+  <rect class="z" x="88" y="54" width="28" height="11"/>
+  <circle class="o" cx="144" cy="59.5" r="7.5"/>
+  <path class="l" d="M144 59.5v-6"/>
+  <rect class="o" x="94" y="80" width="52" height="68" rx="3"/>
+  <path class="f" d="M100 86v56M106 86v56"/>
+  <path class="k" d="M110 80h20v11h-6v8h-8v-8h-6z"/>
+  <path class="z" d="M120 104c3 4 4.5 6.5 4.5 8.5a4.5 4.5 0 0 1-9 0c0-2 1.5-4.5 4.5-8.5z"/>
+  <path class="o" d="M109 122h22l-3 26h-16z"/>
+  <path class="f" d="M111 132h18"/>`,
 
   fan: `
-  <ellipse class="ig" cx="120" cy="166" rx="58" ry="7"/>
-  <ellipse class="ik" cx="120" cy="158" rx="46" ry="10"/>
-  <ellipse class="is" cx="120" cy="154" rx="46" ry="10"/>
-  <rect class="is" x="113" y="98" width="14" height="58" rx="4"/>
-  <rect class="ih" x="115" y="100" width="3" height="52" rx="1.5"/>
-  <circle class="ia" cx="120" cy="70" r="58"/>
-  <g fill="none" class="sc" stroke-width="2"><circle cx="120" cy="70" r="58" stroke-width="5"/><circle cx="120" cy="70" r="42" opacity=".35"/><circle cx="120" cy="70" r="26" opacity=".35"/></g>
-  <g class="ic"><path d="M120 70c-4-20 4-40 18-42 8 8 0 30-18 42z"/><path d="M120 70c20-6 40 2 42 16-8 8-30 2-42-16z" transform="rotate(10 120 70)"/><path d="M120 70c-14 16-36 20-46 10 2-12 24-18 46-10z"/></g>
-  <circle class="iy" cx="120" cy="70" r="10"/><circle class="ik" cx="120" cy="70" r="3"/>
-  <g class="sc" stroke-width="1.5" opacity=".3">${Array.from({ length: 12 }, (_, i) => { const a = (i * Math.PI) / 6; return `<path d="M${(120 + 12 * Math.cos(a)).toFixed(1)} ${(70 + 12 * Math.sin(a)).toFixed(1)}L${(120 + 56 * Math.cos(a)).toFixed(1)} ${(70 + 56 * Math.sin(a)).toFixed(1)}"/>`; }).join('')}</g>`,
+  ${G(48, 192)}
+  <path class="k" d="M76 159v-1a6 6 0 0 1 6-6h76a6 6 0 0 1 6 6v1z"/>
+  <rect class="o" x="113" y="122" width="14" height="30"/>
+  <circle class="o" cx="120" cy="70" r="56"/>
+  <path class="b" d="M120 70c-6-20 2-40 16-44 8 9 2 31-16 44z"/>
+  <path class="b" d="M120 70c20-5 39 4 42 18-9 8-31 1-42-18z"/>
+  <path class="b" d="M120 70c-13 16-34 20-45 11 3-12 24-19 45-11z"/>
+  <path class="f" d="${spokes}"/>
+  <circle class="f" cx="120" cy="70" r="40"/>
+  <circle class="z" cx="120" cy="70" r="11"/>`,
 
   bottle: `
-  <ellipse class="ig" cx="118" cy="164" rx="44" ry="7"/>
-  <rect class="ic" x="90" y="44" width="58" height="116" rx="16"/>
-  <path class="icd" d="M130 45c10 2 18 9 18 20v80c0 9-7 15-18 15z"/>
-  <rect class="ih" x="97" y="56" width="6" height="88" rx="3" opacity=".5"/>
-  <rect class="ik" x="94" y="20" width="50" height="30" rx="8"/>
-  <path d="M142 28h12a10 10 0 0 1 10 10v10a10 10 0 0 1-10 10h-8" fill="none" class="sk" stroke-width="7" stroke-linecap="round"/>
-  <rect class="iy" x="90" y="118" width="58" height="9"/>
-  <circle class="ia" cx="119" cy="88" r="10"/><path d="M114 88l4 4 7-8" fill="none" class="sc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+  ${G(52, 188)}
+  <path class="o" d="M92 62c0-9 6-16 15-16h26c9 0 15 7 15 16v87c0 6-4 10-10 10h-36c-6 0-10-4-10-10z"/>
+  <path class="f" d="M136 58v52M142 64v46M136 126v28M142 126v24"/>
+  <path class="z" d="M92 112h56v11H92z"/>
+  <rect class="k" x="99" y="22" width="42" height="24" rx="3"/>
+  <path class="l" d="M141 30h9a9 9 0 0 1 9 9v10"/>
+  <path class="f" d="M103 72h20v28h-20z"/>`,
 
   earbuds: `
-  <ellipse class="ig" cx="120" cy="158" rx="74" ry="9"/>
-  <path class="is" d="M74 96c0-30 20-46 46-46s46 16 46 46z"/>
-  <path class="ih" d="M86 84c2-14 14-24 30-26" fill="none" stroke-width="4" stroke-linecap="round" opacity=".6"/>
-  <rect class="ia" x="70" y="90" width="100" height="64" rx="30"/>
-  <path class="is" d="M146 91c14 4 24 16 24 31v2c0 16-10 27-24 30z"/>
-  <path d="M74 104h92" class="sk" stroke-width="2" opacity=".25"/>
-  <circle class="iy" cx="120" cy="134" r="3.5"/>
-  <g><rect class="ia" x="96" y="76" width="10" height="26" rx="5"/><circle class="ia" cx="101" cy="78" r="13"/><ellipse class="ik" cx="96" cy="74" rx="5" ry="6"/></g>
-  <g><rect class="ia" x="134" y="76" width="10" height="26" rx="5"/><circle class="ia" cx="139" cy="78" r="13"/><ellipse class="ik" cx="144" cy="74" rx="5" ry="6"/></g>`,
+  ${G(40, 200)}
+  <rect class="o" x="64" y="89" width="112" height="70" rx="24"/>
+  <path class="l" d="M64 113h112"/>
+  <circle class="z" cx="120" cy="136" r="4.5"/>
+  <path class="f" d="M158 122v28M164 124v22"/>
+  <rect class="o" x="91" y="44" width="11" height="36" rx="5.5"/>
+  <circle class="o" cx="96.5" cy="42" r="15"/>
+  <ellipse class="k" cx="87" cy="38" rx="5" ry="7.5" transform="rotate(-24 87 38)"/>
+  <rect class="o" x="138" y="44" width="11" height="36" rx="5.5"/>
+  <circle class="o" cx="143.5" cy="42" r="15"/>
+  <ellipse class="k" cx="153" cy="38" rx="5" ry="7.5" transform="rotate(24 153 38)"/>`,
 
   carseat: `
-  <ellipse class="ig" cx="120" cy="163" rx="84" ry="9"/>
-  <path class="ik" d="M54 154h132l-10-24H66z"/>
-  <path class="ic" d="M70 132c-8-40-4-76 10-96 6-9 16-12 28-10l14 3c8 2 10 8 9 16l-9 56 46 3c14 1 22 8 22 20v8z"/>
-  <path class="icd" d="M150 102c14 1 22 8 22 20v10h-26z"/>
-  <path class="ia" d="M82 126c-6-34-2-62 8-78 4-6 10-8 18-7l6 1c4 1 5 4 4 8l-10 60 40 4c8 1 12 5 12 12z"/>
-  <g class="sy" stroke-width="5" stroke-linecap="round" fill="none"><path d="M98 54l10 50"/><path d="M114 58l-6 46"/></g>
-  <rect class="iy" x="100" y="100" width="16" height="10" rx="3"/>
-  <path class="ih" d="M80 44c4-8 10-12 18-13" fill="none" stroke-width="4" stroke-linecap="round" opacity=".6"/>`,
+  ${G(30, 210)}
+  <path class="k" d="M58 159l8-22h108l8 22z"/>
+  <path class="o" d="M72 137c-8-40-5-77 8-97 6-9 15-12 26-10l14 3c8 2 10 8 9 16l-9 54 44 3c13 1 21 8 21 20v11z"/>
+  <path class="l" d="M88 133c-6-32-3-59 6-77 3-6 8-9 15-8l5 1"/>
+  <path class="f" d="M146 116v19M153 117v18M160 118v17M167 120v15M174 124v11"/>
+  <path class="zl" d="M101 56l8 46M116 60l-7 42"/>
+  <rect class="z" x="101" y="100" width="16" height="11"/>`,
 
   monitor: `
-  <ellipse class="ig" cx="120" cy="160" rx="96" ry="9"/>
-  <ellipse class="ik" cx="72" cy="152" rx="26" ry="7"/>
-  <rect class="is" x="66" y="112" width="12" height="40" rx="4"/>
-  <circle class="ia" cx="72" cy="90" r="30"/>
-  <path class="is" d="M88 65a30 30 0 0 1 0 50c6-8 8-16 8-25s-2-17-8-25z"/>
-  <circle class="ik" cx="72" cy="90" r="13"/><circle class="ic" cx="72" cy="90" r="6"/><circle class="ih" cx="69" cy="87" r="2"/>
-  <circle class="iy" cx="92" cy="70" r="3"/>
-  <rect class="ik" x="116" y="62" width="100" height="88" rx="12"/>
-  <rect class="iw" x="124" y="70" width="84" height="58" rx="6"/>
-  <path class="iy" d="M186 78a10 10 0 1 0 8 16 8 8 0 1 1-8-16z"/>
-  <g class="sc" stroke-width="2.5" stroke-linecap="round"><path d="M134 120v-20M146 120v-20M158 120v-20M170 120v-20"/><path d="M130 100h44" /></g>
-  <circle class="ia" cx="152" cy="140" r="4"/><circle class="ia" cx="168" cy="140" r="4"/><circle class="iy" cx="184" cy="140" r="4"/>`,
+  ${G(26, 222)}
+  <path class="k" d="M44 159v-5a4 4 0 0 1 4-4h44a4 4 0 0 1 4 4v5z"/>
+  <rect class="o" x="64" y="116" width="12" height="34"/>
+  <circle class="o" cx="70" cy="88" r="30"/>
+  <circle class="k" cx="70" cy="88" r="13"/>
+  <circle class="s" cx="65.5" cy="83.5" r="3.5"/>
+  <circle class="z" cx="91" cy="66" r="4"/>
+  <path class="l" d="M200 60V36"/>
+  <rect class="o" x="118" y="60" width="96" height="99" rx="6"/>
+  <rect class="o" x="128" y="70" width="76" height="52"/>
+  <path class="f" d="M138 112V94M150 112V94M162 112V94M174 112V94M134 94h44M134 112h44"/>
+  <path class="z" d="M191 77a9 9 0 1 0 7 14 7 7 0 1 1-7-14z"/>
+  <circle class="o" cx="146" cy="141" r="5.5"/><circle class="o" cx="166" cy="141" r="5.5"/><circle class="z" cx="186" cy="141" r="5.5"/>`,
 
   stroller: `
-  <ellipse class="ig" cx="122" cy="165" rx="90" ry="8"/>
-  <g fill="none" class="sk" stroke-width="6" stroke-linecap="round"><path d="M188 34l-18 118"/><path d="M160 98l-84 54"/><path d="M96 132l74-6"/></g>
-  <rect class="ik" x="180" y="26" width="26" height="12" rx="6" transform="rotate(-20 193 32)"/>
-  <path class="ic" d="M66 92c2 34 22 42 46 42h46c12 0 18-8 18-22V92z"/>
-  <path class="icd" d="M160 92h16v20c0 14-6 22-18 22h-8c10-4 10-14 10-22z"/>
-  <path class="icd" d="M66 92c0-30 22-50 58-52l10 52z"/>
-  <path class="ih" d="M76 80c4-18 18-30 40-32" fill="none" stroke-width="4" stroke-linecap="round" opacity=".5"/>
-  <g class="sc" stroke-width="2" opacity=".5" fill="none"><path d="M124 40l-36 52"/><path d="M124 40l-52 40"/></g>
-  <rect class="iy" x="104" y="104" width="34" height="6" rx="3"/>
-  <circle class="ik" cx="80" cy="150" r="15"/><circle class="ia" cx="80" cy="150" r="5"/>
-  <circle class="ik" cx="170" cy="150" r="15"/><circle class="ia" cx="170" cy="150" r="5"/>`,
+  ${G(40, 212)}
+  <path class="l" d="M190 36l-17 108M162 100l-80 44M98 133l73-6"/>
+  <rect class="k" x="181" y="24" width="27" height="12" rx="6" transform="rotate(-20 194.5 30)"/>
+  <path class="o" d="M66 92c2 30 20 41 44 41h48c12 0 18-8 18-22V92z"/>
+  <path class="o" d="M66 92c0-30 22-50 58-52l10 52z"/>
+  <path class="f" d="M124 40L90 92M124 40L74 78M124 40l-12 52"/>
+  <path class="z" d="M104 104h36v9h-36z"/>
+  <circle class="o" cx="80" cy="146" r="14"/><circle class="k" cx="80" cy="146" r="4"/>
+  <circle class="o" cx="172" cy="146" r="14"/><circle class="k" cx="172" cy="146" r="4"/>`,
 
   backpack: `
-  <ellipse class="ig" cx="120" cy="164" rx="66" ry="8"/>
-  <path d="M96 40c0-14 10-22 24-22s24 8 24 22" fill="none" class="sk" stroke-width="7" stroke-linecap="round"/>
-  <rect class="ic" x="70" y="36" width="100" height="124" rx="30"/>
-  <path class="icd" d="M146 38c14 4 24 16 24 30v62c0 16-10 28-24 30z"/>
-  <path class="ih" d="M80 70c0-14 8-24 20-28" fill="none" stroke-width="5" stroke-linecap="round" opacity=".5"/>
-  <rect class="iy" x="84" y="98" width="72" height="50" rx="14"/>
-  <path d="M90 112h60" class="sk" stroke-width="2.5" opacity=".5"/>
-  <rect class="ik" x="114" y="106" width="12" height="10" rx="3"/>
-  <rect class="ia" x="96" y="56" width="48" height="26" rx="10" opacity=".9"/>`,
+  ${G(44, 196)}
+  <path class="l" d="M98 40c0-13 9-21 22-21s22 8 22 21"/>
+  <rect class="o" x="70" y="38" width="100" height="121" rx="26"/>
+  <path class="f" d="M86 72c7-12 20-18 34-18s27 6 34 18"/>
+  <rect class="k" x="104" y="76" width="32" height="11" rx="1.5"/>
+  <rect class="o" x="84" y="100" width="72" height="46" rx="8"/>
+  <path class="l" d="M92 114h56"/>
+  <rect class="z" x="114" y="108" width="12" height="12"/>
+  <path class="f" d="M161 74v66M166 82v50"/>`,
 
   box: `
-  <ellipse class="ig" cx="120" cy="160" rx="80" ry="9"/>
-  <path class="ia" d="M60 66l60-26 60 26v74l-60 22-60-22z"/>
-  <path class="is" d="M120 92l60-26v74l-60 22z"/>
-  <path class="ih" d="M60 66l60 26 60-26-60-26z"/>
-  <path class="iy" d="M90 53l60 26v18l-12 5V84L78 58z"/>`,
+  ${G(34, 206, 163)}
+  <path class="o" d="M60 68l60-26 60 26v70l-60 22-60-22z"/>
+  <path class="l" d="M60 68l60 26 60-26M120 94v66"/>
+  <path class="f" d="M132 96v58M144 91v59M156 86v59M168 81v60"/>
+  <path class="z" d="M92 54l60 26v16l-12 5V86L80 59z"/>`,
 };
 
 const ALIASES = {
@@ -151,38 +157,21 @@ export function artKey(key, fallback) {
 export function art(key, { label = '', cls = '' } = {}) {
   const k = A[key] ? key : 'box';
   const a11y = label ? `role="img" aria-label="${label.replace(/"/g, '&quot;')}"` : 'aria-hidden="true"';
-  return `<svg class="ill ${cls}" viewBox="0 0 240 180" ${a11y}>${A[k]}</svg>`;
+  return `<svg class="ill ${cls}" viewBox="0 0 240 180" ${a11y} focusable="false">${A[k]}</svg>`;
 }
 
-// The home page picture: a testing bench with products, a checklist and the seal.
-export function heroArt(brand) {
-  const g = (k, x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">${A[k]}</g>`;
-  return `<svg class="ill hero-ill" viewBox="0 0 600 420" role="img" aria-label="Bancada de testes com air fryer, garrafa térmica, fone de ouvido, babá eletrônica e uma prancheta com itens marcados">
-  <rect class="iwall" x="0" y="0" width="600" height="330" rx="28"/>
-  <g class="sc" opacity=".14" fill="none" stroke-width="2">${Array.from({ length: 6 }, (_, i) => `<path d="M${40 + i * 92} 20v300"/>`).join('')}${Array.from({ length: 4 }, (_, i) => `<path d="M20 ${40 + i * 88}h560"/>`).join('')}</g>
-  <rect class="itop" x="10" y="322" width="580" height="22" rx="8"/>
-  <rect class="iside" x="10" y="340" width="580" height="16" rx="4"/>
-  <rect class="iside" x="44" y="352" width="18" height="60" rx="4"/><rect class="iside" x="538" y="352" width="18" height="60" rx="4"/>
-  ${g('airfryer', 40, 150, 1.1)}
-  ${g('bottle', 230, 158, 1.0)}
-  ${g('monitor', 330, 186, 1.05)}
-  ${g('earbuds', 220, 248, 0.55)}
-  <g transform="translate(430 40) rotate(6)">
-    <rect class="ik" x="0" y="0" width="128" height="160" rx="10"/>
-    <rect class="ia" x="8" y="14" width="112" height="140" rx="6"/>
-    <rect class="is" x="40" y="-8" width="48" height="18" rx="6"/>
-    ${[0, 1, 2, 3].map((i) => `<path d="M20 ${42 + i * 28}l6 6 12-12" fill="none" class="${i < 3 ? 'sc' : 'sk'}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" ${i < 3 ? '' : 'opacity=".25"'}/><rect class="is" x="46" y="${36 + i * 28}" width="${60 - i * 6}" height="8" rx="4"/>`).join('')}
-  </g>
-  <g transform="translate(470 250) rotate(-12)">
-    <circle class="iy" r="50"/>
-    <circle r="40" fill="none" class="sk" stroke-width="2" stroke-dasharray="3 5" opacity=".7"/>
-    <path d="M-18 0l12 12 24-26" fill="none" class="sk" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  </svg>`;
+// The front-page ornament, the "fio-pente": a comb spine with fine teeth, one of them in zarcão.
+// The drawing is 2400 units wide and is cropped (never squeezed) to the page width, so the teeth
+// keep the same spacing on a phone and on a wide monitor.
+export function heroArt() {
+  const W = 2400, step = 9, mark = 6 + step * 22;
+  let teeth = '';
+  for (let x = 6; x < W; x += step) if (x !== mark) teeth += `M${x} 12V48`;
+  return `<svg class="comb" viewBox="0 0 ${W} 54" preserveAspectRatio="xMinYMin slice" aria-hidden="true" focusable="false"><path class="c-s" d="M0 0H${W}V12H0z"/><path class="c-t" d="${teeth}"/><path class="c-z" d="M${mark} 12V48"/></svg>`;
 }
 
-// Tile motif (azulejo) used as a background pattern, returned as a CSS data URI.
+// Comb-tooth pattern as a CSS data URI (fine vertical strokes), for print or social images.
 export function tilePattern(color) {
   const c = encodeURIComponent(color);
-  return `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='${c}' stroke-width='1.4'%3E%3Cpath d='M28 6c6 8 6 14 0 22-6-8-6-14 0-22zM28 50c-6-8-6-14 0-22 6 8 6 14 0 22zM6 28c8-6 14-6 22 0-8 6-14 6-22 0zM50 28c-8 6-14 6-22 0 8-6 14-6 22 0z'/%3E%3Ccircle cx='28' cy='28' r='3'/%3E%3Cpath d='M0 0h56v56H0z' opacity='.5'/%3E%3C/g%3E%3C/svg%3E")`;
+  return `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='36' viewBox='0 0 9 36'%3E%3Cpath d='M4.5 0V34' stroke='${c}' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")`;
 }

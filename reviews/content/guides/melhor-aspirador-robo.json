@@ -79,7 +79,7 @@
       "name": "Xiaomi Robot Vacuum E10",
       "brand": "Xiaomi",
       "model": "E10",
-      "summary": "Um robô de verdade, com app e pano, pelo preço de entrada: ótimo em piso liso, mais limitado em casa grande.",
+      "summary": "Um robô completo, com app e pano, pelo preço de entrada: ótimo em piso liso, mais limitado em casa grande.",
       "why": [
         "Se o orçamento não chega no S20, o E10 é a forma mais segura de ter um robô decente. O AnalisaMelhor o descreve como um dos mais competentes da faixa de preço em piso liso, e a Casa dos Eletrodomésticos deu nota 8,0 em custo-benefício. A autonomia anunciada é de até 110 minutos, e ele aspira e passa pano.",
         "A grande diferença para o S20 é a navegação: o E10 não tem a torre de laser, então limpa em zigue-zague, demora mais e tende a deixar pontos sem passar em casas com muitos cômodos. Para um apartamento pequeno ou médio, com piso liso e pouca coisa no chão, a diferença pesa pouco.",
@@ -248,7 +248,7 @@
     "Preço justo para o que entrega."
   ],
   "howWeAnalyzed": [
-    "Ainda não testamos estes robôs em casa. Este guia é uma análise: lemos o teste com medições do Buskando, os comparativos do AnalisaMelhor, da Casa dos Eletrodomésticos e da Promobit, a análise publicada pelo Mercado Livre e as fichas técnicas e avaliações de clientes nas lojas, vistas em dezembro de 2026.",
+    "Estes robôs ainda não passaram por teste prático da equipe. Este guia é uma análise: lemos o teste com medições do Buskando, os comparativos do AnalisaMelhor, da Casa dos Eletrodomésticos e da Promobit, a análise publicada pelo Mercado Livre e as fichas técnicas e avaliações de clientes nas lojas, vistas em dezembro de 2026.",
     "Demos mais peso a quem mediu (sucção real, cobertura, autonomia) do que a listas de ofertas, e desconfiamos de números de caixa: no único teste que mediu sucção, o resultado ficou um terço abaixo do anunciado.",
     "Robô aspirador tem muitos anúncios de importação no Brasil. Separamos versões nacionais, homologadas pela Anatel e com garantia local, de revendas internacionais, e lemos os relatos de compradores só para entender problemas de compra, como código de modelo trocado e unidade de mostruário. Não exibimos notas de lojas neste guia porque não temos números que possamos publicar.",
     "Preço muda toda semana, então não fixamos uma faixa neste guia: confira o valor atualizado nos links de cada loja."
@@ -299,7 +299,7 @@
     },
     {
       "name": "Roborock S8+ e S8 Pro Ultra",
-      "why": "O mesmo robô da nossa escolha upgrade com bases maiores: a do S8+ esvazia o pó; a do Pro Ultra também lava e seca o pano. Pague pela base só se for usar de verdade, porque ela encarece bastante o conjunto."
+      "why": "O mesmo robô da nossa escolha upgrade com bases maiores: a do S8+ esvazia o pó; a do Pro Ultra também lava e seca o pano. Pague pela base só se for usá-la com frequência, porque ela encarece bastante o conjunto."
     },
     {
       "name": "Roborock S8 Max Ultra",
@@ -354,8 +354,8 @@
     }
   ],
   "upcoming": [
-    "Vamos testar as escolhas em casa num mesmo percurso, com piso de porcelanato, tapete baixo, pelo de pet e fios no chão, medindo cobertura, tempo de limpeza e ruído.",
-    "Vamos conferir de perto o WAP Robot W90 e o KaBuM! Smart 700, que aparecem como opções baratas em várias listas, para ver se algum merece a vaga do E10.",
+    "Teste prático planejado: todas as escolhas em um mesmo percurso, com piso de porcelanato, tapete baixo, pelo de pet e fios no chão, medindo cobertura, tempo de limpeza e ruído.",
+    "Vamos avaliar o WAP Robot W90 e o KaBuM! Smart 700, que aparecem como opções baratas em várias listas, para ver se algum merece a vaga do E10.",
     "Acompanhamos os lançamentos da linha S da Xiaomi e da Roborock para 2027."
   ],
   "sources": [

@@ -31,7 +31,7 @@ if (strict && bad.size) { console.error(`\n${bad.size} guia(s) inválido(s). Bui
 const guides = brandify(raw.filter((g) => !bad.has(g._file)), brand);
 const cats = readJSON('content/categories.json');
 const opt = (p, d) => (exists(p) ? brandify(readJSON(p), brand) : d);
-const ctx = { cfg, cats, guides, preview, bench: opt('content/bench.json', {}), deals: opt('content/deals.json', { items: [] }), queue: opt('content/queue.json', []) };
+const ctx = { cfg, cats, guides, preview, hasOg: fs.existsSync(path.join(ROOT, 'assets/og.png')), bench: opt('content/bench.json', {}), deals: opt('content/deals.json', { items: [] }), queue: opt('content/queue.json', []) };
 
 // 2. Fresh output folder.
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -70,7 +70,7 @@ for (const f of fs.readdirSync(ASSETS)) fs.copyFileSync(path.join(ASSETS, f), pa
 // Melissa's test photos (already resized and stripped of EXIF by the pipeline).
 const FOTOS = path.join(ROOT, 'content/fotos');
 if (fs.existsSync(FOTOS)) fs.cpSync(FOTOS, path.join(OUT, 'fotos'), { recursive: true });
-writeFile(OUT, 'assets/favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><style>.m1{fill:#1740b8}.m2{stroke:#fff}.m3{stroke:#ffcf33}</style>${logoMark().replace(/^<svg[^>]*>|<\/svg>$/g, '')}</svg>`);
+writeFile(OUT, 'assets/favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><style>.bg{fill:#F1F3EC}.m1{fill:#131816}.m3{fill:#C2381A}@media(prefers-color-scheme:dark){.bg{fill:#131816}.m1{fill:#E9EEE7}.m3{fill:#FF7B54}}</style><rect class="bg" width="64" height="64"/><g transform="translate(5 12)">${logoMark().replace(/^<svg[^>]*>|<\/svg>$/g, '')}</g></svg>`);
 
 // 5. Search index, feed, sitemap, robots.
 const index = guides.map((g) => ({
@@ -93,7 +93,7 @@ writeFile(OUT, 'sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map((p) => `<url><loc>${esc(abs(p.loc))}</loc>${p.lastmod ? `<lastmod>${p.lastmod}</lastmod>` : ''}<priority>${p.priority}</priority></url>`).join('\n')}
 </urlset>`);
-writeFile(OUT, 'robots.txt', `User-agent: *\nAllow: /\nDisallow: /busca/\n\nSitemap: ${abs('sitemap.xml')}\n`);
+writeFile(OUT, 'robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${abs('sitemap.xml')}\n`);
 writeFile(OUT, '.nojekyll', '');
 if (cfg.customDomain) writeFile(OUT, 'CNAME', `${cfg.customDomain}\n`);
 

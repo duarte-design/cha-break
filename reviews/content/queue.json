@@ -10,7 +10,7 @@
    "protetor solar infantil fps 50"
   ],
   "season": "Dez a fev",
-  "testIdea": "Textura, mancha branca, aceitação das crianças. FPS só de testes de laboratório.",
+  "testIdea": "Textura, mancha branca, aceitação no uso. FPS só de testes de laboratório.",
   "status": "hold",
   "holdReason": "Cosmético ou produto regulado pela Anvisa: só com revisão humana e fontes oficiais (memo jurídico)."
  },
@@ -24,7 +24,7 @@
    "piscina inflável para criança"
   ],
   "season": "Dez a fev",
-  "testIdea": "Tempo de montagem, vazamento, veredito das crianças. Ótimas fotos.",
+  "testIdea": "Tempo de montagem, vazamento, resistência no uso. Teste prático com fotos.",
   "status": "queued"
  },
  {
@@ -221,7 +221,7 @@
  },
  {
   "slug": "presentes-dia-das-maes",
-  "title": "Presentes para o Dia das Mães que a gente recomenda",
+  "title": "Presentes para o Dia das Mães: nossas recomendações",
   "category": "casa",
   "priority": 11,
   "keywords": [
@@ -254,7 +254,7 @@
    "mofo em casa"
   ],
   "season": "Inverno no Sul",
-  "testIdea": "Ângulo de Curitiba: litros por dia, consumo.",
+  "testIdea": "Teste prático em clima úmido: litros por dia, consumo.",
   "status": "queued"
  },
  {
@@ -278,7 +278,7 @@
    "melhor bomba tira leite elétrica"
   ],
   "season": "Ano todo",
-  "testIdea": "Precisa de testadora convidada.",
+  "testIdea": "Teste prático depende de testadora convidada.",
   "status": "queued"
  },
  {
@@ -344,7 +344,7 @@
  },
  {
   "slug": "presentes-dia-das-criancas",
-  "title": "Presentes para o Dia das Crianças que a gente recomenda",
+  "title": "Presentes para o Dia das Crianças: nossas recomendações",
   "category": "bebe-e-criancas",
   "priority": 1,
   "keywords": [

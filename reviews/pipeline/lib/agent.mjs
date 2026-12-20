@@ -15,13 +15,15 @@ export const webTools = ({ searches = 20, fetches = 12 } = {}) => [
 ];
 
 const usage = { input: 0, output: 0, cacheRead: 0, cacheWrite: 0, searches: 0, calls: 0 };
+// Hard ceilings per script run, across every call and resume (override with PF_MAX_SEARCHES / PF_MAX_CALLS).
+const LIMITS = { searches: Number(process.env.PF_MAX_SEARCHES) || 60, calls: Number(process.env.PF_MAX_CALLS) || 24 };
 export const getUsage = () => ({ ...usage });
 
 // Fill {{placeholders}} in a prompt file from reviews/pipeline/prompts.
 export function prompt(name, vars = {}) {
   let text = fs.readFileSync(path.join(ROOT, 'pipeline/prompts', `${name}.md`), 'utf8');
   const all = { marca: cfg.brand.name, fundadora: cfg.brand.founder, ...vars };
-  for (const [k, v] of Object.entries(all)) text = text.replaceAll(`{{${k}}}`, String(v ?? ''));
+  for (const [k, v] of Object.entries(all)) text = text.replaceAll(`{{${k}}}`, () => String(v ?? ''));
   return text;
 }
 
@@ -31,7 +33,11 @@ export const systemPrompt = () => prompt('regras-editoriais');
 // so a caller can append a follow-up (for example, validation errors to fix).
 export async function run({ system = systemPrompt(), messages, tools, effort = 'high', maxTokens = 64000, label = 'agente' }) {
   const convo = [...messages];
-  for (let turn = 0; turn < 16; turn++) {
+  for (let turn = 0; turn < 8; turn++) {
+    if (usage.calls >= LIMITS.calls) throw new Error(`${label}: limite de ${LIMITS.calls} chamadas por execução atingido`);
+    const budgetLeft = Math.max(0, LIMITS.searches - usage.searches);
+    const turnTools = tools?.map((t) => (t.type?.startsWith('web_search') ? { ...t, max_uses: Math.min(t.max_uses || budgetLeft, budgetLeft) } : t))
+      .filter((t) => !(t.type?.startsWith('web_search') && t.max_uses === 0));
     const stream = client.beta.messages.stream({
       model: MODEL,
       max_tokens: maxTokens,
@@ -40,7 +46,8 @@ export async function run({ system = systemPrompt(), messages, tools, effort = '
       thinking: { type: 'adaptive' },
       output_config: { effort },
       system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
-      ...(tools?.length ? { tools } : {}),
+      cache_control: { type: 'ephemeral' }, // also caches the growing transcript between resumes
+      ...(turnTools?.length ? { tools: turnTools } : {}),
       messages: convo,
     });
     const msg = await stream.finalMessage();

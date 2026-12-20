@@ -37,8 +37,14 @@ jobs:
       SLUG: ${{ inputs.slug }}
       INPUT_TASK: ${{ inputs.tarefa }}
       SCHEDULE: ${{ github.event.schedule }}
+      REF: ${{ github.ref_name }}
     steps:
       - uses: actions/checkout@v4
+      - name: Etiquetas dos formulários
+        run: |
+          gh label create teste-melissa --color 0b6e4f --description "Formulário de teste prático" 2>/dev/null || true
+          gh label create guia-novo --color 8a5a00 --description "Pedido de guia novo" 2>/dev/null || true
+          gh label create relatorio --color 333333 --description "Relatório semanal" 2>/dev/null || true
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm, cache-dependency-path: reviews/pipeline/package-lock.json }
       - name: Escolher tarefa
@@ -72,11 +78,12 @@ jobs:
         if: steps.pick.outputs.task == 'relatorio'
         run: |
           node reviews/pipeline/weekly-report.mjs > /tmp/relatorio.md
-          gh label create relatorio --color 1740b8 --description "Relatório semanal" 2>/dev/null || true
           gh issue create --title "Relatório da semana, $(date +%d/%m/%Y)" --label relatorio --body-file /tmp/relatorio.md
       - name: Salvar
         id: save
-        if: steps.pick.outputs.skip != 'true' && steps.pick.outputs.task != 'relatorio'
+        if: always() && steps.pick.outputs.skip != 'true' && steps.pick.outputs.task != 'relatorio'
+        env:
+          PENDING_SLUG: ${{ steps.run.outputs.slug }}
         run: |
           git add reviews/content
           if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
@@ -87,10 +94,15 @@ jobs:
           if [ "${{ steps.run.outputs.review }}" = "true" ] || [ "$AUTO" != "true" ]; then
             BR="pentefino/revisao-$(date +%Y%m%d-%H%M)"
             git checkout -b "$BR" && git commit -m "$MSG" && git push origin "$BR"
-            gh pr create --title "$MSG (precisa de revisão humana)" --body "Guia de categoria sensível ou publicação automática desligada. Leia, confira as fontes e faça o merge para publicar." --head "$BR"
+            gh pr create --base "$REF" --head "$BR" --title "$MSG (precisa de revisão humana)" --body "Guia de categoria sensível ou publicação automática desligada. Leia, confira as fontes e faça o merge para publicar."
+            # Tell the scheduled agents on the main branch to leave this guide alone while the PR is open.
+            git checkout "$REF"
+            SLUG="$PENDING_SLUG" node -e "const f='reviews/content/review-pending.json',fs=require('fs');const l=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):[];const s=process.env.SLUG;if(s&&!l.some(x=>x.slug===s))l.push({slug:s,since:new Date().toISOString().slice(0,10)});fs.writeFileSync(f,JSON.stringify(l,null,1)+'\n')"
+            git add reviews/content/review-pending.json
+            git diff --cached --quiet || { git commit -m "Pente Fino: $PENDING_SLUG em revisão" && git pull --rebase origin "$REF" && git push origin "HEAD:$REF"; }
           else
             git commit -m "$MSG"
-            git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}"
+            git pull --rebase origin "$REF" && git push origin "HEAD:$REF"
             echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi
   site:

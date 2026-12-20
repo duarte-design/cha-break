@@ -23,14 +23,26 @@ export function normalizeGuide(g, { slug, category, published }) {
   out.published = published || g.published || todayISO();
   out.updated = todayISO();
   delete out.changeNote;
-  for (const p of out.picks || []) if (!p.melissa) p.melissa = { tested: false };
-  out.status = (out.picks || []).some((p) => p.melissa?.tested) ? 'testado' : 'analisado';
+  // Only a real test (the intake form) can mark a pick as tested; the model never can.
+  for (const p of out.picks || []) {
+    p.melissa = { tested: false };
+    for (const o of p.offers || []) delete o.affiliateUrl;
+  }
+  out.status = 'analisado';
   return out;
 }
 
 export function addChange(g, note) {
   g.changelog = [{ date: todayISO(), note }, ...(g.changelog || [])].slice(0, 30);
   return g;
+}
+
+export const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+// Guides waiting in a human-review pull request: the scheduled agents leave them alone.
+export function pendingReview() {
+  const today = todayISO();
+  return readOpt('content/review-pending.json', []).filter((x) => (new Date(today) - new Date(x.since)) / 86400000 < 30).map((x) => x.slug);
 }
 
 // Safety categories always go to a human before publishing (see legal memo).
