@@ -51,5 +51,5 @@ Five specialist agents reviewed the Learning Library (learning science, AI featu
 11. **FSRS weight tuning** from your own review log after about 1,000 reviews. M / M
 
 ## Open decisions for Rafael
-- Point the weekly Dona Marocas agent at Lume (and retire the old Learning Library), or keep both for a while.
-- Keep the current weekday rotation, or let Lume pick the topic each day (least recently studied).
+- Done Dec 20: the weekly Dona Marocas agent now writes curated chapters into Lume (with pretests, recall checks, graded explain-backs and cards). The old Learning Library is a read-only archive.
+- Decided Dec 20: keep Rafael's weekday rotation (meta/rotation).
