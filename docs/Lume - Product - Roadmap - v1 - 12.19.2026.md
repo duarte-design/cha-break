@@ -53,3 +53,15 @@ Five specialist agents reviewed the Learning Library (learning science, AI featu
 ## Open decisions for Rafael
 - Done Dec 20: the weekly Dona Marocas agent now writes curated chapters into Lume (with pretests, recall checks, graded explain-backs and cards). The old Learning Library is a read-only archive.
 - Decided Dec 20: keep Rafael's weekday rotation (meta/rotation).
+
+## v1.1 review round (Dec 20, 2026)
+
+Five reviewers (learning science, prompts, bugs, design, accessibility). Shipped:
+
+- **Learning:** confidence check before each card reveal (Sure / Think so / Guess), with hypercorrection when you were sure but wrong. Calibration line on You. A placement check after the outline lets you skip chapters you know. New cards capped at 8 a day and spread out.
+- **Prompts:** stricter grading rubric with sanity checks, too-short answers get a nudge with no AI call, tutor answers directly after two tries, better rephrase styles, outline dedupes titles.
+- **Bugs fixed:** failed chapter generation looped forever (quota burn); tracks without chapters crashed Today; Listen while playing killed audio; settings changes reverted your last lesson; double-submits during outline/extend; dictation lost words after a save; undefined fields on Undo; unescaped db fields; FSRS stability used the new difficulty; review counter drift; one-letter topic ids; grade landing on the wrong page; finishing any lesson ended the session.
+- **Design:** lamp art in its own column, quieter length picker, Listen button, Dona Marocas note under the hero, shelf capped at 2 with a link, "Chapter N, lit." finish moment, gold Good button with no red Again, card swap animation, starter topics on an empty library, desktop sidebar layout, richer dark mode, pill toasts.
+- **Accessibility:** focus trap and Escape in sheets, keyboard access to paragraphs, focus management after rating and answering, page titles and h1 focus on route change, `main` landmark, visible focus ring in light mode, stronger field borders, live regions for AI output, longer toasts with Undo, no single-key shortcuts, non-color quiz feedback.
+
+Still on deck from the reviews: audio pauses for spoken recall, scenario cards with fresh variants, language card directions (read / produce / listen), rest-day cumulative quiz, delayed explain-back.
