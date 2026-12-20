@@ -119,7 +119,19 @@ export function storeHostOk(store, u) {
 }
 export const safeHref = (u) => { try { return /^https?:$/.test(new URL(u).protocol) ? u : '#'; } catch { return '#'; } };
 
+// Links made by hand in a store's own link generator (Mercado Livre, Shopee): product URL -> generated link.
+// Owned by people, never written by the agents. Used exactly as generated.
+let LINKS;
+export function generatedLinks() {
+  if (!LINKS) { try { LINKS = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/affiliate-links.json'), 'utf8')).links || {}; } catch { LINKS = {}; } }
+  return LINKS;
+}
+export const NEEDS_GENERATOR = new Set(['mercadolivre', 'shopee']);
+
 export function affiliateUrl(offer, cfg) {
+  const made = generatedLinks()[offer.url];
+  if (made && /^https:\/\//.test(made)) return made; // pasted by a person from the store's generator
+  if (NEEDS_GENERATOR.has(offer.store)) return offer.url; // never edit these links; plain link until a generated one exists
   let url;
   try { url = new URL(offer.url); } catch { return '#'; }
   if (!/^https?:$/.test(url.protocol)) return '#';

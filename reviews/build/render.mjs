@@ -99,7 +99,7 @@ function footer(ctx, path) {
     </nav>
   </div>
   <div class="foot-legal">
-    <p><strong>Transparência:</strong> quando você compra por um link do ${esc(cfg.brand.name)}, a loja pode nos pagar uma comissão, sem custo extra para você. Nenhuma marca paga para aparecer nos guias, e a comissão nunca decide uma escolha. Como Associado Amazon, ganhamos com compras qualificadas. <a href="${r('como-ganhamos-dinheiro/')}">Entenda</a>.</p>
+    <p><strong>Transparência:</strong> quando você compra por um link do ${esc(cfg.brand.name)}, a loja pode nos pagar uma comissão, sem custo extra para você. Nenhuma marca paga para aparecer nos guias, e a comissão nunca decide uma escolha. Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas. <a href="${r('como-ganhamos-dinheiro/')}">Entenda</a>.</p>
     ${socials ? `<p class="soc">${socials}</p>` : ''}
     <p>© ${new Date().getFullYear()} ${esc(cfg.brand.name)}. Preços e disponibilidade mudam a qualquer momento: confira sempre na loja antes de comprar.</p>
   </div>

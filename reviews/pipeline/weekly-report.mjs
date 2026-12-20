@@ -1,5 +1,5 @@
 // Weekly report for Melissa. No AI needed: it reads the content and writes a short checklist.
-import { loadConfig, loadGuides, todayISO, daysBetween, brandify } from '../build/lib.mjs';
+import { loadConfig, loadGuides, todayISO, daysBetween, brandify, generatedLinks, NEEDS_GENERATOR, storeLabel } from '../build/lib.mjs';
 import { readOpt } from './lib/content.mjs';
 
 const cfg = loadConfig();
@@ -16,6 +16,8 @@ const next = queue.filter((q) => q.status === 'queued').sort((a, b) => b.priorit
 const review = queue.filter((q) => q.status === 'review');
 const toTest = guides.filter((g) => g.status !== 'testado').slice(0, 3);
 const n = cfg.brand.founder;
+const links = generatedLinks();
+const missing = guides.flatMap((g) => g.picks.flatMap((p) => (p.offers || []).filter((o) => NEEDS_GENERATOR.has(o.store) && !links[o.url]).map((o) => `${storeLabel(o.store, cfg)}: ${p.name} (${o.url})`)));
 
 console.log(`## Semana do ${cfg.brand.name}, ${today.split('-').reverse().join('/')}
 
@@ -25,6 +27,7 @@ console.log(`## Semana do ${cfg.brand.name}, ${today.split('-').reverse().join('
 ### Para você, ${n} (cerca de 15 minutos)
 ${review.length ? `- [ ] Revisar e aprovar: ${review.map((q) => q.title).join(', ')} (categoria de segurança, precisa do seu ok no pull request)\n` : ''}- [ ] Encaminhar os posts de ofertas da semana para o canal do WhatsApp (pasta content/posts)
 - [ ] Gravar notas de voz dos testes em andamento
+${missing.length ? `- [ ] Gerar ${missing.length} link(s) de afiliado no gerador da loja e colar em content/affiliate-links.json (cerca de 10 minutos):\n${missing.slice(0, 15).map((m) => `  - ${m}`).join('\n')}` : ''}
 ${toTest.length ? `- [ ] Próximo teste sugerido: ${toTest[0].title.replace(/^[AO]s? /, '')} (protocolo em docs/research/07-melissa-testing-protocols.md)\n` : ''}
 ### Próximos guias na fila
 ${next.map((q) => `- ${q.title}`).join('\n') || '- Fila vazia: hora de pedir novos guias.'}

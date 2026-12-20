@@ -126,3 +126,13 @@ Costs are not verified. Plugins help Claude sessions only, not the GitHub pipeli
 4. **Canva:** deal cards and social images.
 5. **Iminify:** compresses photos, writes alt text.
 6. **TubeAlfred YouTube:** reads Brazilian video reviews.
+
+## Affiliate launch order (program checks, Dec 20, 2026)
+
+From a check of both sign-up flows (nothing submitted):
+
+1. **Go live first with 10+ guides.** Amazon reviews the site after sign-up and likely rejects a site that is not live or has under about 10 original recent posts (last 60 days).
+2. **Mercado Livre Afiliados at launch.** Declare the site and only public, open channels (WhatsApp Channel, Telegram channel). Private groups are prohibited. Links must come from the Gerador de Links and are never shortened or edited: paste them in `content/affiliate-links.json`; the weekly report lists the ones missing. Payout via Mercado Pago, R$30 minimum with at least 3 buyers, about 60 days.
+3. **Amazon Associados only when the site can make 3 qualified sales in 180 days.** Applying starts that clock. Own and family purchases do not count. Payout R$30 minimum, about 60 days after month end, Brazilian bank.
+4. Required Amazon sentence, now on every page footer and the money page: "Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas."
+5. Amazon prices, if ever shown, need a date and time stamp and a disclaimer. The site shows none today, and no Amazon ratings.
