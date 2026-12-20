@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "cozinha",
+  "name": "Cozinha",
+  "icon": "airfryer",
+  "blurb": "Air fryers, liquidificadores, cafeteiras e tudo que faz a rotina andar."
+ },
+ {
+  "slug": "casa",
+  "name": "Casa",
+  "icon": "vacuum",
+  "blurb": "Limpeza, água, organização e o que deixa a casa mais fácil de cuidar."
+ },
+ {
+  "slug": "verao",
+  "name": "Verão",
+  "icon": "fan",
+  "blurb": "Ventiladores, garrafas térmicas e o que salva os dias quentes."
+ },
+ {
+  "slug": "volta-as-aulas",
+  "name": "Volta às aulas",
+  "icon": "backpack",
+  "blurb": "Mochila, lancheira, garrafinha e o que a criança leva para a escola, testado na vida real."
+ },
+ {
+  "slug": "tecnologia",
+  "name": "Tecnologia",
+  "icon": "earbuds",
+  "blurb": "Fones, carregadores e eletrônicos do dia a dia, sem jargão."
+ },
+ {
+  "slug": "bebe-e-criancas",
+  "name": "Bebê e crianças",
+  "icon": "carseat",
+  "blurb": "Segurança primeiro: cadeirinhas, carrinhos, babás eletrônicas e mais."
+ }
+]

@@ -1,0 +1,101 @@
+name: Pente Fino - agentes
+# The autonomous newsroom. Times are UTC (Brasília is UTC-3).
+on:
+  schedule:
+    - cron: '17 11 * * 2,5'   # novo guia: terça e sexta, 8h17
+    - cron: '43 10 * * 3'     # atualizar o guia mais antigo: quarta, 7h43
+    - cron: '7 12 * * 1,4,6'  # ofertas: segunda, quinta e sábado, 9h07
+    - cron: '31 11 * * 1'     # relatório da semana: segunda, 8h31
+  workflow_dispatch:
+    inputs:
+      tarefa:
+        description: O que rodar
+        type: choice
+        options: [novo-guia, atualizar, ofertas, relatorio]
+        default: novo-guia
+      slug:
+        description: 'Guia específico (opcional), ex.: melhor-air-fryer'
+        required: false
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: pentefino-content
+  cancel-in-progress: false
+jobs:
+  agente:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      pushed: ${{ steps.save.outputs.pushed }}
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ github.token }}
+      SLUG: ${{ inputs.slug }}
+      INPUT_TASK: ${{ inputs.tarefa }}
+      SCHEDULE: ${{ github.event.schedule }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: reviews/pipeline/package-lock.json }
+      - name: Escolher tarefa
+        id: pick
+        run: |
+          case "$SCHEDULE" in
+            '17 11 * * 2,5') T=novo-guia ;;
+            '43 10 * * 3') T=atualizar ;;
+            '7 12 * * 1,4,6') T=ofertas ;;
+            '31 11 * * 1') T=relatorio ;;
+            *) T="${INPUT_TASK:-novo-guia}" ;;
+          esac
+          echo "task=$T" >> "$GITHUB_OUTPUT"
+          if [ "$T" != relatorio ] && [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::notice::Sem ANTHROPIC_API_KEY nos secrets: agente não rodou."; echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Instalar
+        if: steps.pick.outputs.skip != 'true'
+        run: npm ci --prefix reviews/pipeline --no-audit --no-fund
+      - name: Rodar agente
+        id: run
+        if: steps.pick.outputs.skip != 'true' && steps.pick.outputs.task != 'relatorio'
+        working-directory: reviews/pipeline
+        run: |
+          case "${{ steps.pick.outputs.task }}" in
+            novo-guia) node new-guide.mjs "$SLUG" ;;
+            atualizar) node refresh-guide.mjs "$SLUG" ;;
+            ofertas) node deals.mjs ;;
+          esac
+      - name: Relatório da semana
+        if: steps.pick.outputs.task == 'relatorio'
+        run: |
+          node reviews/pipeline/weekly-report.mjs > /tmp/relatorio.md
+          gh label create relatorio --color 1740b8 --description "Relatório semanal" 2>/dev/null || true
+          gh issue create --title "Relatório da semana, $(date +%d/%m/%Y)" --label relatorio --body-file /tmp/relatorio.md
+      - name: Salvar
+        id: save
+        if: steps.pick.outputs.skip != 'true' && steps.pick.outputs.task != 'relatorio'
+        run: |
+          git add reviews/content
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git config user.name "pentefino-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          MSG="Pente Fino: ${{ steps.pick.outputs.task }} $(date +%Y-%m-%d)"
+          AUTO=$(node -p "require('./reviews/site.config.json').agents.autopublish !== false")
+          if [ "${{ steps.run.outputs.review }}" = "true" ] || [ "$AUTO" != "true" ]; then
+            BR="pentefino/revisao-$(date +%Y%m%d-%H%M)"
+            git checkout -b "$BR" && git commit -m "$MSG" && git push origin "$BR"
+            gh pr create --title "$MSG (precisa de revisão humana)" --body "Guia de categoria sensível ou publicação automática desligada. Leia, confira as fontes e faça o merge para publicar." --head "$BR"
+          else
+            git commit -m "$MSG"
+            git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}"
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+  site:
+    needs: agente
+    if: needs.agente.outputs.pushed == 'true'
+    uses: ./.github/workflows/pentefino-site.yml
+    with: { ref: '${{ github.ref_name }}' }
+    secrets: inherit

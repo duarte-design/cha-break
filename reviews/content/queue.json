@@ -1,0 +1,357 @@
+[
+ {
+  "slug": "melhor-protetor-solar-infantil",
+  "title": "O melhor protetor solar infantil",
+  "category": "verao",
+  "priority": 28,
+  "keywords": [
+   "melhor protetor solar infantil",
+   "protetor solar para bebê",
+   "protetor solar infantil fps 50"
+  ],
+  "season": "Dez a fev",
+  "testIdea": "Textura, mancha branca, aceitação das crianças. FPS só de testes de laboratório.",
+  "status": "hold",
+  "holdReason": "Cosmético ou produto regulado pela Anvisa: só com revisão humana e fontes oficiais (memo jurídico)."
+ },
+ {
+  "slug": "melhor-piscina-inflavel",
+  "title": "A melhor piscina inflável infantil",
+  "category": "verao",
+  "priority": 27,
+  "keywords": [
+   "melhor piscina inflável infantil",
+   "piscina inflável para criança"
+  ],
+  "season": "Dez a fev",
+  "testIdea": "Tempo de montagem, vazamento, veredito das crianças. Ótimas fotos.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-climatizador",
+  "title": "Climatizador vale a pena? Os melhores modelos",
+  "category": "verao",
+  "priority": 26,
+  "keywords": [
+   "climatizador vale a pena",
+   "melhor climatizador",
+   "climatizador ou ventilador"
+  ],
+  "season": "Dez a fev",
+  "testIdea": "Ruído, umidade medida, consumo na tomada medidora.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-repelente-infantil",
+  "title": "O melhor repelente infantil",
+  "category": "verao",
+  "priority": 25,
+  "keywords": [
+   "melhor repelente infantil",
+   "repelente para bebê",
+   "repelente infantil anvisa idade"
+  ],
+  "season": "Dez a abr",
+  "testIdea": "Cheiro, sensação na pele, aceitação. Eficácia só de dados publicados e regras da Anvisa.",
+  "status": "hold",
+  "holdReason": "Cosmético ou produto regulado pela Anvisa: só com revisão humana e fontes oficiais (memo jurídico)."
+ },
+ {
+  "slug": "melhor-mochila-escolar",
+  "title": "A melhor mochila escolar",
+  "category": "volta-as-aulas",
+  "priority": 24,
+  "keywords": [
+   "melhor mochila escolar infantil",
+   "mochila de rodinhas ou de costas"
+  ],
+  "season": "Jan a fev",
+  "testIdea": "Peso carregada, alças, rodinhas na escada.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-lancheira-termica",
+  "title": "A melhor lancheira térmica",
+  "category": "volta-as-aulas",
+  "priority": 23,
+  "keywords": [
+   "melhor lancheira térmica infantil",
+   "pote térmico infantil"
+  ],
+  "season": "Jan a fev",
+  "testIdea": "Temperatura do gelo após 4 h, teste de vazamento.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-garrafa-termica-infantil",
+  "title": "A melhor garrafa térmica infantil",
+  "category": "volta-as-aulas",
+  "priority": 22,
+  "keywords": [
+   "melhor garrafa térmica infantil para escola",
+   "garrafinha infantil"
+  ],
+  "season": "Jan a fev",
+  "testIdea": "Gelo após 8 h, vazamento de cabeça para baixo, lava-louças.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-caixa-termica",
+  "title": "A melhor caixa térmica",
+  "category": "verao",
+  "priority": 21,
+  "keywords": [
+   "melhor caixa térmica",
+   "melhor cooler"
+  ],
+  "season": "Dez a fev",
+  "testIdea": "Retenção de gelo em 24 h.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-air-fryer-oven",
+  "title": "A melhor air fryer oven",
+  "category": "cozinha",
+  "priority": 20,
+  "keywords": [
+   "air fryer oven vale a pena",
+   "melhor air fryer forno"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Assados, uniformidade, limpeza.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-panela-de-pressao-eletrica",
+  "title": "A melhor panela de pressão elétrica",
+  "category": "cozinha",
+  "priority": 19,
+  "keywords": [
+   "melhor panela de pressão elétrica"
+  ],
+  "season": "Outono e inverno",
+  "testIdea": "Feijão, arroz, tempo até pressurizar.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-bebe-conforto",
+  "title": "O melhor bebê conforto",
+  "category": "bebe-e-criancas",
+  "priority": 18,
+  "keywords": [
+   "melhor bebê conforto",
+   "bebê conforto isofix"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Instalação e encaixe no carrinho. Segurança só de Inmetro e testes publicados.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-cafeteira-expresso",
+  "title": "A melhor cafeteira expresso",
+  "category": "cozinha",
+  "priority": 17,
+  "keywords": [
+   "melhor cafeteira expresso custo-benefício"
+  ],
+  "season": "Dia das Mães e dos Pais",
+  "testIdea": "Temperatura, crema, limpeza.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-tablet-infantil",
+  "title": "Tablet para criança vale a pena? Os melhores",
+  "category": "volta-as-aulas",
+  "priority": 16,
+  "keywords": [
+   "tablet para criança vale a pena",
+   "melhor tablet infantil"
+  ],
+  "season": "Jan a fev, Dia das Crianças",
+  "testIdea": "Controle parental, resistência, bateria.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-cadeira-de-alimentacao",
+  "title": "A melhor cadeira de alimentação",
+  "category": "bebe-e-criancas",
+  "priority": 15,
+  "keywords": [
+   "melhor cadeira de alimentação"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Limpeza, estabilidade, espaço.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-liquidificador",
+  "title": "O melhor liquidificador",
+  "category": "cozinha",
+  "priority": 14,
+  "keywords": [
+   "melhor liquidificador custo-benefício"
+  ],
+  "season": "Ano todo, verão",
+  "testIdea": "Gelo, vitamina, ruído.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-jogo-de-panelas",
+  "title": "O melhor jogo de panelas antiaderente",
+  "category": "cozinha",
+  "priority": 13,
+  "keywords": [
+   "melhor jogo de panelas antiaderente"
+  ],
+  "season": "Dia das Mães",
+  "testIdea": "Ovo sem óleo, desgaste do revestimento.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-aspirador-vertical",
+  "title": "O melhor aspirador vertical sem fio",
+  "category": "casa",
+  "priority": 12,
+  "keywords": [
+   "melhor aspirador vertical sem fio"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Bateria, migalhas, tapete, pelos.",
+  "status": "queued"
+ },
+ {
+  "slug": "presentes-dia-das-maes",
+  "title": "Presentes para o Dia das Mães que a gente recomenda",
+  "category": "casa",
+  "priority": 11,
+  "keywords": [
+   "presente dia das mães"
+  ],
+  "season": "Maio",
+  "testIdea": "Montado a partir das escolhas existentes.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-umidificador",
+  "title": "O melhor umidificador de ar",
+  "category": "casa",
+  "priority": 10,
+  "keywords": [
+   "melhor umidificador de ar",
+   "umidificador para bebê"
+  ],
+  "season": "Jun a set",
+  "testIdea": "Umidade medida, ruído, limpeza.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-desumidificador",
+  "title": "Desumidificador vale a pena? Os melhores",
+  "category": "casa",
+  "priority": 9,
+  "keywords": [
+   "desumidificador vale a pena",
+   "mofo em casa"
+  ],
+  "season": "Inverno no Sul",
+  "testIdea": "Ângulo de Curitiba: litros por dia, consumo.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-fralda-descartavel",
+  "title": "A melhor fralda descartável",
+  "category": "bebe-e-criancas",
+  "priority": 8,
+  "keywords": [
+   "melhor fralda descartável custo-benefício"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Vazamento noturno, assaduras, custo por unidade.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-bomba-tira-leite",
+  "title": "A melhor bomba tira-leite elétrica",
+  "category": "bebe-e-criancas",
+  "priority": 7,
+  "keywords": [
+   "melhor bomba tira leite elétrica"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Precisa de testadora convidada.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-mop",
+  "title": "Mop giratório vale a pena? Os melhores",
+  "category": "casa",
+  "priority": 6,
+  "keywords": [
+   "mop giratório vale a pena",
+   "melhor mop"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Pisos, torção, durabilidade.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-sanduicheira",
+  "title": "A melhor sanduicheira elétrica",
+  "category": "cozinha",
+  "priority": 5,
+  "keywords": [
+   "melhor sanduicheira elétrica"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Misto quente, uniformidade, limpeza.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-ar-condicionado-portatil",
+  "title": "O melhor ar-condicionado portátil",
+  "category": "verao",
+  "priority": 4,
+  "keywords": [
+   "melhor ar-condicionado portátil"
+  ],
+  "season": "Publicar até set",
+  "testIdea": "Ruído, queda de temperatura, consumo.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-ar-condicionado-split",
+  "title": "O melhor ar-condicionado split inverter",
+  "category": "verao",
+  "priority": 3,
+  "keywords": [
+   "melhor ar-condicionado split inverter 9000 btus"
+  ],
+  "season": "Publicar até set",
+  "testIdea": "Só desk research e Procel.",
+  "status": "queued"
+ },
+ {
+  "slug": "melhor-lava-e-seca",
+  "title": "A melhor lava e seca",
+  "category": "casa",
+  "priority": 2,
+  "keywords": [
+   "melhor lava e seca"
+  ],
+  "season": "Black Friday",
+  "testIdea": "Só desk research e Procel.",
+  "status": "queued"
+ },
+ {
+  "slug": "presentes-dia-das-criancas",
+  "title": "Presentes para o Dia das Crianças que a gente recomenda",
+  "category": "bebe-e-criancas",
+  "priority": 1,
+  "keywords": [
+   "presente dia das crianças"
+  ],
+  "season": "Outubro",
+  "testIdea": "Montado a partir das escolhas existentes.",
+  "status": "queued"
+ }
+]

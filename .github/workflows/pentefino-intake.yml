@@ -1,0 +1,63 @@
+name: Pente Fino - formulários
+# Melissa fills a GitHub form on her phone; this turns it into a guide update or a new item in the queue.
+# Only the repo owner and collaborators can trigger it (issue text from strangers is ignored).
+on:
+  issues:
+    types: [opened, labeled]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: pentefino-content
+  cancel-in-progress: false
+jobs:
+  formulario:
+    if: >-
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) &&
+      (contains(github.event.issue.labels.*.name, 'teste-melissa') || contains(github.event.issue.labels.*.name, 'guia-novo'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      pushed: ${{ steps.save.outputs.pushed }}
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: reviews/pipeline/package-lock.json }
+      - run: npm ci --prefix reviews/pipeline --no-audit --no-fund
+      - name: Teste da Melissa
+        id: teste
+        if: contains(github.event.issue.labels.*.name, 'teste-melissa')
+        working-directory: reviews/pipeline
+        run: node melissa-test.mjs
+      - name: Sugestão de guia
+        id: fila
+        if: contains(github.event.issue.labels.*.name, 'guia-novo')
+        working-directory: reviews/pipeline
+        run: node queue-add.mjs
+      - name: Salvar
+        id: save
+        run: |
+          git add reviews/content
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "pentefino-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Pente Fino: formulário #$ISSUE"
+          git pull --rebase origin "${{ github.event.repository.default_branch }}" && git push origin "HEAD:${{ github.event.repository.default_branch }}"
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      - name: Responder
+        if: always()
+        env:
+          MSG: ${{ steps.teste.outputs.comment || steps.fila.outputs.comment }}
+          OK: ${{ job.status }}
+        run: |
+          if [ "$OK" = success ]; then gh issue close "$ISSUE" --comment "${MSG:-Recebido.}"; else gh issue comment "$ISSUE" --body "Não consegui processar. Veja o registro em Actions."; fi
+  site:
+    needs: formulario
+    if: needs.formulario.outputs.pushed == 'true'
+    uses: ./.github/workflows/pentefino-site.yml
+    with: { ref: '${{ github.event.repository.default_branch }}' }
+    secrets: inherit

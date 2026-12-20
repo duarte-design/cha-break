@@ -1,0 +1,37 @@
+name: Teste da Melissa
+description: Registrar um teste feito em casa. O agente organiza e publica no guia.
+title: "Teste: "
+labels: [teste-melissa]
+body:
+  - type: input
+    id: guia
+    attributes: { label: Guia, description: 'O endereço do guia, ex.: melhor-air-fryer', placeholder: melhor-air-fryer }
+    validations: { required: true }
+  - type: input
+    id: produto
+    attributes: { label: Produto, description: Marca e modelo, como aparece no guia }
+    validations: { required: true }
+  - type: input
+    id: desde
+    attributes: { label: Em uso desde, placeholder: 2027-01-10 }
+    validations: { required: true }
+  - type: input
+    id: dias
+    attributes: { label: Dias de uso, placeholder: '30' }
+  - type: input
+    id: nota
+    attributes: { label: Nota de 0 a 10, placeholder: '8,5' }
+  - type: textarea
+    id: medicoes
+    attributes: { label: Medições, description: 'Uma por linha. Ex.: Batata congelada 400 g: 16 min. Ruído a 1 m: 58 dB. Consumo por fornada: 0,35 kWh.' }
+  - type: textarea
+    id: veredito
+    attributes: { label: O que achei, description: Com as suas palavras. O que surpreendeu, o que irritou, para quem serve. }
+    validations: { required: true }
+  - type: textarea
+    id: fotos
+    attributes: { label: Fotos, description: Arraste as fotos aqui. Sem rosto das crianças. A localização da foto é apagada automaticamente. }
+  - type: dropdown
+    id: origem
+    attributes: { label: Como o produto chegou, options: [Comprei, Emprestado por marca ou loja, Enviado por marca, Emprestado por amiga ou família] }
+    validations: { required: true }

@@ -1,0 +1,411 @@
+{
+  "slug": "melhor-ventilador",
+  "category": "verao",
+  "title": "O melhor ventilador",
+  "seoTitle": "Melhor ventilador de 2026: 11 modelos comparados",
+  "metaDescription": "Cruzamos medições de ruído, consumo pela etiqueta do Inmetro e relatos de compradores para indicar o melhor ventilador de mesa, coluna e circulador.",
+  "dek": "Para a maioria das casas, um bom ventilador de 40 cm com seis pás, selo Procel A e hélice fácil de lavar resolve o verão sem pesar na conta de luz.",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "status": "analisado",
+  "readingMinutes": 11,
+  "bottomLine": "O Arno Ultra Silence Force de 40 cm (VD40 de mesa ou VD4C de coluna) é a escolha mais segura: 126 W, selo Procel A, indicação do AnalisaMelhor para dormir em silêncio e grade que desmonta sem ferramenta para limpar. Se o orçamento está curto, o Mondial Super Power VSP-40 venta bem e é mais discreto do que o primo de 8 pás. Para sala grande e calor pesado, o Arno X-treme 7 é o que os testes publicados apontam para vento de longo alcance, mas é barulhento na velocidade máxima.",
+  "reviewsAnalyzed": 0,
+  "sourcesCount": 12,
+  "picks": [
+    {
+      "id": "arno-ultra-silence-force-40",
+      "role": "top",
+      "name": "Arno Ultra Silence Force 40 cm (VD40 de mesa ou VD4C de coluna)",
+      "brand": "Arno",
+      "model": "VD40 / VD4C",
+      "summary": "O melhor equilíbrio entre vento, silêncio e conta de luz, com selo Procel A e hélice fácil de limpar.",
+      "why": [
+        "Analisamos as fichas, os testes publicados e as avaliações dos ventiladores de 40 cm mais vendidos do país, e a linha Ultra Silence Force da Arno é a que junta mais pontos a favor sem nenhum defeito sério. O motor de 126 W é mais modesto que o dos modelos turbo de 140 W a 150 W, mas a ficha divulgada pelo Buscapé aponta selo Procel A e cerca de 3,84 kWh/mês na etiqueta, o que coloca o VD40 entre os mais econômicos da categoria.",
+        "Nos comentários de compradores sobre a linha Ultra Silence Force, os elogios que mais se repetem são o vento forte para o tamanho e a grade e a hélice que saem sem ferramenta, o que torna a limpeza de poeira uma tarefa de cinco minutos. O site AnalisaMelhor, que compara ventiladores lado a lado, o indica como a melhor opção para dormir em silêncio.",
+        "Um aviso honesto: não encontramos nenhuma medição independente de ruído em decibéis do VD40. O dado mais próximo é do Canaltech, que mediu cerca de 61 dB a 2 metros na velocidade máxima do Arno Xtreme Force Breeze VB40, um irmão de mesma potência (126 W), contra 65 dB do Mondial VTX-40-8P. Na prática, o que os compradores relatam é silêncio na velocidade 1 e ruído perceptível na 3.",
+        "A versão de coluna (VD4C) usa a mesma hélice de 6 pás e o mesmo motor, e vale a pena se você quer o vento na altura da cama ou do sofá. Os dois são vendidos em 127 V ou 220 V, não são bivolt, então confira a tomada antes de comprar."
+      ],
+      "goodFor": "Para quarto ou sala de até uns 15 m², para quem dorme com o ventilador ligado e quer gastar pouco de energia.",
+      "pros": [
+        "Selo Procel A e 126 W, abaixo dos 140 W a 150 W dos modelos turbo",
+        "Grade e hélice desmontam sem ferramenta, o que facilita a limpeza",
+        "Indicado pelo AnalisaMelhor como o melhor para dormir em silêncio",
+        "Versões de mesa (VD40) e de coluna (VD4C) com o mesmo motor"
+      ],
+      "cons": [
+        "Não há medição independente de ruído deste modelo específico",
+        "Compradores relatam base leve demais para o motor e peças que folgam com o tempo",
+        "Na velocidade máxima o barulho é maior do que o nome sugere",
+        "Sem controle remoto nem timer"
+      ],
+      "specs": {
+        "Diâmetro": "40 cm",
+        "Pás": "6",
+        "Potência": "126 W",
+        "Velocidades": "3",
+        "Voltagem": "127 V ou 220 V (não é bivolt)",
+        "Eficiência": "Selo Procel A (segundo ficha de loja)",
+        "Consumo na etiqueta": "cerca de 3,84 kWh/mês",
+        "Garantia": "não informado"
+      },
+      "price": null,
+      "consensus": { "sources": [] },
+      "expert": [
+        {
+          "outlet": "AnalisaMelhor",
+          "verdict": "Comparou ventiladores ligados lado a lado e apontou o VD40 como o melhor para dormir em silêncio, com a ressalva de que não é o mais forte da lista.",
+          "url": "https://analisamelhor.com.br/melhor-ventilador-custo-beneficio",
+          "score": null
+        },
+        {
+          "outlet": "Buscapé",
+          "verdict": "A ficha do produto registra 126 W, três velocidades, selo Procel A e consumo de cerca de 3,84 kWh/mês na etiqueta.",
+          "url": "https://www.buscape.com.br/ventilador-circulador/ventilador-de-mesa-arno-ultra-silence-force-vd40-40-cm-6-pas-3-velocidades",
+          "score": null
+        }
+      ],
+      "complaints": [
+        "Base que balança com o motor em velocidade alta e sensação de fragilidade no conjunto (relatos negativos de compradores)",
+        "Encaixes da grade e da hélice que folgam depois de algumas temporadas (avaliações de compradores da linha Ultra Silence Force)",
+        "Ruído na velocidade 3 acima do que a propaganda de silêncio promete (avaliações de compradores)"
+      ],
+      "reputation": null,
+      "offers": [
+        {
+          "store": "casasbahia",
+          "url": "https://www.casasbahia.com.br/ventilador-arno-coluna-40cm-ultra-silence-force-preto-vd4c/p/1513948979"
+        }
+      ],
+      "melissa": { "tested": false }
+    },
+    {
+      "id": "mondial-super-power-vsp-40",
+      "role": "budget",
+      "name": "Mondial Super Power VSP-40 (40 cm, 6 pás)",
+      "brand": "Mondial",
+      "model": "VSP-40-B / VSP-40-W",
+      "summary": "Venta bem, faz pouco barulho para o preço e é o Mondial que os testes recomendam no lugar do turbo de 8 pás.",
+      "why": [
+        "Se a ideia é gastar o mínimo possível sem levar um ventilador que só faz barulho, o Super Power VSP-40 é o caminho. O Canaltech avaliou o modelo e concluiu que ele ventila bem o ambiente, entrega o vento forte que promete e tem ruído baixo, ainda que não tão silencioso quanto a caixa sugere.",
+        "Ele costuma custar menos que o Arno da escolha principal e tem as mesmas 6 pás e 40 cm, com motor de 140 W. A diferença aparece no acabamento e no consumo: são 14 W a mais que o Arno, o que dá pouco mais de 3 kWh a mais por mês para quem deixa ligado 8 horas por noite. Pesa 2,45 kg, é fácil de levar de um cômodo para outro e não tem controle remoto.",
+        "Por que não o Mondial VTX-40-8P, que tem 8 pás e é campeão de vendas? Porque, nas medições do Canaltech, o VTX foi um dos mais barulhentos (65 dB a 2 metros na velocidade máxima) e o que mais consumiu energia entre os testados, e ainda ventou menos que concorrentes de 6 pás. Mais pás não significam mais vento."
+      ],
+      "goodFor": "Para quem quer um ventilador honesto pelo menor preço, para quarto, escritório ou república.",
+      "pros": [
+        "Preço de entrada com desempenho aprovado em teste de imprensa",
+        "Ruído baixo nas velocidades 1 e 2, segundo o Canaltech",
+        "Leve (2,45 kg) e fácil de mudar de lugar"
+      ],
+      "cons": [
+        "140 W, um pouco mais de consumo que o Arno de 126 W",
+        "Na velocidade máxima não é tão silencioso quanto promete",
+        "No mesmo teste, o Arno Xtreme Force Breeze, de preço parecido, se saiu melhor",
+        "Sem controle remoto nem timer"
+      ],
+      "specs": {
+        "Diâmetro": "40 cm",
+        "Pás": "6",
+        "Potência": "140 W",
+        "Velocidades": "3",
+        "Voltagem": "127 V ou 220 V (não é bivolt)",
+        "Peso": "2,45 kg",
+        "Ruído": "não informado em teste independente (o catálogo de uma loja cita 40 dB, número de fabricante)"
+      },
+      "price": null,
+      "consensus": { "sources": [] },
+      "expert": [
+        {
+          "outlet": "Canaltech",
+          "verdict": "Bom desempenho e vento forte por um preço acessível; o ruído é baixo, mas não chega ao silêncio prometido.",
+          "url": "https://canaltech.com.br/ventiladores/analise/review-mondial-super-power-vsp-40-w-ventilador-bom-e-acessivel/",
+          "score": null
+        },
+        {
+          "outlet": "AnalisaMelhor",
+          "verdict": "Muito vento pelo preço, mas não é a melhor escolha para quem precisa de silêncio para dormir.",
+          "url": "https://analisamelhor.com.br/revisao-mondial-super-power-vsp-40-b-mesa-40-cm-6-pas",
+          "score": null
+        }
+      ],
+      "complaints": [
+        "Barulho na velocidade 3 maior do que o anunciado (Canaltech e AnalisaMelhor)"
+      ],
+      "reputation": null,
+      "offers": [
+        {
+          "store": "kabum",
+          "url": "https://www.kabum.com.br/produto/314902/ventilador-de-mesa-mondial-super-power-40cm-6-pas-140w-preto-220v-vsp-40-b"
+        }
+      ],
+      "melissa": { "tested": false }
+    },
+    {
+      "id": "arno-x-treme-7",
+      "role": "upgrade",
+      "name": "Arno X-treme 7 (VE70 de mesa ou VE7C de coluna)",
+      "brand": "Arno",
+      "model": "VE70 / VE7C",
+      "summary": "O indicado pelos testes publicados para vento de longo alcance, em sala grande ou calor de 38 °C, se você aceita mais barulho.",
+      "why": [
+        "Quando o problema é uma sala ampla, um apartamento de último andar ou uma noite de 30 °C em Cuiabá, o X-treme 7 é o que os testes publicados apontam como mais forte entre as nossas escolhas. O Canaltech mediu velocidades de vento entre 5,7 e 6,3 m/s na posição máxima e entre 4,3 e 4,5 m/s na mínima, e concluiu que ele é mais bonito, mais potente e mais barato que o X-treme 6, seu antecessor.",
+        "O preço dessa força é o barulho: no mesmo teste, o ruído chegou a 68 dB na velocidade máxima, bem acima dos 61 dB do Arno de 126 W. Para dormir, use a velocidade 1, em que o Canaltech ainda mediu de 4,3 a 4,5 m/s. O motor é de 150 W, e a ficha do VE70 informa cerca de 3,81 kWh/mês na etiqueta.",
+        "Um alerta: na unidade do Canaltech, o seletor de velocidades estava invertido, com a posição mínima entregando a rotação máxima. Não achamos relatos de que isso seja comum, mas teste as três velocidades assim que chegar e, se algo estiver errado, peça a troca: em compra online, você tem 7 dias de direito de arrependimento.",
+        "O AnalisaMelhor também colocou o X-treme 7 como o melhor ventilador de coluna da sua comparação de 2026, feita com sete aparelhos ligados ao mesmo tempo, e a versão de mesa como a melhor para longo alcance. Um detalhe: os testes de vento de cada site usam distâncias diferentes, então os números do Canaltech para modelos diferentes não devem ser comparados entre si."
+      ],
+      "goodFor": "Para salas grandes, cômodos muito quentes ou quem quer vento forte a vários metros de distância.",
+      "pros": [
+        "Vento forte já na velocidade mínima (4,3 a 4,5 m/s no teste do Canaltech)",
+        "7 pás e acabamento mais caprichado que o da média",
+        "Versões de mesa e de coluna"
+      ],
+      "cons": [
+        "Barulhento na velocidade máxima (68 dB a 2 metros)",
+        "150 W, o maior consumo entre as nossas escolhas",
+        "Unidade testada pelo Canaltech veio com o seletor de velocidades invertido",
+        "Custa mais que as outras escolhas"
+      ],
+      "specs": {
+        "Diâmetro": "40 cm",
+        "Pás": "7",
+        "Potência": "150 W",
+        "Velocidades": "3",
+        "Voltagem": "127 V ou 220 V (não é bivolt)",
+        "Consumo na etiqueta": "cerca de 3,81 kWh/mês (VE70, segundo ficha de loja)",
+        "Ruído medido": "68 dB na velocidade máxima (Canaltech)"
+      },
+      "price": null,
+      "consensus": { "sources": [] },
+      "expert": [
+        {
+          "outlet": "Canaltech",
+          "verdict": "Muito potente, com vento de até 6,3 m/s, construção robusta e preço menor que o do antecessor; ruído alto no máximo e falha de calibração do seletor na unidade avaliada.",
+          "url": "https://canaltech.com.br/video/ct-eletro/teste-do-arno-x-treme-7-aponta-potencia-elevada-e-falha-em-unidade-22515/",
+          "score": null
+        },
+        {
+          "outlet": "AnalisaMelhor",
+          "verdict": "Apontado como o melhor ventilador de coluna de 2026 na comparação do site, pelo alcance do vento.",
+          "url": "https://analisamelhor.com.br/melhor-ventilador-de-coluna",
+          "score": null
+        }
+      ],
+      "complaints": [
+        "Seletor de velocidades com posições trocadas na unidade avaliada (Canaltech)",
+        "Ruído alto na velocidade máxima, ruim para quartos pequenos (Canaltech)"
+      ],
+      "reputation": null,
+      "offers": [
+        {
+          "store": "kabum",
+          "url": "https://www.kabum.com.br/produto/893103/ventilador-de-coluna-arno-x-treme-7-40cm-7-pas-3-velocidades-150w-ve7c"
+        },
+        {
+          "store": "casasbahia",
+          "url": "https://www.casasbahia.com.br/ventilador-de-mesa-arno-x-treme-7-40cm-7-pas-3-velocidade-150w-ve70/p/1576153007"
+        }
+      ],
+      "melissa": { "tested": false }
+    },
+    {
+      "id": "ventisol-turbo-6-coluna",
+      "role": "also-great",
+      "name": "Ventisol Turbo 6 Pás de coluna 40 cm (VOC40)",
+      "brand": "Ventisol",
+      "model": "VOC40",
+      "summary": "Um ventilador de coluna simples e barato, para quem quer altura regulável sem pagar por isso.",
+      "why": [
+        "Se você prefere coluna e o orçamento não chega ao Arno VD4C, o Ventisol Turbo de 6 pás é a alternativa mais popular: ele aparece entre os ventiladores de coluna mais comprados no varejo online.",
+        "Não encontramos teste de laboratório nem medição de ruído deste modelo, por isso ele não é a escolha principal. O que os compradores destacam é a montagem simples e o bom custo-benefício. Os relatos negativos que aparecem com alguma frequência falam de produto que chegou quebrado e de vento fraco para o calor do Norte, então ele faz mais sentido para quarto do que para sala grande."
+      ],
+      "goodFor": "Para quem quer um ventilador de coluna simples e barato para o quarto.",
+      "pros": [
+        "Entre os ventiladores de coluna mais comprados no varejo online",
+        "Altura regulável a preço de ventilador de mesa",
+        "Montagem simples, segundo compradores"
+      ],
+      "cons": [
+        "Sem teste independente de ruído ou consumo",
+        "Relatos de vento fraco em calor muito forte",
+        "Alguns relatos de peças quebradas na entrega"
+      ],
+      "specs": {
+        "Diâmetro": "40 cm",
+        "Pás": "6",
+        "Tipo": "coluna, oscilante",
+        "Voltagem": "127 V ou 220 V (não é bivolt)",
+        "Potência": "não informado"
+      },
+      "price": null,
+      "consensus": { "sources": [] },
+      "expert": [],
+      "complaints": [
+        "Produto que chega com peça quebrada (relatos de compradores)",
+        "Vento insuficiente para cômodos grandes em calor forte (avaliações de compradores)"
+      ],
+      "reputation": null,
+      "offers": [
+        { "store": "amazon", "asin": "B074JG868Q", "url": "https://www.amazon.com.br/dp/B074JG868Q" },
+        { "store": "amazon", "asin": "B078X4NBFP", "url": "https://www.amazon.com.br/dp/B078X4NBFP" }
+      ],
+      "melissa": { "tested": false }
+    }
+  ],
+  "whoFor": [
+    "Quase toda casa brasileira precisa de pelo menos um ventilador entre dezembro e março, mesmo as que têm ar-condicionado em um cômodo só. Um ventilador de 40 cm puxa uns 126 W a 150 W, contra algo perto de 800 W de um split de 9.000 BTUs em potência máxima, e resolve bem quartos e salas pequenas quando a temperatura fica abaixo de uns 32 °C.",
+    "Se você mora em cidade muito quente e úmida, como Manaus, Belém ou Cuiabá, e o quarto passa de 30 °C à noite, o ventilador ajuda, mas não substitui o ar-condicionado. Nesse caso, vale usar o ventilador junto com o ar, para espalhar o frio e deixar o termostato um ou dois graus mais alto."
+  ],
+  "howWePicked": [
+    "Diâmetro de 40 cm, o tamanho que equilibra alcance, consumo e preço para cômodos de até 15 m².",
+    "Selo Inmetro obrigatório e, de preferência, selo Procel, que indica os modelos mais eficientes da etiqueta.",
+    "Potência entre 120 W e 150 W; acima disso o ganho de vento raramente compensa o consumo e o barulho.",
+    "Ruído medido por terceiros sempre que possível, já que os números de catálogo não são comparáveis.",
+    "Venda nas grandes lojas brasileiras em dezembro de 2026, em 127 V e 220 V.",
+    "Grade e hélice fáceis de tirar para limpar, porque ventilador sujo venta menos e espalha poeira.",
+    "Relatos de compradores nas grandes lojas, com atenção aos padrões de reclamação que se repetem."
+  ],
+  "howWeAnalyzed": [
+    "Este guia ainda não inclui teste em casa: ele junta o que já foi medido e publicado. Lemos os testes do Canaltech (que mediu ruído a 2 metros, velocidade do vento e consumo de vários modelos de 40 cm), a comparação do GDM com os cinco ventiladores de 40 cm mais vendidos, as comparações lado a lado do AnalisaMelhor, os testes de segurança do Idec e as regras do Inmetro para etiquetagem de ventiladores.",
+    "Lemos também avaliações de clientes em páginas de produto de grandes lojas online em dezembro de 2026, olhando principalmente os padrões que se repetem nos relatos negativos. Não exibimos notas de lojas neste guia porque não temos números que possamos publicar. Descartamos números de ruído de fabricante, que não seguem um padrão comum, e não usamos números que não conseguimos confirmar: onde falta dado, escrevemos não informado.",
+    "Quando a Melissa testar os finalistas em casa, com decibelímetro e medidor de consumo na tomada, este guia vai mudar de status e mostrar os resultados."
+  ],
+  "sections": [
+    {
+      "h": "127 V ou 220 V: o que muda",
+      "body": [
+        "Quase qualquer ventilador vendido no Brasil tem motor de indução feito para uma tensão só, por isso você escolhe 127 V ou 220 V na hora da compra. Não existe vantagem de consumo entre as duas versões do mesmo modelo: os watts são os mesmos, e a conta sai igual.",
+        "O risco está no erro de tomada. Um ventilador de 127 V ligado em 220 V queima o motor em segundos ou minutos. Um de 220 V ligado em 127 V gira fraco e esquenta. Antes de comprar, confira a etiqueta perto da tomada ou o disjuntor, e lembre que muitas cidades do Nordeste e do Centro-Oeste usam 220 V nas tomadas comuns.",
+        "Se você muda muito de cidade ou leva o ventilador para a praia, compre a voltagem da casa onde ele vai passar mais tempo. Transformador funciona, mas um de qualidade custa quase o preço de outro ventilador."
+      ]
+    },
+    {
+      "h": "Como ler a etiqueta do Inmetro e o selo Procel",
+      "body": [
+        "Desde a Portaria Inmetro 299/2021, ventiladores de mesa, parede, coluna e circuladores precisam de certificação de segurança e de etiqueta de eficiência energética. A etiqueta mostra a vazão de ar e um índice de eficiência que divide a vazão (em m³/s) pela potência (em W) e multiplica pelo diâmetro da hélice. Quanto maior esse número, mais vento por watt.",
+        "O selo Procel aparece só nos modelos que ficam no topo da escala. É o atalho mais simples: entre dois ventiladores parecidos, prefira o que tem Procel.",
+        "O consumo em kWh/mês da etiqueta parte de uma rotina padrão de uso (pelos números, algo perto de uma hora por dia), então ele serve para comparar modelos, não para prever a sua conta. Para isso, faça a conta: potência em watts vezes horas de uso por dia vezes 30, dividido por mil. Um ventilador de 126 W ligado 8 horas por noite gasta cerca de 30 kWh no mês. A uma tarifa ilustrativa de R$ 0,90 por kWh, são uns R$ 27. Um de 150 W, nas mesmas condições, gasta 36 kWh, ou uns R$ 32."
+      ]
+    },
+    {
+      "h": "Barulho: o que os decibéis dizem",
+      "body": [
+        "Decibel é uma escala logarítmica: cada 10 dB a mais soam mais ou menos como o dobro do volume. Por isso a diferença entre os 61 dB do Arno de 126 W e os 68 dB do X-treme 7, medidos pelo Canaltech a 2 metros na velocidade máxima, é bem perceptível no quarto.",
+        "Os números de catálogo, como 40 dB, não seguem um padrão comum e quase sempre se referem à velocidade mínima. Use-os com desconfiança. Para dormir, a regra prática é escolher um ventilador forte o bastante para refrescar na velocidade 1 ou 2, que é onde quase qualquer modelo fica silencioso."
+      ]
+    },
+    {
+      "h": "Mesa, coluna, parede ou circulador?",
+      "body": [
+        "Ventilador de mesa é o mais barato e o mais fácil de levar de um cômodo para outro. O de coluna é o mesmo conjunto de motor e hélice com uma haste regulável, útil para mirar o vento na altura da cama ou do sofá. O de parede libera espaço no chão e é bom para cozinha e área de serviço.",
+        "Circulador de ar é feito para outra coisa: em vez de soprar em você, ele joga uma coluna de ar reta e comprida para fazer o ar do cômodo inteiro circular. Funciona muito bem junto com o ar-condicionado e em salas compridas, mas costuma ventar menos no corpo de quem está perto. Para dormir em um quarto comum, o ventilador oscilante ainda é a melhor compra.",
+        "Ventilador de torre é bonito e ocupa pouco espaço, mas, para o mesmo preço, venta menos que um de 40 cm com hélice. Modelos com motor de corrente contínua (DC), mais silenciosos e econômicos, ainda são raros e caros no Brasil."
+      ]
+    },
+    {
+      "h": "Segurança: por que o selo do Inmetro importa",
+      "body": [
+        "Testes do Idec já encontraram ventiladores de marcas conhecidas reprovados em pelo menos um item de segurança, como resistência ao calor e ao fogo, e esses resultados ajudaram a endurecer a certificação do Inmetro. Hoje, qualquer ventilador vendido legalmente no país precisa do selo.",
+        "Em marketplaces, desconfie de ventiladores sem marca, sem selo do Inmetro na foto da embalagem ou com promessa de vento turbo a 30 W. Não vale arriscar um motor que esquenta perto da cama a noite toda."
+      ]
+    }
+  ],
+  "competition": [
+    {
+      "name": "Mondial VTX-40-8P Super Turbo",
+      "why": "É um dos mais vendidos, mas, nas medições do Canaltech, foi um dos mais barulhentos (65 dB a 2 metros), o que mais consumiu energia no máximo e ventou menos que rivais de 6 pás."
+    },
+    {
+      "name": "Arno Xtreme Force Breeze VB40",
+      "why": "Foi muito bem no Canaltech, com vento forte, consumo baixo e ruído médio de 61 dB no máximo, melhor que o Mondial VSP-40. Ficou de fora porque aparece pouco nas grandes lojas agora; se achar por menos que o VD40, é uma ótima compra."
+    },
+    {
+      "name": "Electrolux EFD40",
+      "why": "Ficou em primeiro no comparativo do GDM com os cinco ventiladores de 40 cm mais vendidos, pelo equilíbrio entre força, silêncio e consumo. Encontramos poucos dados recentes de preço e avaliações para recomendá-lo com a mesma segurança."
+    },
+    {
+      "name": "Britânia BVT400",
+      "why": "Ficou em quarto lugar no comparativo do GDM, que destacou o nível de ruído alto."
+    },
+    {
+      "name": "Arno Ultra Silence Force Bluetooth (VDBT)",
+      "why": "Tem o mesmo motor de 126 W da escolha principal e acrescenta controle pelo celular. Você paga mais por um aplicativo que substitui um botão; só vale se fizer questão de timer e controle a distância."
+    },
+    {
+      "name": "Ventisol Turbo 10 Pás",
+      "why": "Mais pás não significam mais vento, como mostraram as medições do Canaltech com o Mondial de 8 pás, e não encontramos teste nem medição deste modelo."
+    },
+    {
+      "name": "Iris Woozoo STF360DC",
+      "why": "Circulador com motor DC, 12 velocidades e controle remoto, que aparece à venda na Casas Bahia. É promissor para quem quer silêncio, mas não encontramos teste brasileiro nem volume de avaliações suficiente."
+    }
+  ],
+  "care": [
+    "Limpe hélice e grade a cada 15 a 30 dias no verão: poeira acumulada deixa o ventilador mais barulhento e reduz o vento. Tire da tomada antes.",
+    "Use pano úmido com um pouco de detergente neutro nas pás e seque bem antes de montar. Nunca molhe o motor.",
+    "Se o ventilador começar a balançar, confira se a hélice está bem presa e se a base está firme. Hélice frouxa é a causa mais comum de barulho novo.",
+    "Não cubra a traseira do motor com cortina ou roupa, porque ele precisa de ar para resfriar.",
+    "No inverno, guarde limpo e na caixa ou coberto, para não juntar poeira no motor.",
+    "Motor com cheiro de queimado ou que esquenta demais não deve ser usado: desligue e acione a garantia."
+  ],
+  "faq": [
+    {
+      "q": "Qual ventilador gasta menos energia?",
+      "a": "Entre os de 40 cm, os de 120 W a 130 W com selo Procel, como o Arno Ultra Silence Force (126 W), estão entre os mais econômicos. Modelos com motor DC gastam ainda menos, mas são raros e caros no Brasil. Para comparar, olhe o índice de eficiência na etiqueta do Inmetro, não só os watts."
+    },
+    {
+      "q": "Quanto custa deixar o ventilador ligado a noite toda?",
+      "a": "Multiplique a potência pelas horas e por 30 e divida por mil para ter os kWh do mês. Um ventilador de 126 W ligado 8 horas por noite gasta cerca de 30 kWh, o que dá uns R$ 27 a uma tarifa de R$ 0,90 por kWh. Na velocidade 1, o consumo é menor que o da potência nominal."
+    },
+    {
+      "q": "Ventilador de 6 ou 8 pás: qual é melhor?",
+      "a": "O número de pás importa menos que o desenho da hélice e o motor. Nas medições do Canaltech, o Mondial de 8 pás ventou menos e fez mais barulho que concorrentes de 6 pás. Escolha pelo resultado medido, não pela contagem de pás."
+    },
+    {
+      "q": "Posso ligar um ventilador 127 V na tomada 220 V?",
+      "a": "Não. O motor queima rapidamente. O contrário, 220 V em 127 V, não queima na hora, mas o ventilador gira fraco e esquenta. Compre a versão certa para a sua tomada ou use um transformador adequado."
+    },
+    {
+      "q": "Qual o ventilador mais silencioso para dormir?",
+      "a": "Entre os de 40 cm mais vendidos, a linha Arno Ultra Silence Force é a mais elogiada para dormir, mas nenhum ventilador de hélice comum é silencioso na velocidade máxima. Escolha um modelo forte o bastante para refrescar na velocidade 1."
+    },
+    {
+      "q": "Ventilador de coluna ou de mesa?",
+      "a": "Por dentro, costumam ser iguais: mesmo motor e mesma hélice. A coluna custa um pouco mais e permite ajustar a altura, o que ajuda a mirar o vento na cama. Se o ventilador vai ficar sobre uma cômoda ou mesa, o de mesa basta."
+    },
+    {
+      "q": "Circulador de ar é melhor que ventilador?",
+      "a": "Depende do uso. O circulador movimenta o ar do cômodo inteiro e funciona muito bem com ar-condicionado ou em salas compridas. Para sentir vento no corpo em um quarto comum, o ventilador oscilante é melhor e mais barato."
+    }
+  ],
+  "upcoming": [
+    "Teste em casa planejado para janeiro de 2027: as três escolhas lado a lado no mesmo quarto, com decibelímetro a 1 e 2 metros e medidor de consumo na tomada nas três velocidades.",
+    "Vamos acompanhar os preços durante as ondas de calor de janeiro e fevereiro, quando costumam subir, e atualizar o guia.",
+    "Queremos incluir um circulador recomendado assim que houver teste brasileiro confiável, e acompanhar a chegada de modelos com motor DC a preços acessíveis."
+  ],
+  "sources": [
+    { "label": "Canaltech: review do Mondial VTX-40-8P Turbo", "url": "https://canaltech.com.br/ventiladores/analise/review-mondial-vtx-40-8p-turbo-o-ventilador-de-8-pas-e-bom/", "asOf": "2026-12-20" },
+    { "label": "Canaltech: review do Arno Xtreme Force Breeze VB40", "url": "https://canaltech.com.br/ventiladores/analise/review-arno-xtreme-force-breeze-vb40-ventilador-que-venta-muito/", "asOf": "2026-12-20" },
+    { "label": "Canaltech: review do Mondial Super Power VSP-40-W", "url": "https://canaltech.com.br/ventiladores/analise/review-mondial-super-power-vsp-40-w-ventilador-bom-e-acessivel/", "asOf": "2026-12-20" },
+    { "label": "Canaltech: teste em vídeo do Arno X-treme 7", "url": "https://canaltech.com.br/video/ct-eletro/teste-do-arno-x-treme-7-aponta-potencia-elevada-e-falha-em-unidade-22515/", "asOf": "2026-12-20" },
+    { "label": "GDM: comparativo dos ventiladores de 40 cm mais vendidos", "url": "https://gdm.com.br/melhores-ventiladores-de-40cm/", "asOf": "2026-12-20" },
+    { "label": "AnalisaMelhor: melhor ventilador custo-benefício", "url": "https://analisamelhor.com.br/melhor-ventilador-custo-beneficio", "asOf": "2026-12-20" },
+    { "label": "AnalisaMelhor: melhor ventilador de coluna", "url": "https://analisamelhor.com.br/melhor-ventilador-de-coluna", "asOf": "2026-12-20" },
+    { "label": "Idec: ventiladores têm problemas de segurança", "url": "https://idec.org.br/em-acao/em-foco/ventiladores-tem-problemas-de-seguranca-revela-teste-do-idec", "asOf": "2026-12-20" },
+    { "label": "Inmetro: tabela de eficiência energética de ventiladores de mesa", "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/ventiladores/ventilador_mesa.pdf", "asOf": "2026-12-20" },
+    { "label": "Inmetro: perguntas frequentes sobre certificação de ventiladores", "url": "https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/avaliacao-da-conformidade/ventiladores-de-mesa", "asOf": "2026-12-20" },
+    { "label": "Portaria Inmetro nº 299/2021 (Legisweb)", "url": "https://www.legisweb.com.br/legislacao/?id=485941", "asOf": "2026-12-20" },
+    { "label": "Buscapé: ficha do Arno Ultra Silence Force VD40", "url": "https://www.buscape.com.br/ventilador-circulador/ventilador-de-mesa-arno-ultra-silence-force-vd40-40-cm-6-pas-3-velocidades", "asOf": "2026-12-20" }
+  ],
+  "keywords": [
+    "melhor ventilador",
+    "melhor ventilador 2026",
+    "ventilador silencioso para dormir",
+    "ventilador que gasta menos energia",
+    "ventilador de coluna ou de mesa",
+    "ventilador 40 cm melhor custo benefício",
+    "Arno Ultra Silence Force vale a pena",
+    "Mondial VTX-40-8P é bom",
+    "circulador de ar ou ventilador",
+    "ventilador 127V ou 220V"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "intro": "Aqui fica o que a Melissa está testando em casa, o que vem depois e o que já passou pelo teste. Não é laboratório: é a rotina real de uma família com duas crianças pequenas em Curitiba, com método, medição e anotação.",
+  "now": [],
+  "next": [
+    { "product": "Ventiladores finalistas do guia", "guide": "melhor-ventilador", "note": "Ruído na hora de dormir, vento a 2 metros e consumo na tomada medidora." },
+    { "product": "Air fryers finalistas do guia", "guide": "melhor-air-fryer", "note": "Batata congelada, frango e pão de queijo, mais o teste de limpeza." },
+    { "product": "Garrafas térmicas finalistas", "guide": "melhor-garrafa-termica", "note": "Gelo depois de 12 horas e teste de vazamento de cabeça para baixo." }
+  ],
+  "done": [],
+  "method": [
+    "Cada categoria tem um protocolo fixo, para que os resultados sejam comparáveis entre modelos e ao longo do tempo. Medimos o que dá para medir em casa com instrumentos simples: tomada medidora de energia, termômetro culinário, balança, cronômetro e decibelímetro calibrado.",
+    "O que não dá para medir em casa, a gente não inventa. Segurança de cadeirinha, por exemplo, vem dos ensaios do Inmetro e de testes de impacto publicados; em casa avaliamos instalação, encaixe e uso diário.",
+    "Voltamos aos produtos depois de 30, 90 e 365 dias de uso. Defeito que aparece com o tempo entra no guia."
+  ],
+  "sourcing": "Compramos os produtos que testamos. Quando uma marca empresta ou envia um produto, avisamos no guia, a marca não vê nada antes da publicação, e depois do teste devolvemos, doamos ou revendemos informando que foi usado em teste."
+}

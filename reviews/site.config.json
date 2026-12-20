@@ -1,0 +1,141 @@
+{
+  "brand": {
+    "name": "Pente Fino",
+    "tagline": "Guias de compra para casa e família, com método e sem enrolação",
+    "founder": "Melissa",
+    "city": "Curitiba",
+    "email": "contato@exemplo.com.br",
+    "since": "2026"
+  },
+  "siteUrl": "https://example.com",
+  "lang": "pt-BR",
+  "locale": "pt-BR",
+  "currency": "BRL",
+  "nav": [
+    "cozinha",
+    "casa",
+    "verao",
+    "volta-as-aulas",
+    "bebe-e-criancas",
+    "tecnologia"
+  ],
+  "affiliates": {
+    "amazon": {
+      "label": "Amazon",
+      "params": {
+        "tag": ""
+      }
+    },
+    "mercadolivre": {
+      "label": "Mercado Livre",
+      "params": {}
+    },
+    "magalu": {
+      "label": "Magalu",
+      "magazineVoce": ""
+    },
+    "shopee": {
+      "label": "Shopee",
+      "params": {}
+    },
+    "kabum": {
+      "label": "KaBuM!",
+      "params": {}
+    },
+    "casasbahia": {
+      "label": "Casas Bahia",
+      "params": {}
+    },
+    "fastshop": {
+      "label": "Fast Shop",
+      "params": {}
+    },
+    "loja": {
+      "label": "Loja oficial",
+      "params": {}
+    },
+    "americanas": {
+      "label": "Americanas",
+      "params": {}
+    },
+    "carrefour": {
+      "label": "Carrefour",
+      "params": {}
+    },
+    "pontofrio": {
+      "label": "Ponto",
+      "params": {}
+    },
+    "leroymerlin": {
+      "label": "Leroy Merlin",
+      "params": {}
+    },
+    "drogasil": {
+      "label": "Drogasil",
+      "params": {}
+    },
+    "drogariasaopaulo": {
+      "label": "Drogaria São Paulo",
+      "params": {}
+    },
+    "drogariaspacheco": {
+      "label": "Drogarias Pacheco",
+      "params": {}
+    },
+    "belezanaweb": {
+      "label": "Beleza na Web",
+      "params": {}
+    },
+    "centauro": {
+      "label": "Centauro",
+      "params": {}
+    },
+    "netshoes": {
+      "label": "Netshoes",
+      "params": {}
+    }
+  },
+  "display": {
+    "hideRatingsFrom": [
+      "Amazon"
+    ],
+    "showPriceRanges": true,
+    "hideExpertScoresFrom": [
+      "Proteste",
+      "PROTESTE",
+      "Consumer Reports"
+    ]
+  },
+  "newsletter": {
+    "provider": "",
+    "action": "",
+    "fieldName": "email"
+  },
+  "social": {
+    "whatsappChannel": "",
+    "instagram": "",
+    "telegram": "",
+    "pinterest": "",
+    "tiktok": "",
+    "youtube": ""
+  },
+  "analytics": {
+    "goatcounter": "",
+    "cloudflareToken": ""
+  },
+  "agents": {
+    "model": "claude-opus-5-5",
+    "autopublish": true,
+    "newGuidesPerWeek": 2,
+    "refreshAfterDays": 45,
+    "humanReview": [
+      "cadeirinha",
+      "bebe-conforto",
+      "assento-de-elevacao",
+      "protetor-solar",
+      "repelente",
+      "berco",
+      "andador"
+    ]
+  }
+}

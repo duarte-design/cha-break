@@ -1,0 +1,425 @@
+{
+  "slug": "melhor-aspirador-robo",
+  "category": "casa",
+  "title": "O melhor robô aspirador",
+  "seoTitle": "Melhor robô aspirador de 2026: o que comprar no Brasil",
+  "metaDescription": "Cruzamos testes publicados, avaliações de clientes e reputação das marcas para indicar o melhor robô aspirador para cada casa e orçamento.",
+  "dek": "Para a maioria das casas, o Xiaomi Robot Vacuum S20 é o robô aspirador mais sensato: navegação a laser, app completo e pano para o dia a dia, por um preço intermediário.",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "status": "analisado",
+  "readingMinutes": 11,
+  "bottomLine": "Compre o Xiaomi Robot Vacuum S20, de preferência a versão brasileira XM806BRA: ele mapeia a casa com laser, limpa por cômodo e passa pano. Com orçamento curto, o Xiaomi E10 faz bem o básico em apartamento de piso liso, mesmo sem laser. Se você tem tapetes ou pet de pelo comprido e pode gastar mais que o dobro do S20, o Roborock S8 foi o melhor no único teste com medições que encontramos. E quem quer zero esforço vai de Roborock S8 MaxV Ultra, que esvazia, lava e seca tudo sozinho.",
+  "reviewsAnalyzed": 0,
+  "sourcesCount": 10,
+  "picks": [
+    {
+      "id": "xiaomi-robot-vacuum-s20",
+      "role": "top",
+      "name": "Xiaomi Robot Vacuum S20",
+      "brand": "Xiaomi",
+      "model": "XM806BRA",
+      "summary": "Navegação a laser, app completo e pano para o porcelanato por um preço intermediário: resolve a maioria das casas.",
+      "why": [
+        "O S20 tem o que mais importa num robô aspirador: navegação a laser (LDS), que mapeia a casa, limpa em linhas e deixa você escolher cômodos e criar paredes virtuais no app Xiaomi Home. A sucção anunciada é de 5.000 Pa, com reservatório de pó de 400 ml e tanque de 270 ml para o pano.",
+        "A linha S da Xiaomi é a mais lembrada nas listas brasileiras de 2026: a Promobit coloca o S10, antecessor direto, em primeiro lugar no geral, e a análise publicada pelo próprio Mercado Livre sobre o S20 foi favorável ao desempenho de limpeza.",
+        "Cuidado na hora de comprar: o S20 aparece com vários códigos (BHR8628EU, BHR8629EU, D106), muitos de importação, e há ofertas de unidades de mostruário misturadas às novas. Prefira a versão brasileira XM806BRA, homologada pela Anatel e com garantia no Brasil, confira se o produto é novo e lacrado e veja se a base é bivolt e tem plugue no padrão brasileiro."
+      ],
+      "goodFor": "Apartamentos e casas de piso liso, para quem quer o robô limpando todo dia sem precisar acompanhar.",
+      "pros": [
+        "Navegação a laser com mapa, limpeza por cômodo e paredes virtuais",
+        "Aspira e passa pano na mesma passada",
+        "Funciona com Alexa e Google Assistente"
+      ],
+      "cons": [
+        "Pano simples, arrastado: tira poeira, não mancha seca",
+        "Muitos anúncios de importação e até de mostruário, com códigos diferentes",
+        "Sem base autoesvaziante nesta versão",
+        "Não temos notas de clientes de lojas para exibir, e o único teste que achamos é do próprio Mercado Livre, que vende o robô",
+        "Preço varia muito de um anúncio para outro"
+      ],
+      "specs": {
+        "Navegação": "laser (LDS)",
+        "Sucção anunciada": "5.000 Pa, com 3 níveis de potência",
+        "Autonomia anunciada": "cerca de 2 horas",
+        "Reservatório de pó": "400 ml",
+        "Tanque de água": "270 ml",
+        "App": "Xiaomi Home, com Alexa e Google Assistente",
+        "Voltagem": "bivolt (confira no anúncio)",
+        "Código da versão brasileira": "XM806BRA"
+      },
+      "price": null,
+      "consensus": { "sources": [] },
+      "expert": [
+        {
+          "outlet": "Blog do Mercado Livre",
+          "verdict": "Análise favorável ao desempenho de limpeza do S20. Vale lembrar que é conteúdo do próprio marketplace que vende o robô.",
+          "url": "https://www.mercadolivre.com.br/blog/reviews/robo-aspirador-xiaomi-xiaomi-robot-vacuum-s20",
+          "score": null
+        }
+      ],
+      "complaints": [
+        "Anúncios com código de modelo diferente do título e ofertas de unidade de mostruário na mesma página (Amazon)"
+      ],
+      "reputation": null,
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B0D73WKNTT",
+          "url": "https://www.amazon.com.br/dp/B0D73WKNTT"
+        }
+      ],
+      "melissa": {
+        "tested": false
+      }
+    },
+    {
+      "id": "xiaomi-robot-vacuum-e10",
+      "role": "budget",
+      "name": "Xiaomi Robot Vacuum E10",
+      "brand": "Xiaomi",
+      "model": "E10",
+      "summary": "Um robô de verdade, com app e pano, pelo preço de entrada: ótimo em piso liso, mais limitado em casa grande.",
+      "why": [
+        "Se o orçamento não chega no S20, o E10 é a forma mais segura de ter um robô decente. O AnalisaMelhor o descreve como um dos mais competentes da faixa de preço em piso liso, e a Casa dos Eletrodomésticos deu nota 8,0 em custo-benefício. A autonomia anunciada é de até 110 minutos, e ele aspira e passa pano.",
+        "A grande diferença para o S20 é a navegação: o E10 não tem a torre de laser, então limpa em zigue-zague, demora mais e tende a deixar pontos sem passar em casas com muitos cômodos. Para um apartamento pequeno ou médio, com piso liso e pouca coisa no chão, a diferença pesa pouco.",
+        "O preço varia muito: nos guias que lemos, apareceu de cerca de R$ 700 a mais de R$ 1.400, conforme loja e data. Abaixo de R$ 900, é uma compra clara; perto do preço do S20, vale juntar a diferença e levar o modelo com laser."
+      ],
+      "goodFor": "Apartamentos pequenos e médios com piso liso, para quem quer automatizar a limpeza gastando pouco.",
+      "pros": [
+        "Bem avaliado em piso liso pelo AnalisaMelhor",
+        "Nota 8,0 em custo-benefício na Casa dos Eletrodomésticos",
+        "Aspira e passa pano",
+        "Autonomia anunciada de até 110 minutos"
+      ],
+      "cons": [
+        "Sem navegação a laser: limpa em zigue-zague e se perde mais em casa grande",
+        "Preço oscila muito; perto do S20, não compensa",
+        "Não conseguimos conferir notas de clientes em lojas para este modelo"
+      ],
+      "specs": {
+        "Navegação": "sem laser (zigue-zague)",
+        "Autonomia anunciada": "até 110 minutos",
+        "Passa pano": "sim",
+        "App": "Xiaomi Home"
+      },
+      "price": null,
+      "consensus": { "sources": [] },
+      "expert": [
+        {
+          "outlet": "AnalisaMelhor",
+          "verdict": "Considera o E10 um dos robôs mais competentes da sua faixa de preço em piso liso, com boa autonomia e pano.",
+          "url": "https://analisamelhor.com.br/melhor-robo-aspirador-custo-beneficio",
+          "score": null
+        },
+        {
+          "outlet": "Casa dos Eletrodomésticos",
+          "verdict": "Deu ao E10 nota 8,0 em custo-benefício na comparação de robôs aspiradores.",
+          "url": "https://www.casadoseletrodomesticos.com.br/melhores-robos-aspiradores",
+          "score": "8,0/10 (custo-benefício)"
+        }
+      ],
+      "complaints": [],
+      "reputation": null,
+      "offers": [],
+      "melissa": {
+        "tested": false
+      }
+    },
+    {
+      "id": "roborock-s8",
+      "role": "upgrade",
+      "name": "Roborock S8",
+      "brand": "Roborock",
+      "model": "S8",
+      "summary": "Aspira melhor em tapete e desvia de obstáculos: o salto de qualidade sem ir para as bases gigantes.",
+      "why": [
+        "O Buskando testou sete robôs aspiradores com medições próprias e escolheu o Roborock S8 como o melhor de 2026. Ele combina navegação LiDAR com um sensor 3D e IA que reconhece objetos no chão, como fios e chinelos, e desvia deles, inclusive no escuro, segundo a fabricante.",
+        "As duas escovas de borracha (DuoRoller) enroscam menos cabelo que a escova de cerdas comum, e o pano sônico VibraRise vibra até 3.000 vezes por minuto e sobe sozinho quando o robô chega ao tapete. A sucção anunciada é de 6.000 Pa; no teste do Buskando, mediu cerca de 4.050 Pa. Continua sendo forte, mas é um bom lembrete de que número de caixa é marketing.",
+        "Há poréns. Muitos anúncios no Mercado Livre são de revenda internacional e o preço passa do dobro do S20. Compre de loja oficial ou de vendedor com garantia no Brasil, e saiba que ele só conecta em Wi-Fi de 2,4 GHz."
+      ],
+      "goodFor": "Casas com tapetes, pets de pelo comprido e quem quer um robô que desvie de fios e objetos sem precisar arrumar tudo antes.",
+      "pros": [
+        "Melhor no geral no teste com medições do Buskando",
+        "Escovas duplas de borracha, que enroscam menos cabelo",
+        "Pano sônico que vibra e levanta sozinho no tapete",
+        "Desvio de obstáculos com sensor 3D"
+      ],
+      "cons": [
+        "Sucção medida bem abaixo dos 6.000 Pa anunciados",
+        "Muitos anúncios de importação sem garantia nacional",
+        "Só conecta em Wi-Fi de 2,4 GHz"
+      ],
+      "specs": {
+        "Navegação": "LiDAR com desvio de obstáculos 3D (ReactiveAI 2.0)",
+        "Sucção anunciada": "6.000 Pa (cerca de 4.050 Pa medidos pelo Buskando)",
+        "Escovas": "duas de borracha (DuoRoller)",
+        "Pano": "sônico VibraRise 2.0, com elevação automática",
+        "Wi-Fi": "somente 2,4 GHz",
+        "Variantes": "S8+ com base autoesvaziante; S8 Pro Ultra com base que lava e seca o pano"
+      },
+      "price": null,
+      "consensus": { "sources": [] },
+      "expert": [
+        {
+          "outlet": "Buskando",
+          "verdict": "Testou sete robôs aspiradores com medições próprias e apontou o S8 como o melhor de 2026; registrou cerca de 4.050 Pa de sucção, abaixo dos 6.000 Pa anunciados.",
+          "url": "https://buskando.com.br/blog/melhores-aspiradores-robo-2026",
+          "score": null
+        }
+      ],
+      "complaints": [],
+      "reputation": null,
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B0BR5DHPNJ",
+          "url": "https://www.amazon.com.br/dp/B0BR5DHPNJ"
+        }
+      ],
+      "melissa": {
+        "tested": false
+      }
+    },
+    {
+      "id": "roborock-s8-maxv-ultra",
+      "role": "also-great",
+      "name": "Roborock S8 MaxV Ultra",
+      "brand": "Roborock",
+      "model": "S8 MaxV Ultra",
+      "summary": "Para quem não quer encostar no robô: a base esvazia o pó, lava e seca o pano e reabastece a água sozinha.",
+      "why": [
+        "O AnalisaMelhor aponta o S8 MaxV Ultra como o melhor robô aspirador do mercado, e no papel é difícil discordar: sucção anunciada de 10.000 Pa, pano sônico, limpeza reforçada dos cantos e uma base que esvazia o reservatório, reabastece o tanque, lava o pano, seca com ar quente e ainda dosa detergente.",
+        "Na prática, isso transforma o robô em algo que você só lembra de existir quando troca o saco de pó ou enche o tanque de água limpa da base. É o que mais se aproxima de uma limpeza diária sem esforço.",
+        "O preço é de outra categoria e a base ocupa um canto inteiro da casa. Só faz sentido para casas grandes, com pets, ou para quem quer pagar para nunca mais pensar no chão. Para a maioria das pessoas, o S20 ou o S8 entregam quase tudo por uma fração do valor."
+      ],
+      "goodFor": "Casas grandes, famílias com pets e quem quer a máxima automação e não liga para o preço.",
+      "pros": [
+        "Base que esvazia, reabastece, lava e seca o pano com ar quente",
+        "Dispensador automático de detergente",
+        "Limpeza reforçada dos cantos",
+        "Escolhido como o melhor pelo AnalisaMelhor"
+      ],
+      "cons": [
+        "Preço muito acima das outras escolhas",
+        "Base grande, que pede um canto fixo perto da tomada e com espaço livre",
+        "Mais peças para manter: sacos de pó, filtros e panos de reposição"
+      ],
+      "specs": {
+        "Sucção anunciada": "10.000 Pa",
+        "Base": "autoesvaziamento, reabastecimento, lavagem e secagem do pano com ar quente",
+        "Pano": "sônico, com elevação automática",
+        "Extras": "dispensador de detergente, limpeza de cantos, desvio de obstáculos"
+      },
+      "price": null,
+      "consensus": { "sources": [] },
+      "expert": [
+        {
+          "outlet": "AnalisaMelhor",
+          "verdict": "Aponta o S8 MaxV Ultra como o melhor robô aspirador do mercado em 2026, na faixa premium.",
+          "url": "https://analisamelhor.com.br/melhor-robo-aspirador",
+          "score": null
+        }
+      ],
+      "complaints": [],
+      "reputation": null,
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B0CQLQVTDH",
+          "url": "https://www.amazon.com.br/dp/B0CQLQVTDH"
+        }
+      ],
+      "melissa": {
+        "tested": false
+      }
+    }
+  ],
+  "whoFor": [
+    "Um robô aspirador vale a pena se a sua casa tem piso liso (porcelanato, laminado, vinílico, taco) e pouca coisa espalhada pelo chão. Ele passa todo dia enquanto você está fora e mantém poeira, farelo e pelo de pet sob controle. Para quem tem cachorro ou gato que solta pelo, é das compras que mais mudam a rotina.",
+    "Ele não substitui a faxina: não limpa escada, alcança mal cantos apertados e o pano dos modelos 2 em 1 tira poeira fina, não mancha seca. Se a casa tem muitos tapetes felpudos, fios soltos e degraus, ou se é um apartamento pequeno que se varre em cinco minutos, talvez não compense."
+  ],
+  "howWePicked": [
+    "Navegação: preferimos robôs com sensor a laser (LDS ou LiDAR), que mapeiam a casa, limpam em linhas e voltam sozinhos para a base. Robôs com giroscópio ou navegação aleatória só entraram na faixa de entrada.",
+    "App com mapa, limpeza por cômodo, paredes virtuais e agendamento, funcionando em português.",
+    "Sucção medida, não só a anunciada: o número em Pa da caixa raramente se confirma em teste.",
+    "Peças de reposição fáceis de achar no Brasil (escovas, filtros, panos e bateria) e assistência técnica.",
+    "O que os compradores relatam nas lojas, principalmente sobre versões importadas, garantia e assistência.",
+    "Preço justo para o que entrega."
+  ],
+  "howWeAnalyzed": [
+    "Ainda não testamos estes robôs em casa. Este guia é uma análise: lemos o teste com medições do Buskando, os comparativos do AnalisaMelhor, da Casa dos Eletrodomésticos e da Promobit, a análise publicada pelo Mercado Livre e as fichas técnicas e avaliações de clientes nas lojas, vistas em dezembro de 2026.",
+    "Demos mais peso a quem mediu (sucção real, cobertura, autonomia) do que a listas de ofertas, e desconfiamos de números de caixa: no único teste que mediu sucção, o resultado ficou um terço abaixo do anunciado.",
+    "Robô aspirador tem muitos anúncios de importação no Brasil. Separamos versões nacionais, homologadas pela Anatel e com garantia local, de revendas internacionais, e lemos os relatos de compradores só para entender problemas de compra, como código de modelo trocado e unidade de mostruário. Não exibimos notas de lojas neste guia porque não temos números que possamos publicar.",
+    "Preço muda toda semana, então não fixamos uma faixa neste guia: confira o valor atualizado nos links de cada loja."
+  ],
+  "sections": [
+    {
+      "h": "Laser, giroscópio ou aleatório: a navegação é o que mais importa",
+      "body": [
+        "Robôs com navegação a laser (LDS ou LiDAR) têm aquela torrinha redonda em cima. Eles montam o mapa da casa na primeira passada, limpam em linhas paralelas, deixam você escolher cômodos e criar paredes virtuais e retomam a limpeza de onde pararam depois de recarregar.",
+        "Os de giroscópio limpam em zigue-zague e se perdem mais em casas com muitos cômodos. Os aleatórios batem e mudam de direção: servem para um ambiente, não para um apartamento inteiro. Se der para pagar a diferença, o laser é o upgrade que mais vale a pena."
+      ]
+    },
+    {
+      "h": "Pa não é tudo",
+      "body": [
+        "A sucção em pascal (Pa) virou o número de marketing da categoria, e ele quase nunca se confirma. No teste do Buskando, um Roborock S8 anunciado com 6.000 Pa mediu cerca de 4.050 Pa. Escovas de borracha, boa vedação e um caminho bem planejado pesam tanto quanto a potência."
+      ]
+    },
+    {
+      "h": "Passa pano: o que esperar",
+      "body": [
+        "Nos modelos de entrada e intermediários, o pano é arrastado úmido atrás do robô. É ótimo para tirar a poeira fina do porcelanato e fraco para manchas secas. Os topo de linha vibram ou giram o pano e levantam o mop quando chegam ao tapete.",
+        "Bases que lavam e secam o pano sozinhas evitam o cheiro de pano úmido parado, mas custam caro e ocupam espaço. Para a maioria das casas, um robô que aspira bem e passa um pano simples já resolve o dia a dia."
+      ]
+    },
+    {
+      "h": "Base autoesvaziante vale a pena?",
+      "body": [
+        "A base que suga o pó do robô para um saco descartável faz você esvaziar o lixo a cada poucas semanas, não todo dia. Vale para quem tem pet ou casa grande. O custo escondido são os sacos de reposição, e a base fica num canto fixo perto da tomada."
+      ]
+    },
+    {
+      "h": "Prepare a casa antes da primeira limpeza",
+      "body": [
+        "Recolha fios, carregadores, meias e brinquedos do chão. Franja de tapete e cortina comprida enroscam na escova. Na primeira vez, acompanhe o robô para ver onde ele trava e crie paredes virtuais nesses pontos.",
+        "Se você tem filhote que ainda faz xixi e cocô fora do lugar, não deixe o robô ligado sozinho, a não ser que ele tenha reconhecimento de obstáculos por câmera."
+      ]
+    }
+  ],
+  "competition": [
+    {
+      "name": "Xiaomi Robot Vacuum S10",
+      "why": "Antecessor direto do S20 e primeiro lugar na lista da Promobit. Ainda aparece à venda, mas o S20 traz sucção anunciada maior com o mesmo tipo de navegação a laser. Só vale se a diferença de preço for grande."
+    },
+    {
+      "name": "Xiaomi Robot Vacuum S40",
+      "why": "Indicado pela Casa dos Eletrodomésticos como a melhor escolha para a maioria, com 10.000 Pa e 180 minutos de autonomia anunciados. Ainda não encontramos teste com medições que confirme esses números, então preferimos o S20, mais conhecido."
+    },
+    {
+      "name": "Roborock S8+ e S8 Pro Ultra",
+      "why": "O mesmo robô da nossa escolha upgrade com bases maiores: a do S8+ esvazia o pó; a do Pro Ultra também lava e seca o pano. Pague pela base só se for usar de verdade, porque ela encarece bastante o conjunto."
+    },
+    {
+      "name": "Roborock S8 Max Ultra",
+      "why": "Fica entre o S8 Pro Ultra e o S8 MaxV Ultra, com 8.000 Pa anunciados e pano que sobe 20 mm. Para a maioria das casas, a diferença para o S8 não justifica o preço, e para quem quer o máximo o MaxV Ultra é mais completo."
+    },
+    {
+      "name": "WAP Robot W90",
+      "why": "Um dos robôs mais baratos do mercado, muitas vezes abaixo de R$ 300, citado pela Promobit como melhor custo-benefício e pelo Mercado Livre entre os mais vendidos. Não conseguimos confirmar navegação e sucção com dados que pudéssemos conferir; nessa faixa, a maioria dos robôs anda de forma aleatória, o que serve para um cômodo, não para a casa toda."
+    },
+    {
+      "name": "KaBuM! Smart 700",
+      "why": "Indicado pelo AnalisaMelhor como melhor custo-benefício geral. Ficou de fora por enquanto porque não encontramos avaliações de clientes e reputação de assistência suficientes para colocá-lo à frente do Xiaomi E10."
+    }
+  ],
+  "care": [
+    "Esvazie o reservatório depois de cada limpeza, ou a cada poucas semanas se tiver base autoesvaziante.",
+    "Toda semana, tire os cabelos enrolados na escova principal e nas laterais. A maioria dos robôs vem com uma ferramenta de corte para isso.",
+    "Bata o filtro no lixo toda semana e troque a cada poucos meses, como pede o manual. Não lave filtro que o fabricante não diz ser lavável.",
+    "Uma vez por mês, limpe com microfibra seca os sensores de queda embaixo do robô, os contatos de carga e o laser em cima.",
+    "Lave o pano depois de cada uso e deixe secar fora do robô para não criar mau cheiro.",
+    "Troque as escovas quando as cerdas estiverem tortas ou gastas, sempre com peças da mesma referência do modelo.",
+    "Deixe a base num lugar plano, encostada na parede, com espaço livre na frente e dos lados, como indica o manual."
+  ],
+  "faq": [
+    {
+      "q": "Robô aspirador vale a pena?",
+      "a": "Vale para quem tem piso liso, pouca coisa no chão e quer manter a casa sem poeira sem varrer todo dia, principalmente com pet. Não vale se a ideia é substituir a faxina: ele não limpa escada, sujeira grudada nem cantos muito apertados."
+    },
+    {
+      "q": "Robô aspirador funciona em tapete?",
+      "a": "Em tapete baixo, sim; os modelos com mais sucção e escova de borracha se saem melhor. Tapete felpudo, com franja ou muito fino tende a enroscar ou ser puxado. Nos robôs que passam pano, procure os que levantam o mop ou deixe o tapete fora do mapa."
+    },
+    {
+      "q": "Robô aspirador passa pano de verdade?",
+      "a": "Passa um pano úmido que tira a poeira fina, o que já deixa o porcelanato bem mais limpo. Mancha seca, gordura e sujeira de cozinha continuam pedindo pano na mão. Os topo de linha, com mop que vibra ou gira, chegam mais perto de um pano de verdade."
+    },
+    {
+      "q": "Qual a diferença entre robô aspirador com laser e sem laser?",
+      "a": "O de laser (LDS ou LiDAR) mapeia a casa, limpa em linhas organizadas, deixa escolher cômodos e criar paredes virtuais. Os sem laser andam em zigue-zague ou de forma aleatória, demoram mais e deixam pontos sem limpar em casas maiores."
+    },
+    {
+      "q": "Robô aspirador funciona sem Wi-Fi?",
+      "a": "Funciona: quase todos têm um botão no próprio robô para começar a limpeza. Sem o app, porém, você perde mapa, agendamento, paredes virtuais e limpeza por cômodo. A maioria só conecta em Wi-Fi de 2,4 GHz, então confira a configuração do seu roteador."
+    },
+    {
+      "q": "Robô aspirador cai da escada?",
+      "a": "Quase nunca: sensores de queda embaixo do robô detectam o degrau e fazem ele recuar. Em pisos e tapetes muito escuros, alguns sensores confundem a cor com um buraco e o robô evita aquela área."
+    },
+    {
+      "q": "Quanto tempo dura a bateria de um robô aspirador?",
+      "a": "A bateria perde capacidade com os anos de uso diário, e a autonomia cai aos poucos. Antes de comprar, veja se a bateria de reposição do modelo é vendida no Brasil: é ela que decide se o robô vai durar ou virar enfeite."
+    }
+  ],
+  "upcoming": [
+    "Vamos testar as escolhas em casa num mesmo percurso, com piso de porcelanato, tapete baixo, pelo de pet e fios no chão, medindo cobertura, tempo de limpeza e ruído.",
+    "Vamos conferir de perto o WAP Robot W90 e o KaBuM! Smart 700, que aparecem como opções baratas em várias listas, para ver se algum merece a vaga do E10.",
+    "Acompanhamos os lançamentos da linha S da Xiaomi e da Roborock para 2027."
+  ],
+  "sources": [
+    {
+      "label": "Buskando: melhores aspiradores robô de 2026, teste com medições",
+      "url": "https://buskando.com.br/blog/melhores-aspiradores-robo-2026",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "AnalisaMelhor: melhor robô aspirador (2026)",
+      "url": "https://analisamelhor.com.br/melhor-robo-aspirador",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Casa dos Eletrodomésticos: melhores robôs aspiradores",
+      "url": "https://www.casadoseletrodomesticos.com.br/melhores-robos-aspiradores",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Promobit: melhores robôs aspiradores para comprar",
+      "url": "https://www.promobit.com.br/blog/melhores-robos-aspiradores-para-comprar/",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "TecMundo: como escolher um robô aspirador",
+      "url": "https://www.tecmundo.com.br/guia-de-compras/412407-como-escolher-um-robo-aspirador-dicas-e-sugestoes.htm",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Mercado Livre: review do Xiaomi Robot Vacuum S20",
+      "url": "https://www.mercadolivre.com.br/blog/reviews/robo-aspirador-xiaomi-xiaomi-robot-vacuum-s20",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Amazon: ficha do Roborock S8",
+      "url": "https://www.amazon.com.br/dp/B0BR5DHPNJ",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Amazon: ficha do Xiaomi Robot Vacuum S20 (XM806BRA)",
+      "url": "https://www.amazon.com.br/dp/B0D73WKNTT",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "AnalisaMelhor: melhor robô aspirador custo-benefício",
+      "url": "https://analisamelhor.com.br/melhor-robo-aspirador-custo-beneficio",
+      "asOf": "2026-12-20"
+    },
+    {
+      "label": "Mercado Livre: guia de aspiradores robô",
+      "url": "https://www.mercadolivre.com.br/blog/aspiradores-robo",
+      "asOf": "2026-12-20"
+    }
+  ],
+  "keywords": [
+    "melhor robô aspirador",
+    "melhor aspirador robô 2026",
+    "robô aspirador custo benefício",
+    "robô aspirador com mapeamento",
+    "robô aspirador que passa pano",
+    "robô aspirador xiaomi",
+    "roborock s8",
+    "robô aspirador para pet",
+    "robô aspirador vale a pena",
+    "xiaomi e10"
+  ]
+}

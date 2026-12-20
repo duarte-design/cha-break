@@ -1,0 +1,20 @@
+name: Novo guia
+description: Colocar um produto na fila dos agentes.
+title: "Guia: "
+labels: [guia-novo]
+body:
+  - type: input
+    id: produto
+    attributes: { label: Produto, description: 'Ex.: liquidificador', placeholder: liquidificador }
+    validations: { required: true }
+  - type: dropdown
+    id: categoria
+    attributes: { label: Categoria, options: [cozinha, casa, verao, volta-as-aulas, bebe-e-criancas, tecnologia] }
+    validations: { required: true }
+  - type: dropdown
+    id: prioridade
+    attributes: { label: Prioridade, options: [Próximo da fila, Normal] }
+    validations: { required: true }
+  - type: textarea
+    id: ideia
+    attributes: { label: Ideia de teste em casa, description: Opcional. }

@@ -1,0 +1,18 @@
+{
+  "name": "pente-fino-agents",
+  "private": true,
+  "type": "module",
+  "description": "Agentes autônomos do Pente Fino: novos guias, atualizações, ofertas, testes da Melissa e relatório semanal.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "novo-guia": "node new-guide.mjs",
+    "atualizar": "node refresh-guide.mjs",
+    "ofertas": "node deals.mjs",
+    "teste": "node melissa-test.mjs",
+    "relatorio": "node weekly-report.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "sharp": "^0.35.6"
+  }
+}
