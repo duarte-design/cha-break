@@ -114,3 +114,10 @@ Rafael passed on Tiratim, Fiozim and Tinteia.
 Both .com.br and .com free: Escorreito, Escorreita, Esquadrinha, Criterioso, Abalizado, Bom Siso, Probidade, Tino de Compra. Web search found no brand for Escorreito, Esquadrinha, Criterioso, Abalizado or Bom Siso.
 Only .com.br free: Tirocínio, Acuidade, Avisora, Cotejado.
 Taken in both: Cotejo, Siso, Aprumo, Alvitre, Sopeso, Aquilata, Fiável, Lídimo, Isento, Cabal, Esteio, Bitola, Avisado, Sensato, Acurado.
+
+## Round 8: mixed styles (RDAP + web, 12.21.2026)
+
+Rafael passed on round 7 and asked for more ideas.
+
+Both .com.br and .com free: Casa da Prova, Quem Testou, Testado Aqui, Mesa de Teste, Banca de Teste, Casa Aferida, Dona Régua, Dona Pente, Seu Fiapo, Seu Conferente, Lupa Aberta, Dez Veredas, Julgamos. Web search found no brand for Casa da Prova, Quem Testou, Dona Régua, Mesa de Teste, Lupa Aberta or Seu Fiapo.
+Taken: Pode Comprar, Compra Pensada, Compra Boa, Compra Clara, Nota Clara, Bem Escolhido, Vale Mesmo, Dona Lupa, Vello, Nuvo, Lumo, Sabbe.
