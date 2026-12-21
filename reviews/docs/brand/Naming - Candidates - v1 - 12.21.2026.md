@@ -56,3 +56,20 @@ No INPI or Registro.br check yet. Web search only, so "nothing found" is not cle
 | Atestado | o documento que confirma | conotação de atestado médico, domínios lotados | Alto |
 
 Melhores desta rodada: Esmiúça, Ressalva, Conta-Fios, Em Miúdos.
+
+## Round 4 (web screen only, 12.21.2026)
+
+| Nome | Ideia | O que a busca achou | Risco |
+|---|---|---|---|
+| Conferido | o visto do Conferente; casa com a persona | nada | Baixo |
+| Prova dos Nove | a conferência aritmética da escola | só o método e o filme "Alegria é a Prova dos Nove" | Baixo |
+| Rubrica | o visto de quem conferiu a página | nada como marca | Baixo a médio |
+| A Limpo | "passar a limpo" | "Passando a Limpo" é programa de rádio e podcast em Angra dos Reis | Baixo a médio (só "A Limpo") |
+| Peneira | separar o bom do ruim | só uso genérico; gíria de teste no futebol | Baixo a médio |
+| Carimbo | o selo de Analisado/Testado | vendedores de carimbo no Mercado Livre; termo genérico | Médio |
+| Fiel da Balança | o ponteiro que decide | coluna na Tribuna de Minas; expressão comum em política | Médio |
+| Crivo | "passar pelo crivo" | crivo.com.br é da TransUnion Brasil; seção "Crivo" no Jornal Opção | Alto |
+| Joio e Trigo | separar o joio do trigo | O Joio e o Trigo é veículo de jornalismo ativo desde 2017 | Alto |
+| Vistoria | a inspeção | empresas de vistoria veicular (Vistoria Brasil) | Alto |
+
+Melhores desta rodada: Conferido, Prova dos Nove, Rubrica.
