@@ -98,3 +98,11 @@ Web screen of the top 4 found nothing: O Conferente, Tinta Dupla, Ensaiado, Vist
 Taken (.com.br): conferente, tintim, tintimportintim, letramiuda, napontadolapis, carimbado, tiraduvida, provadefogo, nosdetalhes, miudinho, olhoclinico, segundaopiniao, contraprova, tirateima, provadosnove, esmiuca, ressalva, emmiudos, rubrica, semletramiuda.
 
 Recommendation: O Conferente. The brand becomes the persona already built into the design.
+
+## Round 6: coined words (RDAP + web, 12.21.2026)
+
+Rafael dropped round 5. Earlier rounds re-checked: every word is taken in .com.br except Conta-Fios and Passa a Régua (.com taken for both).
+
+Both .com.br and .com free, nothing found on the web: Tiratim, Fiozim, Tinteia. Also free: Aferelo, Escolhu (weak).
+Only .com.br free: Crivi, Conferio, Minuz, Lupiq, Fiolu.
+Rejected: Pentelu (reads as "pentelho").
