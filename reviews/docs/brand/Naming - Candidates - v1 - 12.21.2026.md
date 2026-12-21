@@ -106,3 +106,11 @@ Rafael dropped round 5. Earlier rounds re-checked: every word is taken in .com.b
 Both .com.br and .com free, nothing found on the web: Tiratim, Fiozim, Tinteia. Also free: Aferelo, Escolhu (weak).
 Only .com.br free: Crivi, Conferio, Minuz, Lupiq, Fiolu.
 Rejected: Pentelu (reads as "pentelho").
+
+## Round 7: rare Portuguese words (RDAP + web, 12.21.2026)
+
+Rafael passed on Tiratim, Fiozim and Tinteia.
+
+Both .com.br and .com free: Escorreito, Escorreita, Esquadrinha, Criterioso, Abalizado, Bom Siso, Probidade, Tino de Compra. Web search found no brand for Escorreito, Esquadrinha, Criterioso, Abalizado or Bom Siso.
+Only .com.br free: Tirocínio, Acuidade, Avisora, Cotejado.
+Taken in both: Cotejo, Siso, Aprumo, Alvitre, Sopeso, Aquilata, Fiável, Lídimo, Isento, Cabal, Esteio, Bitola, Avisado, Sensato, Acurado.
