@@ -86,3 +86,15 @@ Indexed INPI search found no exact mark in 35/41/42, but that is not clearance; 
 | Peneira | Médio-alto | .com tomado até 2028; perfis tomados; .com.br não verificado |
 
 Lição: palavra única do dicionário já está tomada. Próxima rodada usa nomes compostos ou cunhados, com domínio checado antes.
+
+## Round 5: domains checked first (RDAP, 12.21.2026)
+
+Checked on rdap.registro.br and rdap.verisign.com. "Free" means not registered at the moment of the check. Handles and INPI not checked.
+
+Both .com.br and .com free: oconferente, tintadupla, vistoeconferido, bemconferido, tudoconferido, ensaiado, lupaeregua, livrodeconferencia, fichadeconferencia, conferidoecarimbado.
+
+Web screen of the top 4 found nothing: O Conferente, Tinta Dupla, Ensaiado, Visto e Conferido.
+
+Taken (.com.br): conferente, tintim, tintimportintim, letramiuda, napontadolapis, carimbado, tiraduvida, provadefogo, nosdetalhes, miudinho, olhoclinico, segundaopiniao, contraprova, tirateima, provadosnove, esmiuca, ressalva, emmiudos, rubrica, semletramiuda.
+
+Recommendation: O Conferente. The brand becomes the persona already built into the design.
