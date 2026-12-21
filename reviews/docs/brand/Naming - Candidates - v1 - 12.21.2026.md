@@ -37,3 +37,22 @@ registro.br per .com.br, INPI in classes 35, 38, 41 and 42 (exact and similar), 
 | Prumo | Plumb line; "no prumo" means straight and right. | Taken in spirit: Prumo Logística, a large Brazilian group | High |
 
 Shortlist sent to Muse: Contraprova, Tira-Teima, Aferido (+ Lacre optional).
+
+## Round 3 (web screen only, 12.21.2026)
+
+No INPI or Registro.br check yet. Web search only, so "nothing found" is not clearance.
+
+| Nome | Ideia | O que a busca achou | Risco |
+|---|---|---|---|
+| Esmiúça | de "esmiuçar", examinar em detalhe | nada | Baixo |
+| Ressalva | o "porém" dito antes, defeitos na frente | nada como marca | Baixo |
+| Conta-Fios | a lupa de gráfico que confere a impressão; casa com o pente e o papel | só "lupa conta-fios" como produto genérico | Baixo a médio |
+| Em Miúdos | "explicado em miúdos" | só podcasts portugueses com nome parecido | Baixo |
+| Contrapeso | o outro lado da balança | nada (existe "Contraponto", jornal da PUC-SP) | Baixo a médio |
+| Nada Consta | a certidão limpa, humor seco | nada como marca; termo burocrático comum | Baixo a médio |
+| Laudo | o parecer técnico | domínios de laudo médico lotados (laudomaster, maislaudo) | Médio |
+| Esquadro | a régua de ângulo reto | ferramenta genérica e ruído militar | Médio |
+| Passa a Régua | "passar a régua" | passandoaregua.com.br é site de notícias de Ourinhos | Médio a alto |
+| Atestado | o documento que confirma | conotação de atestado médico, domínios lotados | Alto |
+
+Melhores desta rodada: Esmiúça, Ressalva, Conta-Fios, Em Miúdos.
