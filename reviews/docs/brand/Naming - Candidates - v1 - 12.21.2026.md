@@ -73,3 +73,16 @@ Melhores desta rodada: Esmiúça, Ressalva, Conta-Fios, Em Miúdos.
 | Vistoria | a inspeção | empresas de vistoria veicular (Vistoria Brasil) | Alto |
 
 Melhores desta rodada: Conferido, Prova dos Nove, Rubrica.
+
+## Muse check, 12.21.2026 (none clean)
+
+Indexed INPI search found no exact mark in 35/41/42, but that is not clearance; the interactive pePI check is still needed.
+
+| Nome | Risco | Motivo |
+|---|---|---|
+| Contraprova | Alto | domínios e perfis tomados; laboratório, checagem de fatos e IA jurídica ativos |
+| Tira-Teima | Médio-alto | domínios e perfis tomados; distintividade fraca |
+| Conferido | Alto | domínios tomados até 2027; Instagram e TikTok tomados; descritivo |
+| Peneira | Médio-alto | .com tomado até 2028; perfis tomados; .com.br não verificado |
+
+Lição: palavra única do dicionário já está tomada. Próxima rodada usa nomes compostos ou cunhados, com domínio checado antes.
