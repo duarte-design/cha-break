@@ -121,3 +121,11 @@ Rafael passed on round 7 and asked for more ideas.
 
 Both .com.br and .com free: Casa da Prova, Quem Testou, Testado Aqui, Mesa de Teste, Banca de Teste, Casa Aferida, Dona Régua, Dona Pente, Seu Fiapo, Seu Conferente, Lupa Aberta, Dez Veredas, Julgamos. Web search found no brand for Casa da Prova, Quem Testou, Dona Régua, Mesa de Teste, Lupa Aberta or Seu Fiapo.
 Taken: Pode Comprar, Compra Pensada, Compra Boa, Compra Clara, Nota Clara, Bem Escolhido, Vale Mesmo, Dona Lupa, Vello, Nuvo, Lumo, Sabbe.
+
+## Round 9: plain promise (RDAP + web, 12.21.2026)
+
+Rafael picked the "plain promise" style.
+
+Both .com.br and .com free: Nada de Achismo, Fora do Achismo, A Gente Testou, Testado de Verdade, Compra Testada, Testamos Antes, Testa Primeiro, Escolha Testada, Testado e Indicado. Previous round also free: Quem Testou, Testado Aqui, Casa da Prova.
+Web: no brand found for these; closest is the "Achismos" YouTube show (different name).
+Taken: Antes de Comprar, Vale a Compra, Comprou Bem, Pode Confiar, Sem Achismo, Testado em Casa, Prova Feita (.com.br), Testamos Tudo, Achismo Zero, Testado e Aprovado.
