@@ -391,7 +391,7 @@ export function homePage(ctx) {
     </ul>
     <div class="front-grid">
       <div class="front-text">
-        <h1>Antes da compra, <em>o pente fino.</em></h1>
+        <h1>Antes da compra, <em>a conferência.</em></h1>
         <p class="lead">O ${esc(cfg.brand.name)} confere avaliações de clientes, testes de laboratório e reclamações registradas antes de indicar um produto. Cada guia cita as fontes, explica o método e traz a data da última revisão.</p>
         <form class="find" action="${r('busca/')}" role="search" aria-label="Busca na página inicial"><label for="q-hero">O que você quer comprar?</label><div class="find-row"><input id="q-hero" name="q" type="search" placeholder="Ex.: air fryer, ventilador, cadeirinha" autocomplete="off"><button class="btn" type="submit">Buscar</button></div></form>
       </div>
