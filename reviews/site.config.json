@@ -1,11 +1,12 @@
 {
   "brand": {
-    "name": "Pente Fino",
+    "name": "Quem Testou",
     "tagline": "Guias de compra independentes, com método e fontes",
     "founder": "Melissa",
     "city": "Curitiba",
     "email": "contato@exemplo.com.br",
-    "since": "2026"
+    "since": "2026",
+    "formerName": "Pente Fino"
   },
   "siteUrl": "https://example.com",
   "lang": "pt-BR",

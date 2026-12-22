@@ -1,5 +1,6 @@
 name: Pente Fino - site
-# Builds the static site and, when the Cloudflare secrets exist, deploys it to Cloudflare Pages.
+# Builds the static site. Deploys to GitHub Pages when the repository variable PAGES_DEPLOY is 'true'
+# (set by reviews/scripts/go-live.sh), and to Cloudflare Pages when the Cloudflare secrets exist.
 on:
   push:
     paths: ['reviews/**', '.github/workflows/pentefino-site.yml']
@@ -19,6 +20,7 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CF_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT || 'pentefino' }}
+      SITE_URL: ${{ vars.SITE_URL }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: '${{ inputs.ref || github.ref }}' }
@@ -30,6 +32,19 @@ jobs:
         run: node reviews/build/build.mjs
       - uses: actions/upload-artifact@v4
         with: { name: site, path: reviews/dist, retention-days: 7 }
+      - name: Pacote para o GitHub Pages
+        if: vars.PAGES_DEPLOY == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with: { path: reviews/dist }
       - name: Publicar no Cloudflare Pages
         if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != '' && github.ref_name == github.event.repository.default_branch
         run: npx --yes wrangler@4 pages deploy reviews/dist --project-name "$CF_PROJECT" --branch main --commit-dirty=true
+  pages:
+    needs: build
+    if: vars.PAGES_DEPLOY == 'true' && github.ref_name == (vars.PAGES_BRANCH || github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

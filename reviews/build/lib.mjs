@@ -9,7 +9,10 @@ export const exists = (p) => fs.existsSync(path.resolve(ROOT, p));
 
 export function loadConfig() {
   const cfg = readJSON('site.config.json');
-  cfg.siteUrl = String(cfg.siteUrl || '').replace(/\/+$/, '');
+  // SITE_URL (set by the deploy workflow) wins over the file; a placeholder address counts as "not set",
+  // so previews never publish canonical links to a domain that is not ours.
+  cfg.siteUrl = String(process.env.SITE_URL || cfg.siteUrl || '').replace(/\/+$/, '');
+  if (/\/\/(www\.)?example\.com$/.test(cfg.siteUrl)) cfg.siteUrl = '';
   return cfg;
 }
 
