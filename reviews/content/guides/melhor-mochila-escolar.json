@@ -9,9 +9,9 @@
   "updated": "2026-12-22",
   "status": "analisado",
   "readingMinutes": 11,
-  "bottomLine": "Para a maior parte dos estudantes do ensino fundamental, a Sestini Magic é a compra mais equilibrada: tem costas e alças acolchoadas, cerca de 24 litros e preço entre R$ 139 e R$ 207 nas páginas consultadas. Se o orçamento é curto, a Clio Sport pesa 405 g e sai por cerca de R$ 100. Quem carrega muito material em trajeto plano pode preferir uma Xeryus de rodinhas, e quem quer uma mochila para durar vários anos encontra na Kipling Seoul a opção mais cara e mais completa. Mais importante que o modelo é o peso: pediatras indicam que a mochila cheia fique em torno de 10% do peso da criança.",
+  "bottomLine": "Para a maior parte dos estudantes do ensino fundamental, a Sestini Magic é a compra mais equilibrada: tem costas e alças acolchoadas, cerca de 24 litros e preço entre R$ 139 e R$ 207 nas páginas consultadas. Se o orçamento é curto, a Clio Sport tem 405 g declarados e sai por cerca de R$ 100. Quem carrega muito material em trajeto plano pode preferir uma Xeryus de rodinhas, e quem quer uma mochila para usar por vários anos encontra na Kipling Seoul a opção mais cara, com 27 litros e compartimento para notebook. Mais importante que o modelo é o peso: a Sociedade Brasileira de Pediatria indica que a mochila cheia não passe de 10% do peso da criança.",
   "reviewsAnalyzed": null,
-  "sourcesCount": 22,
+  "sourcesCount": 30,
   "picks": [
     {
       "id": "sestini-magic",
@@ -19,23 +19,23 @@
       "name": "Sestini Magic (mochila de costas)",
       "brand": "Sestini",
       "model": "Magic",
-      "summary": "Mochila de costas com alças e costas acolchoadas, cerca de 24 litros e preço intermediário, vendida em várias cores e estampas.",
+      "summary": "Mochila de costas com alças e costas acolchoadas, cerca de 24 litros e preço intermediário, vendida em mais de uma estampa.",
       "why": [
-        "A Sestini Magic reúne o que as entidades médicas pedem de uma mochila escolar: duas alças e costas acolchoadas. O anúncio da linha no Magalu descreve alças e costas espumadas, corpo de poliéster, zíper com trava e medidas de 45 x 29 x 19 cm, com capacidade total informada de 24,24 litros. É espaço suficiente para cadernos, livros, estojo e uma garrafa, sem chegar ao tamanho de uma mochila de adulto.",
-        "O preço fica no meio do mercado. Nas páginas consultadas em dezembro de 2026, uma versão da linha aparecia por R$ 138,55 no Ponto Frio, e um comparador de preços registrava R$ 206,91 como menor preço de outra estampa. A diferença entre cores e vendedores é grande, então vale comparar antes de fechar.",
-        "Há ressalvas. Com 45 cm de altura, ela é grande para crianças pequenas: serve melhor a partir do meio do ensino fundamental. O peso vazio que aparece no anúncio (0,06 kg) está claramente errado, e não encontramos o valor correto, então pese a mochila ao receber. A Sestini também tem reputação apenas regular no Reclame Aqui, com queixas concentradas em garantia. Guarde a nota fiscal."
+        "A Sestini Magic reúne o que as entidades médicas pedem de uma mochila escolar: duas alças e costas acolchoadas. O anúncio da linha no Magalu descreve alças e costas espumadas, corpo de poliéster, zíper com trava, bolso para garrafa e medidas de 45 x 29 x 19 cm, com capacidade total informada de 24,24 litros. Esses dados vêm de um único anúncio, de uma estampa. É espaço suficiente para cadernos, livros, estojo e uma garrafa, sem chegar ao tamanho de uma mochila de adulto.",
+        "O preço fica no meio do mercado. Nas páginas consultadas em dezembro de 2026, uma versão da linha aparecia por R$ 138,55 no Ponto Frio, vendida por lojista parceiro, e o comparador Zoom registrava R$ 206,91 como menor preço de outra estampa. A diferença entre estampas e vendedores é grande, então vale comparar antes de fechar.",
+        "Há ressalvas. Com 45 cm de altura, ela é grande para crianças pequenas: serve melhor a partir do meio do ensino fundamental. O peso vazio que aparece no anúncio (0,06 kg) está claramente errado, e não encontramos o valor correto, então pese a mochila ao receber. No Reclame Aqui, o perfil que conseguimos consultar foi o Sestini Loja Física, e não o da loja online: ele tinha reputação regular (6,9 de janeiro a junho de 2026), com queixas de garantia negada entre as reclamações visíveis. Guarde a nota fiscal."
       ],
       "goodFor": "Para estudantes do ensino fundamental, a partir de cerca de 9 ou 10 anos, que levam cadernos e livros todos os dias.",
       "pros": [
         "Alças e costas acolchoadas, segundo a ficha do anúncio",
         "Cerca de 24 litros, tamanho adequado para o material de um dia",
-        "Muitas cores e estampas lisas, que não saem de moda em um ano",
+        "Bolso para garrafa, segundo o anúncio",
         "Preço intermediário, com versões a partir de cerca de R$ 139"
       ],
       "cons": [
         "Grande demais (45 cm) para crianças da educação infantil e dos primeiros anos",
         "Peso vazio não informado de forma confiável",
-        "Reputação da Sestini no Reclame Aqui é regular, com queixas sobre garantia",
+        "Reputação regular no Reclame Aqui (perfil Sestini Loja Física), com queixas sobre garantia",
         "Não encontramos teste de laboratório independente deste modelo"
       ],
       "specs": {
@@ -52,18 +52,18 @@
         "min": 139,
         "max": 207,
         "asOf": "2026-12-22",
-        "note": "R$ 138,55 no Ponto Frio (uma das estampas) e R$ 206,91 em comparador de preços (outra estampa); varia muito por cor e vendedor"
+        "note": "R$ 138,55 no Ponto Frio (uma das estampas, lojista parceiro) e R$ 206,91 como menor preço no Zoom (outra estampa); páginas sem data visível, varia muito por estampa e vendedor"
       },
       "consensus": { "sources": [] },
       "expert": [],
       "complaints": [
-        "Negativa ou demora no atendimento de garantia de mochilas e malas da marca (reclamações de 2026 no Reclame Aqui, perfil Sestini Loja Física)"
+        "Garantia negada em mochila e em bolsa da marca, segundo os consumidores (reclamações visíveis no Reclame Aqui, perfil Sestini Loja Física)"
       ],
       "reputation": {
         "source": "Reclame Aqui",
         "brand": "Sestini (perfil Loja Física)",
         "score": "6,9/10",
-        "label": "Regular",
+        "label": "Regular, período de 01/01/2026 a 30/06/2026",
         "url": "https://www.reclameaqui.com.br/empresa/sestini-loja-fisica/lista-reclamacoes/",
         "asOf": "2026-12-22"
       },
@@ -78,29 +78,29 @@
       "role": "budget",
       "name": "Clio Style Clio Sport (mochila de costas)",
       "brand": "Clio Style",
-      "model": "Clio Sport",
+      "model": "Clio Sport MF23045",
       "summary": "Leve, com 405 g declarados, e por cerca de R$ 100: sobra mais margem de peso para o material.",
       "why": [
-        "O argumento da Clio Sport é o peso. A ficha publicada pelas lojas informa 405 g e medidas de 30 x 41 x 14 cm. Cada grama da mochila vazia conta no limite de 10% do peso corporal: para uma criança de 30 kg, o teto é de 3 kg, e uma mochila de 405 g deixa cerca de 2,6 kg para livros, estojo e garrafa.",
-        "Nas páginas da Casas Bahia e do Ponto Frio consultadas em dezembro de 2026, ela aparecia por R$ 99,99, com preço cheio de R$ 119,99, vendida por lojista parceiro dentro do site.",
-        "O que você abre mão: a profundidade de 14 cm limita o volume, e a marca tem reputação regular no Reclame Aqui, com várias reclamações de costura e zíper que cederam em poucos meses em outras linhas da Clio Style. É uma mochila para um ou dois anos letivos, não para durar o ensino fundamental inteiro."
+        "O argumento da Clio Sport é o peso. A ficha publicada no Ponto Frio (modelo MF23045) informa 0,405 kg e medidas de 30 x 41 x 14 cm. Cada grama da mochila vazia conta no limite de 10% do peso corporal: para uma criança de 30 kg, o teto é de 3 kg, e uma mochila de 405 g deixa cerca de 2,6 kg para livros, estojo e garrafa.",
+        "Na página da Casas Bahia consultada em dezembro de 2026, ela aparecia por R$ 99,99, com preço anterior de R$ 119,99, vendida por lojista parceiro dentro do site.",
+        "O que você abre mão: a profundidade de 14 cm limita o volume, e a marca tem reputação regular no Reclame Aqui, com reclamações de alça rasgada e zíper com defeito em poucos meses em outras linhas da Clio Style. Não encontramos teste de durabilidade deste modelo, então não conte com ela para o ensino fundamental inteiro."
       ],
       "goodFor": "Para quem quer gastar pouco e carrega pouco material, ou para escolas com armário.",
       "pros": [
         "Peso declarado de 405 g",
-        "Cerca de R$ 100 nas lojas consultadas",
+        "Cerca de R$ 100 na página consultada",
         "Altura de 41 cm, mais adequada a crianças menores que os modelos de 45 cm"
       ],
       "cons": [
         "Apenas 14 cm de profundidade: cabe menos material volumoso",
-        "Reclamações de costura e zíper em outras linhas da marca no Reclame Aqui",
+        "Reclamações de alça rasgada e zíper com defeito em outras linhas da marca no Reclame Aqui",
         "Reputação regular da Clio Style no Reclame Aqui",
         "Capacidade em litros e garantia não informadas nas páginas consultadas"
       ],
       "specs": {
         "Tipo": "de costas, duas alças",
         "Dimensões": "30 x 41 x 14 cm",
-        "Peso vazia": "405 g, segundo a ficha das lojas",
+        "Peso vazia": "405 g (0,405 kg), segundo a ficha do Ponto Frio",
         "Capacidade": "não informado",
         "Material": "não informado",
         "Garantia": "não informado"
@@ -109,32 +109,32 @@
         "min": 99.99,
         "max": 119.99,
         "asOf": "2026-12-22",
-        "note": "R$ 99,99 com desconto e R$ 119,99 de preço cheio na Casas Bahia e no Ponto Frio, vendida por lojista parceiro"
+        "note": "R$ 99,99 com desconto e R$ 119,99 de preço anterior na Casas Bahia, vendida por lojista parceiro; página sem data visível"
       },
       "consensus": { "sources": [] },
       "expert": [
         {
           "outlet": "Mercado Livre Blog",
-          "verdict": "A análise editorial da loja sobre a mochila escolar Clio a descreve como resistente e funcional para a escola, e registra que parte das avaliações de compradores traz pontos negativos. Não é um teste independente.",
+          "verdict": "A análise editorial da loja sobre uma mochila escolar Clio (não especificamente a Clio Sport) destaca qualidade e design, e registra que parte das avaliações de compradores traz pontos negativos. Não é um teste independente.",
           "url": "https://www.mercadolivre.com.br/blog/reviews/mochila-escolar-clio",
           "score": null
         }
       ],
       "complaints": [
-        "Costuras que se soltam e alças que rasgam em poucos meses em linhas da marca (reclamações de 2026 no Reclame Aqui)",
-        "Zíper com defeito e dificuldade para acionar a garantia sem nota fiscal (reclamações no Reclame Aqui)"
+        "Alça rasgada em menos de 4 meses e bolsa rasgada em menos de 6 meses em outras linhas da marca (reclamações no Reclame Aqui)",
+        "Zíper com defeito em pouco tempo de uso e exigência de nota fiscal para acionar a garantia (reclamações no Reclame Aqui)"
       ],
       "reputation": {
         "source": "Reclame Aqui",
         "brand": "Clio Style",
         "score": "6,4/10",
-        "label": "Regular",
+        "label": "Regular, período de 01/02/2026 a 31/07/2026",
         "url": "https://www.reclameaqui.com.br/empresa/clio-style/lista-reclamacoes/",
         "asOf": "2026-12-22"
       },
       "offers": [
-        { "store": "casasbahia", "url": "https://www.casasbahia.com.br/mochila-de-costas-clio-sport-clio-style/p/1563149645" },
-        { "store": "pontofrio", "url": "https://www.pontofrio.com.br/mochila-de-costas-clio-sport-clio-style/p/1563149645" }
+        { "store": "casasbahia", "url": "https://www.casasbahia.com.br/mochila-de-costas-clio-sport-clio-style/p/1563151099" },
+        { "store": "pontofrio", "url": "https://www.pontofrio.com.br/mochila-de-costas-clio-sport-clio-style/p/1563151099" }
       ],
       "melissa": { "tested": false }
     },
@@ -144,24 +144,24 @@
       "name": "Kipling Seoul 27 L",
       "brand": "Kipling",
       "model": "Seoul",
-      "summary": "Mochila de poliamida com 27 litros e compartimento para notebook, para quem quer comprar uma vez e usar por vários anos.",
+      "summary": "Mochila de poliamida com 27 litros e compartimento para notebook, para quem pretende usar a mesma mochila por vários anos.",
       "why": [
-        "A Seoul é a mochila escolar mais conhecida da Kipling. As fichas consultadas indicam 27 litros, corpo de poliamida, quatro bolsos e compartimento para notebook. É o tipo de mochila que acompanha o estudante do fim do fundamental ao ensino médio e à faculdade, com visual que não fica infantil.",
-        "O preço é o obstáculo. Em dezembro de 2026, o Buscapé indicava R$ 799 como menor preço e média dos últimos 40 dias, e o Magalu listava uma versão por R$ 899,91. Isso é de quatro a seis vezes o valor da nossa escolha principal.",
-        "Não encontramos teste de laboratório independente que comprove maior durabilidade, e o Reclame Aqui registra queixas pontuais de costura e de desbotamento após lavagem. A marca tem reputação boa na plataforma, melhor que a das concorrentes mais baratas deste guia. Só faz sentido se a mochila for usada por vários anos."
+        "A Seoul é um dos modelos de mochila da Kipling vendidos para escola e faculdade. As fichas consultadas indicam 27 litros, corpo de poliamida, quatro bolsos e compartimento para notebook. Pelo tamanho, serve melhor a adolescentes e adultos do que a crianças.",
+        "O preço é o obstáculo. Em dezembro de 2026, o Buscapé indicava R$ 799 como menor preço, o Zoom apontava a mesma média nos últimos 40 dias, e o Magalu listava versões de 27 litros por R$ 946,74 (com desconto no Pix) e R$ 1.018, conforme a cor. Isso é de quatro a sete vezes o valor da nossa escolha principal.",
+        "Não encontramos teste de laboratório independente que comprove maior durabilidade, e o Reclame Aqui registra queixas de defeito de costura após cinco meses e de desbotamento após a primeira lavagem. A marca tinha reputação boa na plataforma (7,1 de fevereiro a julho de 2026), acima das notas de Sestini e Clio Style, mas abaixo da Xeryus. Só faz sentido se a mochila for usada por vários anos."
       ],
       "goodFor": "Para adolescentes e para famílias que preferem pagar mais por uma mochila que não precisa ser trocada todo ano.",
       "pros": [
         "27 litros e compartimento para notebook",
-        "Poliamida, tecido leve",
-        "Visual neutro, que serve do fundamental II à faculdade",
+        "Corpo de poliamida, segundo as fichas",
+        "Quatro bolsos, segundo a ficha consultada",
         "Reputação boa da marca no Reclame Aqui"
       ],
       "cons": [
-        "Cara: de R$ 799 a cerca de R$ 900 nas páginas consultadas",
+        "Cara: de R$ 799 a R$ 1.018 nas páginas consultadas",
         "Grande para crianças pequenas",
-        "Queixas pontuais de costura e desbotamento no Reclame Aqui",
-        "Muito visada: desconfie de preço muito abaixo do normal em marketplaces"
+        "Queixas de costura e desbotamento no Reclame Aqui",
+        "Peso vazio e garantia não informados nas páginas consultadas"
       ],
       "specs": {
         "Tipo": "de costas, duas alças",
@@ -174,28 +174,28 @@
       },
       "price": {
         "min": 799,
-        "max": 900,
+        "max": 1018,
         "asOf": "2026-12-22",
-        "note": "R$ 799 como menor preço no Buscapé e R$ 899,91 em uma versão no Magalu"
+        "note": "R$ 799 como menor preço no Buscapé; R$ 946,74 (Pix) e R$ 1.018 em versões de 27 L no Magalu, conforme a cor; páginas sem data visível"
       },
       "consensus": { "sources": [] },
       "expert": [
         {
           "outlet": "Mercado Livre Blog",
-          "verdict": "A análise editorial da loja destaca capacidade, organização interna e leveza, e lista 27 litros, poliamida e quatro bolsos na ficha. Não aponta defeitos concretos e não é um teste independente.",
+          "verdict": "A análise editorial da loja elogia design, conforto e acabamento em termos gerais e lista 27 litros (ou 25, conforme a versão), poliamida e quatro bolsos na ficha. O tom é promocional e não é um teste independente.",
           "url": "https://www.mercadolivre.com.br/blog/reviews/mochila-kipling-seoul",
           "score": null
         }
       ],
       "complaints": [
-        "Defeito de costura depois de alguns meses de uso (reclamação no Reclame Aqui)",
-        "Desbotamento após lavagem (reclamação no Reclame Aqui)"
+        "Defeito de costura depois de cinco meses de uso (reclamação no Reclame Aqui)",
+        "Desbotamento após a primeira lavagem (reclamação no Reclame Aqui)"
       ],
       "reputation": {
         "source": "Reclame Aqui",
         "brand": "Kipling",
         "score": "7,1/10",
-        "label": "Bom",
+        "label": "Bom, período de 01/02/2026 a 31/07/2026",
         "url": "https://www.reclameaqui.com.br/empresa/kipling/lista-reclamacoes",
         "asOf": "2026-12-22"
       },
@@ -213,35 +213,36 @@
       "model": null,
       "summary": "A opção de rodinhas, para carga pesada em trajeto plano, de uma marca com reputação ótima no Reclame Aqui.",
       "why": [
-        "Se a escola exige muitos livros por dia e o caminho é plano, puxar a carga faz mais sentido que carregar. A Xeryus fabrica a maior parte das mochilas de rodinhas com personagens licenciados vendidas no Brasil, e as estampas mudam a cada ano. Por isso indicamos a linha de 16 polegadas, não uma estampa específica.",
-        "Um dos anúncios consultados, de um modelo de 16 polegadas, informa 46 x 31 x 16 cm, corpo de poliéster e garantia de 3 meses. Em dezembro de 2026, modelos de rodinhas da marca apareciam entre R$ 229,90 e R$ 317 no Mercado Livre e no Magalu. Alguns têm também alças para as costas, o que ajuda em escadas: confira no anúncio.",
-        "O ponto forte fora do produto é a marca: a Xeryus tinha nota 8,9 e selo de reputação ótima no Reclame Aqui no período de maio a outubro de 2026. As ressalvas são as de toda mochila de rodinhas: o carrinho acrescenta peso, não encontramos o peso vazio de nenhum modelo, e em escada a criança terá de levantar tudo de uma vez."
+        "Se a escola exige muitos livros por dia e o caminho é plano, puxar a carga faz mais sentido que carregar. A Xeryus vende mochilas de rodinhas de vários personagens licenciados (vimos Liga da Justiça, Frozen, Homem-Aranha e Hello Kitty, entre outros), e as estampas mudam com frequência. Por isso indicamos a linha de 16 polegadas, não uma estampa específica.",
+        "A ficha de um modelo de 16 polegadas no Extra informa 30 x 40 x 15 cm, 900 g, 18 litros e indicação a partir de 3 anos. Outro anúncio de rodinhas da marca, no Ponto Frio, informa 46 x 31 x 16 cm, corpo de poliéster e garantia de 3 meses. Nas páginas consultadas em dezembro de 2026, modelos de rodinhas da marca apareciam de R$ 149,54 a R$ 318 no Magalu, e um deles por R$ 229,90 no Mercado Livre. Não conseguimos confirmar quais têm também alças para as costas, o que ajuda em escadas: confira no anúncio.",
+        "O ponto forte fora do produto é a marca: a Xeryus tinha nota 8,9 e selo de reputação ótima no Reclame Aqui no período de maio a outubro de 2026. As ressalvas são as de toda mochila de rodinhas: o carrinho acrescenta peso (os 900 g da ficha consultada são mais que o dobro dos 405 g da Clio Sport), e em escada a criança terá de levantar tudo de uma vez."
       ],
       "goodFor": "Para crianças do fundamental I que levam muito material e fazem um trajeto plano, sem escadas longas.",
       "pros": [
         "Tira o peso das costas em piso plano",
         "Marca com reputação ótima no Reclame Aqui (8,9)",
-        "Muitas opções de personagens, com e sem alças para as costas"
+        "Muitas opções de personagens"
       ],
       "cons": [
-        "Peso vazio não informado; o carrinho torna a mochila mais pesada que uma de costas",
+        "900 g vazia na ficha consultada, mais que o dobro da Clio Sport",
         "Ruim em escadas, calçadas irregulares e corredores estreitos",
-        "Garantia de 3 meses no anúncio consultado",
+        "Garantia de 3 meses em um dos anúncios consultados",
         "Estampa de personagem pode cansar antes de a mochila acabar"
       ],
       "specs": {
-        "Tipo": "de rodinhas, com carrinho; alguns modelos também com alças para as costas",
-        "Dimensões": "46 x 31 x 16 cm em um modelo de 16 polegadas consultado",
-        "Material": "poliéster",
-        "Peso vazia": "não informado",
-        "Capacidade": "não informado",
-        "Garantia": "3 meses, segundo o anúncio consultado"
+        "Tipo": "de rodinhas, com carrinho; alças para as costas não confirmadas",
+        "Dimensões": "30 x 40 x 15 cm em um modelo de 16 polegadas (Extra); 46 x 31 x 16 cm em outro modelo de rodinhas (Ponto Frio)",
+        "Material": "poliéster, segundo o anúncio do Ponto Frio",
+        "Peso vazia": "900 g, segundo a ficha do modelo de 16 polegadas no Extra",
+        "Capacidade": "18 L, segundo a mesma ficha",
+        "Idade indicada": "a partir de 3 anos, segundo a mesma ficha",
+        "Garantia": "3 meses, segundo o anúncio do Ponto Frio"
       },
       "price": {
-        "min": 229.9,
-        "max": 317,
+        "min": 149.54,
+        "max": 318,
         "asOf": "2026-12-22",
-        "note": "faixa de modelos de rodinhas da marca vistos no Mercado Livre e no Magalu; varia conforme o personagem"
+        "note": "modelos de rodinhas da marca vistos no Magalu (de R$ 149,54 a R$ 318) e no Mercado Livre (R$ 229,90); páginas sem data visível, varia conforme o personagem"
       },
       "consensus": { "sources": [] },
       "expert": [],
@@ -250,7 +251,7 @@
         "source": "Reclame Aqui",
         "brand": "Xeryus",
         "score": "8,9/10",
-        "label": "Ótimo",
+        "label": "Ótimo, período de 01/05/2026 a 31/10/2026",
         "url": "https://www.reclameaqui.com.br/compare/xeryus/",
         "asOf": "2026-12-22"
       },
@@ -268,8 +269,8 @@
       "model": "Clio Pets",
       "summary": "Pequena e leve, com 350 g e 32 cm de altura, na medida para a educação infantil.",
       "why": [
-        "Criança de 3 a 5 anos não precisa de mochila de 45 cm. A Clio Pets, em formato de bichinho, mede 26 x 32 x 15 cm e pesa 350 g, segundo a ficha de um dos modelos, que a indica a partir dos 3 anos, com alças reguláveis. É tamanho para uma muda de roupa, a agenda e um lanche.",
-        "Os preços consultados em dezembro de 2026 iam de R$ 65,90 no Pix, no Magalu, a R$ 89,99 em outra loja, conforme o bichinho.",
+        "Criança de 3 a 5 anos não precisa de mochila de 45 cm. A Clio Pets, em formato de bichinho, mede 26 x 32 x 15 cm e pesa 350 g, segundo a ficha de um dos modelos (Macaquinho, no Extra), que a indica a partir dos 3 anos, com alças reguláveis e corpo de poliéster com frente em PVC. É tamanho para uma muda de roupa, a agenda e um lanche.",
+        "Na página da marca no Magalu consultada em dezembro de 2026, as mochilas Clio Pets de costas apareciam de R$ 57,86 (no Pix) a R$ 129,90, conforme o bichinho, com um modelo de cachorro por R$ 65,90. Não encontramos o preço do Macaquinho.",
         "A ficha fala em até 10 kg de carga suportada. Esse é um limite do produto, não da criança: para alguém de 15 kg, o teto recomendado por pediatras fica em torno de 1,5 kg com tudo dentro. Valem aqui as mesmas ressalvas sobre a reputação regular da Clio Style no Reclame Aqui."
       ],
       "goodFor": "Para crianças de 3 a 5 anos, na educação infantil.",
@@ -277,37 +278,38 @@
         "350 g, segundo a ficha",
         "32 cm de altura, proporcional a crianças pequenas",
         "Alças reguláveis",
-        "A partir de cerca de R$ 66"
+        "Modelos a partir de cerca de R$ 58 no Pix"
       ],
       "cons": [
         "Pequena demais a partir do 1º ano, quando entram cadernos grandes e livros",
         "Reputação regular da marca no Reclame Aqui",
-        "Material e garantia não informados nas páginas consultadas"
+        "PVC na frente, segundo a ficha consultada",
+        "Garantia não informada nas páginas consultadas"
       ],
       "specs": {
         "Tipo": "de costas, duas alças reguláveis",
         "Dimensões": "26 x 32 x 15 cm",
         "Peso vazia": "350 g, segundo a ficha",
         "Idade indicada": "a partir de 3 anos",
-        "Material": "não informado",
+        "Material": "poliéster com frente em PVC, segundo a ficha",
         "Garantia": "não informado"
       },
       "price": {
-        "min": 65.9,
-        "max": 89.99,
+        "min": 57.86,
+        "max": 129.9,
         "asOf": "2026-12-22",
-        "note": "R$ 65,90 no Pix no Magalu e R$ 89,99 em outra loja; varia conforme o modelo"
+        "note": "mochilas Clio Pets de costas na página da marca no Magalu: de R$ 57,86 (Pix) a R$ 129,90, com um modelo por R$ 65,90; páginas sem data visível, varia conforme o bichinho"
       },
       "consensus": { "sources": [] },
       "expert": [],
       "complaints": [
-        "Costuras e zíperes que cedem em poucos meses em outras linhas da marca (reclamações de 2026 no Reclame Aqui)"
+        "Alças rasgadas e zíperes com defeito em poucos meses em outras linhas da marca (reclamações no Reclame Aqui)"
       ],
       "reputation": {
         "source": "Reclame Aqui",
         "brand": "Clio Style",
         "score": "6,4/10",
-        "label": "Regular",
+        "label": "Regular, período de 01/02/2026 a 31/07/2026",
         "url": "https://www.reclameaqui.com.br/empresa/clio-style/lista-reclamacoes/",
         "asOf": "2026-12-22"
       },
@@ -322,73 +324,73 @@
     "Se a mochila do ano passado está inteira, com alças firmes, zíper funcionando e tamanho ainda proporcional à criança, não há motivo para trocar. E, se o problema é dor nas costas, a primeira providência é pesar a mochila cheia e tirar o que não precisa ir todo dia: nenhum modelo compensa excesso de carga."
   ],
   "howWePicked": [
-    "Duas alças largas e acolchoadas e costas acolchoadas, como recomendam a Academia Americana de Pediatria e ortopedistas ouvidos pela imprensa brasileira.",
+    "Duas alças largas e acolchoadas e costas acolchoadas, como recomendam a Academia Americana de Pediatria e um ortopedista da SBOT ouvido pela imprensa brasileira.",
     "Peso vazio baixo e declarado sempre que possível, porque ele entra na conta dos 10% do peso da criança.",
-    "Tamanho proporcional à idade: cerca de 32 cm de altura para a educação infantil, por volta de 41 cm para os primeiros anos e 45 cm só para crianças maiores.",
-    "Venda em grandes lojas brasileiras em dezembro de 2026, com preço conferido em página pública.",
+    "Tamanho proporcional à criança: cerca de 32 cm de altura para a educação infantil, por volta de 40 cm para os primeiros anos e 45 cm só para crianças maiores.",
+    "Venda em grandes lojas brasileiras, com preço visto em página pública consultada em dezembro de 2026.",
     "Reputação da marca no Reclame Aqui, com nota e período informados.",
     "Preferência por linhas que continuam no catálogo de um ano para o outro, em vez de uma estampa de personagem que some em poucos meses."
   ],
   "howWeAnalyzed": [
     "Este guia ainda não inclui teste prático da equipe. Reunimos as recomendações de entidades médicas (Sociedade Brasileira de Pediatria, Academia Americana de Pediatria e orientações de ortopedistas publicadas na imprensa), fichas técnicas publicadas pelas lojas, análises editoriais do Mercado Livre e a reputação das marcas no Reclame Aqui.",
-    "É preciso ser claro sobre os limites. Não encontramos teste de laboratório recente e público de mochilas escolares no Brasil, nem da Proteste nem de outro órgão, e o Idec lembra que mochila escolar não tem certificação do Inmetro. Também não conseguimos ler com segurança a nota média e o número de avaliações de clientes nas páginas de produto das lojas, por isso este guia não traz notas de lojas, em vez de arriscar números errados. Peso vazio, litros e garantia aparecem como não informados quando a ficha não trazia o dado ou trazia um valor claramente errado.",
-    "As estampas e os códigos das mochilas infantis mudam a cada volta às aulas. Por isso as recomendações valem para a linha (Magic, Clio Sport, Clio Pets, rodinhas de 16 polegadas), e as medidas citadas vêm de um anúncio específico de cada linha. Confira altura, largura e peso no anúncio que você for comprar."
+    "É preciso ser claro sobre os limites. Não encontramos teste de laboratório recente e público de mochilas escolares no Brasil, nem da Proteste nem de outro órgão. Um material do Idec sobre o peso das mochilas aponta a falta de certificação do produto, mas não conseguimos confirmar a regra atual do Inmetro para mochilas. Também não conseguimos ler com segurança a nota média e o número de avaliações de clientes nas páginas de produto das lojas, por isso este guia não traz notas de lojas, em vez de arriscar números errados. Peso vazio, litros e garantia aparecem como não informados quando a ficha não trazia o dado ou trazia um valor claramente errado.",
+    "As estampas e os códigos das mochilas infantis mudam a cada volta às aulas. Por isso as recomendações valem para a linha (Magic, Clio Sport, Clio Pets, rodinhas de 16 polegadas), e as medidas citadas vêm de um anúncio específico de cada linha. As páginas de preço consultadas não mostram a data em que o valor foi coletado. Confira altura, largura e peso no anúncio que você for comprar."
   ],
   "sections": [
     {
       "h": "Quanto a mochila pode pesar",
       "body": [
-        "A referência mais citada no Brasil é 10% do peso corporal. A Sociedade Brasileira de Pediatria, em audiência na Câmara dos Deputados em 2017, afirmou que a literatura indica esse limite e lembrou que o tamanho da mochila também importa. A Academia Americana de Pediatria trabalha com um teto de 15% e dá um sinal prático: se a criança precisa se inclinar para a frente para aguentar a mochila, ela está pesada demais.",
+        "A referência mais citada no Brasil é 10% do peso corporal. A Sociedade Brasileira de Pediatria, em audiência pública na Câmara dos Deputados sobre o projeto de lei 3673/2015, afirmou que a literatura recomenda não passar desse limite e lembrou que o tamanho da mochila também importa. A SBOT é citada com o mesmo teto de 10%. Para a Academia Americana de Pediatria, os materiais que encontramos citam tetos diferentes, de 10% a 20% (15% em reportagens recentes), e não conseguimos ler o número na página oficial. A entidade dá um sinal prático: se a criança precisa se inclinar para a frente para aguentar a mochila, ela está pesada demais.",
         "Na prática: criança de 20 kg, até 2 kg; de 30 kg, até 3 kg; de 40 kg, até 4 kg, somando mochila, material, lancheira e garrafa. Uma garrafa de 500 ml cheia já pesa meio quilo. Pese a mochila pronta em uma balança de banheiro uma vez por mês.",
-        "Um estudo brasileiro publicado na Revista Paulista de Pediatria mediu mochilas de alunos do ensino fundamental e encontrou, em média, cargas abaixo de 10% do peso corporal. Ou seja, o excesso não é regra, mas depende muito da escola e do dia da semana."
+        "Um estudo publicado na Revista Paulista de Pediatria em 2012 pesou mochilas de alunos do 2º, 5º e 9º anos em Dois Irmãos (RS) e encontrou médias de 7,2%, 8,8% e 5,9% do peso corporal, todas abaixo de 10%. Outro estudo, em Petrolina (PE), encontrou quase metade dos escolares acima de 10%. Ou seja, o excesso não é regra, mas varia de uma escola para outra."
       ]
     },
     {
       "h": "Mochila de rodinhas ou de costas?",
       "body": [
-        "Não existe uma resposta única das entidades médicas. Ortopedistas da SBOT ouvidos pela imprensa recomendam dar preferência à mochila de duas alças, que distribui o peso nos dois ombros, desde que a carga fique dentro do limite. A Academia Americana de Pediatria sugere considerar a de rodinhas quando a escola permite e a carga é grande.",
-        "As rodinhas aliviam a coluna em piso plano, mas têm custo: o carrinho acrescenta peso, atrapalha em escadas, calçadas irregulares e corredores estreitos, e pode não caber no armário da escola. Em escada, a criança levanta de uma vez um conjunto mais pesado que uma mochila comum. Outro cuidado citado por médicos é a altura do puxador: se a criança anda curvada ou torcida para puxar, o benefício se perde.",
-        "Regra prática: trajeto plano, carga pesada e criança do fundamental I, rodinhas. Escadas, ônibus, calçada ruim ou carga dentro dos 10%, costas. Se optar por rodinhas, prefira rodas duplas de cada lado e modelo que também tenha alças para as costas."
+        "Não existe uma resposta única das entidades médicas. Um ortopedista da SBOT ouvido pela imprensa recomenda dar preferência à mochila de duas alças, que distribui o peso nos dois ombros. A Academia Americana de Pediatria sugere considerar a de rodinhas quando a escola permite.",
+        "As rodinhas reduzem a carga direta sobre a coluna, mas têm custo: o carrinho acrescenta peso, e escadas, calçadas irregulares e corredores estreitos são os lugares em que a criança costuma erguer ou puxar a mochila de forma inadequada. Em escada, ela levanta de uma vez um conjunto mais pesado que uma mochila comum. Outro cuidado citado por ortopedista é a altura do puxador, que não deve passar da altura do quadril da criança.",
+        "Regra prática: trajeto plano, carga pesada e criança do fundamental I, rodinhas. Escadas, ônibus, calçada ruim ou carga dentro dos 10%, costas. Se optar por rodinhas, prefira um modelo que também tenha alças para as costas, para os trechos de escada."
       ]
     },
     {
       "h": "O tamanho certo para cada idade",
       "body": [
-        "A mochila não deve ser mais larga que o tronco da criança nem descer muito abaixo da cintura. Guias de compra brasileiros sugerem cerca de 25 cm de altura para 2 e 3 anos, 28 cm para 3 e 4 anos e até 33 cm para 4 e 5 anos.",
-        "A partir do 1º ano entram cadernos universitários e livros, e a mochila precisa de uns 40 cm de altura. Modelos de 45 cm ou mais ficam para crianças maiores e adolescentes. Comprar grande para durar mais é um erro comum: mochila grande convida a carregar mais e fica solta nas costas."
+        "A mochila deve acompanhar o tamanho do tronco da criança e, segundo a Academia Americana de Pediatria, não descer mais de 10 cm (4 polegadas) abaixo da cintura. Guias de compra sugerem cerca de 28 cm de altura para 3 e 4 anos e até 33 cm para 4 e 5 anos.",
+        "A partir do 1º ano entram cadernos grandes e livros, e os guias de lojas falam em modelos médios de até 40 cm a partir dos 5 anos. Modelos de 45 cm ou mais ficam para crianças maiores e adolescentes. Comprar grande para durar mais é um erro comum: mochila grande convida a carregar mais e fica solta nas costas."
       ]
     },
     {
       "h": "Como ajustar e arrumar a mochila",
       "body": [
-        "Use sempre as duas alças, ajustadas para que a mochila fique rente às costas, sem balançar. Se houver cinta peitoral ou abdominal, prenda: ela aproxima a carga do corpo e divide o peso.",
-        "Coloque os itens mais pesados, como livros e notebook, encostados nas costas, e os leves na frente. Leve só o material do dia e pergunte à escola sobre armários ou sobre deixar livros na sala."
+        "Use sempre as duas alças, ajustadas para que a mochila fique rente às costas, sem balançar. Se houver cinta abdominal, recurso citado pela Sociedade Brasileira de Pediatria, prenda: ela mantém a carga junto ao corpo.",
+        "Coloque os itens mais pesados, como livros, na divisória mais próxima das costas, como orienta o Idec, e os leves na frente. Leve só o material do dia e pergunte à escola sobre armários ou sobre deixar livros na sala."
       ]
     },
     {
       "h": "Personagem, kit e garantia",
       "body": [
-        "Mochilas de personagem custam mais pelo licenciamento, não pelo material, e a criança pode enjoar da estampa antes de a mochila acabar. Kits com lancheira e estojo parecem vantajosos, mas confira o preço de cada peça separada.",
-        "Mochila escolar não passa por certificação do Inmetro, então a garantia e a reputação do fabricante são a sua proteção. Há anúncios com apenas 3 meses de garantia. As reclamações mais comuns no Reclame Aqui, em todas as marcas, são costura de alça, zíper e recusa de garantia por falta de nota fiscal. Guarde a nota, inclusive quando a mochila for presente."
+        "Em mochila de personagem, parte do preço pode estar no personagem, não no material, e a criança pode enjoar da estampa antes de a mochila acabar. Kits com lancheira e estojo parecem vantajosos, mas confira o preço de cada peça separada.",
+        "Não conseguimos confirmar se mochila escolar passa por certificação obrigatória do Inmetro (um material do Idec aponta a falta de certificação), então conte com a garantia e a reputação do fabricante. Há anúncio com apenas 3 meses de garantia. Entre as reclamações que vimos no Reclame Aqui, repetem-se alça rasgada, zíper com defeito, costura, garantia negada e exigência de nota fiscal. Guarde a nota, inclusive quando a mochila for presente."
       ]
     }
   ],
   "competition": [
     {
       "name": "Sestini Rolling (rodinhas)",
-      "why": "Alternativa de rodinhas com corpo de náilon e 24 cm de profundidade, mas a análise do Mercado Livre registra relatos de alças pouco confortáveis quando é preciso carregá-la, e a marca tem reputação regular no Reclame Aqui."
+      "why": "Alternativa de rodinhas com corpo de náilon, 53 cm de altura, 24 cm de profundidade e 2,3 kg na ficha da análise do Mercado Livre: grande e pesada para criança. A mesma análise registra que parte dos usuários aponta pontos negativos."
     },
     {
       "name": "Luxcel de costas 24 L",
-      "why": "Capacidade adequada e estrutura reforçada segundo a análise do Mercado Livre, mas não encontramos preço nem nota de reputação conferíveis, e há reclamação de 2026 no Reclame Aqui sobre defeito repetido em mochilas da marca."
+      "why": "Capacidade de 24 litros e estrutura reforçada segundo a análise do Mercado Livre, mas não encontramos preço nem nota de reputação conferíveis, e há reclamação no Reclame Aqui sobre zíperes com defeito em mochila da marca."
     },
     {
-      "name": "Up4you (Luxcel) de rodinhas 20 L",
-      "why": "Aparece com selo de mais vendida em busca do Mercado Livre e tem porta-garrafa, mas a análise da própria loja a indica para uso escolar básico, e alguns modelos não têm alças para as costas."
+      "name": "Up4you (Luxcel) de rodinhas",
+      "why": "Tem porta-garrafa, mas a análise do Mercado Livre a indica para uso escolar básico, há modelo anunciado sem alças para as costas, e não encontramos peso nem nota de reputação conferíveis."
     },
     {
       "name": "Sestini Play Racing 30 L (rodinhas)",
-      "why": "Trinta litros com carrinho é mais do que uma criança deveria levar: o tamanho convida a ultrapassar o limite de peso."
+      "why": "Aparece anunciada com 30 litros, capacidade que não conseguimos confirmar em ficha técnica. Se for isso mesmo, é volume demais para uma criança: o tamanho convida a ultrapassar o limite de peso."
     },
     {
       "name": "Clio Style Luccas Neto LN9004J",
@@ -396,21 +398,21 @@
     },
     {
       "name": "Clio Style Rebecca Bonbon",
-      "why": "Linha popular, mas concentra reclamações recentes no Reclame Aqui de costura, alça e zíper com poucos meses de uso."
+      "why": "Aparece em várias reclamações no Reclame Aqui: zíper com defeito, bolsa rasgada em menos de 6 meses e kit que estragou com 2 meses de uso."
     },
     {
       "name": "Mochilas ortopédicas e de astronauta sem marca conhecida",
-      "why": "Guias de compra listam modelos com costas rígidas vendidos em marketplaces, mas não encontramos ensaio que comprove benefício para a postura, nem fabricante com assistência identificável no Brasil."
+      "why": "Não encontramos ensaio que comprove benefício para a postura, nem fabricante com assistência identificável no Brasil."
     },
     {
       "name": "Mochilas de caminhada da Decathlon",
-      "why": "São leves, mas não foram desenhadas para cadernos e livros, e não conseguimos conferir preço, avaliações e garantia no site brasileiro da loja."
+      "why": "Não conseguimos conferir ficha, preço, avaliações e garantia no site brasileiro da loja, então ficaram de fora."
     }
   ],
   "care": [
     "Pese a mochila cheia uma vez por mês e compare com 10% do peso da criança.",
     "Esvazie tudo uma vez por semana: papéis, brinquedos e garrafas esquecidas somam peso sem ninguém notar.",
-    "Limpe com pano úmido e sabão neutro. Antes de lavar na máquina, leia a etiqueta: há relatos de desbotamento após lavagem, e carrinhos e estruturas rígidas não devem ser molhados.",
+    "Limpe com pano úmido e sabão neutro. Antes de lavar na máquina, leia a etiqueta: há relato de desbotamento após a primeira lavagem no Reclame Aqui.",
     "Seque à sombra, aberta, para não criar mofo nem ressecar o tecido.",
     "Confira as costuras das alças a cada bimestre. Um ponto solto reforçado cedo evita que a alça rasgue com a mochila cheia.",
     "Em mochilas de rodinhas, tire fios e sujeira presos nos eixos e confira se o puxador trava nas duas posições.",
@@ -420,19 +422,19 @@
   "faq": [
     {
       "q": "Qual é o peso máximo da mochila escolar?",
-      "a": "A referência mais usada no Brasil, citada pela Sociedade Brasileira de Pediatria, é 10% do peso da criança, somando mochila e material. A Academia Americana de Pediatria admite até 15%. Para uma criança de 30 kg, isso significa de 3 kg a, no máximo, 4,5 kg."
+      "a": "A referência mais usada no Brasil, citada pela Sociedade Brasileira de Pediatria e pela SBOT, é 10% do peso da criança, somando mochila e material. Para uma criança de 30 kg, isso significa 3 kg. Materiais atribuídos à Academia Americana de Pediatria citam tetos de 10% a 20%, mas a recomendação brasileira é a mais prudente."
     },
     {
       "q": "Mochila de rodinhas ou de costas: qual é melhor?",
-      "a": "Depende da carga e do caminho. Dentro do limite de peso, a mochila de costas com duas alças acolchoadas é a preferida por ortopedistas. A de rodinhas compensa quando a carga é grande e o trajeto é plano, mas atrapalha em escadas e pesa mais vazia."
+      "a": "Depende da carga e do caminho. Dentro do limite de peso, a mochila de costas com duas alças acolchoadas é a indicada por ortopedista da SBOT ouvido pela imprensa. A de rodinhas compensa quando a carga é grande e o trajeto é plano, mas atrapalha em escadas e pesa mais vazia."
     },
     {
       "q": "A partir de que idade a criança pode usar mochila de costas?",
-      "a": "Desde a educação infantil, desde que a mochila seja pequena e leve. Para 3 a 5 anos, guias de compra sugerem de 28 a 33 cm de altura. O que define é a proporção com o tronco e o peso, não a idade."
+      "a": "Desde a educação infantil, desde que a mochila seja pequena e leve. Para 3 a 5 anos, guias de compra sugerem de 28 a 33 cm de altura. O que define é a proporção com o tronco e o peso, mais que a idade."
     },
     {
       "q": "Qual o tamanho ideal de mochila para o 1º ano?",
-      "a": "Uma mochila com cerca de 40 cm de altura comporta cadernos grandes sem passar muito da cintura de uma criança de 6 ou 7 anos. Modelos de 45 cm ficam grandes nessa idade. Experimente na criança sempre que possível."
+      "a": "Guias de lojas falam em modelos médios de até 40 cm de altura a partir dos 5 anos. Modelos de 45 cm tendem a ficar grandes nessa idade. Experimente na criança sempre que possível: a mochila deve acompanhar o tronco e não descer muito abaixo da cintura."
     },
     {
       "q": "Mochila ortopédica funciona?",
@@ -440,45 +442,53 @@
     },
     {
       "q": "Mochila escolar tem selo do Inmetro?",
-      "a": "Não. Segundo o Idec, mochilas escolares não passam por certificação do Inmetro. Por isso vale conferir a garantia do fabricante, a reputação da marca e guardar a nota fiscal."
+      "a": "Não conseguimos confirmar. Um material do Idec sobre o peso das mochilas aponta a falta de certificação do produto, e as mochilas não aparecem entre os artigos escolares de certificação obrigatória que vimos citados pelo Inmetro, como lápis de cor, canetas hidrográficas, borrachas e apontadores. Na dúvida, confira a garantia do fabricante, a reputação da marca e guarde a nota fiscal."
     },
     {
       "q": "Vale a pena pagar mais por uma Kipling?",
-      "a": "Só se a mochila for usada por vários anos. A Seoul custa de R$ 799 a cerca de R$ 900, contra R$ 139 a R$ 207 da nossa escolha principal, e não há teste independente que comprove que dure proporcionalmente mais. Para crianças pequenas, que trocam de tamanho e de gosto, não compensa."
+      "a": "Só se a mochila for usada por vários anos. A Seoul custa de R$ 799 a R$ 1.018 nas páginas consultadas, contra R$ 139 a R$ 207 da nossa escolha principal, e não encontramos teste independente que comprove que dure proporcionalmente mais. Para crianças pequenas, que trocam de tamanho e de gosto, não compensa."
     },
     {
       "q": "Como saber se a mochila está pesada demais?",
-      "a": "Pese na balança e compare com 10% do peso da criança. No dia a dia, observe os sinais: inclinar o corpo para a frente, marcas vermelhas nos ombros, queixa de dor ou dificuldade para colocar a mochila sozinha indicam excesso."
+      "a": "Pese na balança e compare com 10% do peso da criança. No dia a dia, observe os sinais citados por entidades de pediatria e segurança: inclinar o corpo para a frente, marcas vermelhas nos ombros e dificuldade para colocar ou tirar a mochila indicam excesso."
     }
   ],
   "upcoming": [
     "Teste prático da equipe planejado para a volta às aulas de 2027: pesar cada mochila vazia e carregada com o material de um dia, avaliar o acolchoamento e o ajuste das alças e subir e descer escadas com os modelos de rodinhas.",
     "Vamos conferir nas lojas as notas de clientes e os pesos reais das finalistas, para substituir os campos hoje marcados como não informados.",
-    "As coleções de 2027 de Sestini, Xeryus, Clio Style e Luxcel chegam às lojas em janeiro. Atualizaremos modelos e preços quando as novas linhas estiverem à venda."
+    "Atualizaremos modelos e preços quando as coleções de 2027 das marcas deste guia estiverem à venda."
   ],
   "sources": [
-    { "label": "Sociedade Brasileira de Pediatria: campanhas podem ajudar a reduzir peso de material nas mochilas (2017)", "url": "https://www.sbp.com.br/imprensa/detalhe/nid/campanhas-podem-ajudar-a-reduzir-peso-de-material-nas-mochilas-escolares-defende-sbp/", "asOf": "2026-12-22" },
+    { "label": "Sociedade Brasileira de Pediatria: campanhas podem ajudar a reduzir peso de material nas mochilas", "url": "https://www.sbp.com.br/imprensa/detalhe/nid/campanhas-podem-ajudar-a-reduzir-peso-de-material-nas-mochilas-escolares-defende-sbp/", "asOf": "2026-12-22" },
     { "label": "Academia Americana de Pediatria (HealthyChildren.org): Backpack Safety", "url": "https://www.healthychildren.org/English/safety-prevention/at-play/pages/Backpack-Safety.aspx", "asOf": "2026-12-22" },
     { "label": "Diário do Nordeste: peso ideal da mochila escolar, diretrizes para a saúde da coluna", "url": "https://diariodonordeste.verdesmares.com.br/ser-saude/peso-ideal-da-mochila-escolar-diretrizes-para-a-saude-da-coluna-1.3733262", "asOf": "2026-12-22" },
     { "label": "Folha Vitória: uso correto da mochila na volta às aulas, com ortopedista da SBOT", "url": "https://www.folhavitoria.com.br/saude/video-volta-as-aulas-sera-que-seu-filho-usa-a-mochila-corretamente-veja-dicas-do-especialista/", "asOf": "2026-12-22" },
     { "label": "Agência Brasil: peso de mochilas preocupa pais de estudantes e ortopedistas (2015)", "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2015-02/peso-de-mochilas-preocupa-pais-de-estudantes-e-ortopedistas", "asOf": "2026-12-22" },
     { "label": "Revista Paulista de Pediatria (Redalyc): peso da mochila de escolares do ensino fundamental", "url": "https://www.redalyc.org/pdf/4060/406038940015.pdf", "asOf": "2026-12-22" },
-    { "label": "Idec: orientações sobre mochilas escolares e ausência de certificação do Inmetro", "url": "https://idec.org.br/print/24321", "asOf": "2026-12-22" },
+    { "label": "Idec: O peso do saber, orientações sobre o peso das mochilas escolares", "url": "https://idec.org.br/print/24321", "asOf": "2026-12-22" },
     { "label": "CUF: como usar corretamente a mochila", "url": "https://www.cuf.pt/mais-saude/como-usar-corretamente-mochila.md", "asOf": "2026-12-22" },
-    { "label": "my-best Brasil: mochilas escolares (2026)", "url": "https://br.my-best.com/3992", "asOf": "2026-12-22" },
-    { "label": "my-best Brasil: mochilas infantis, tamanhos por idade (2026)", "url": "https://br.my-best.com/18953", "asOf": "2026-12-22" },
+    { "label": "my-best Brasil: mochilas escolares", "url": "https://br.my-best.com/3992", "asOf": "2026-12-22" },
+    { "label": "my-best Brasil: mochilas infantis, tamanho conforme a altura da criança", "url": "https://br.my-best.com/18953", "asOf": "2026-12-22" },
     { "label": "Magalu: ficha da mochila Sestini Magic", "url": "https://www.magazineluiza.com.br/produto/p/dd799625fk/te/smsa/", "asOf": "2026-12-22" },
     { "label": "Ponto Frio: Mochila Escolar Magic Sestini (preço)", "url": "https://www.pontofrio.com.br/mochila-escolar-magic-7575443-dourado-sestini/p/1582674205", "asOf": "2026-12-22" },
     { "label": "Zoom: Mochila Sestini Magic (menor preço)", "url": "https://www.zoom.com.br/mochila/mochila-sestini-magic-camuflado-verde-sestini", "asOf": "2026-12-22" },
-    { "label": "Casas Bahia: Mochila de Costas Clio Sport Clio Style (ficha e preço)", "url": "https://www.casasbahia.com.br/mochila-de-costas-clio-sport-clio-style/p/1563149645", "asOf": "2026-12-22" },
-    { "label": "Extra: Mochila de Costas Infantil Clio Pets Macaquinho (ficha e preço)", "url": "https://www.extra.com.br/mochila-de-costas-infantil-clio-pets-macaquinho-clio-style/p/1542537068", "asOf": "2026-12-22" },
+    { "label": "Casas Bahia: Mochila de Costas Clio Sport Clio Style (preço)", "url": "https://www.casasbahia.com.br/mochila-de-costas-clio-sport-clio-style/p/1563151099", "asOf": "2026-12-22" },
+    { "label": "Ponto Frio: Mochila de Costas Clio Sport Clio Style MF23045 (ficha)", "url": "https://www.pontofrio.com.br/mochila-de-costas-clio-sport-clio-style/p/1563151099", "asOf": "2026-12-22" },
+    { "label": "Extra: Mochila de Costas Infantil Clio Pets Macaquinho (ficha)", "url": "https://www.extra.com.br/mochila-de-costas-infantil-clio-pets-macaquinho-clio-style/p/1542537068", "asOf": "2026-12-22" },
     { "label": "Magalu: página da marca Clio Pets (preços)", "url": "https://www.magazineluiza.com.br/marcas/clio-pets", "asOf": "2026-12-22" },
     { "label": "Buscapé: Mochila Kipling Seoul 27 litros (menor preço)", "url": "https://www.buscape.com.br/mochila/mochila-kipling-27-litros-seoul", "asOf": "2026-12-22" },
     { "label": "Mercado Livre Blog: review da mochila Kipling Seoul", "url": "https://www.mercadolivre.com.br/blog/reviews/mochila-kipling-seoul", "asOf": "2026-12-22" },
-    { "label": "Extra: Mochila de rodinhas infantil 16 Xeryus (ficha e garantia)", "url": "https://www.extra.com.br/mochila-de-rodinhas-infantil-16-liga-da-justica-r-xeryus/p/1563005340", "asOf": "2026-12-22" },
+    { "label": "Extra: Mochila de rodinhas infantil 16 Xeryus (ficha: medidas, peso e litros)", "url": "https://www.extra.com.br/mochila-de-rodinhas-infantil-16-liga-da-justica-r-xeryus/p/1563005340", "asOf": "2026-12-22" },
+    { "label": "Ponto Frio: Mochila escolar com rodinhas Liga da Justiça Xeryus (medidas, material e garantia)", "url": "https://www.pontofrio.com.br/mochila-liga-da-justica-batman-super-homem-e-flash-escolar-com-rodinhas-justice-league-xeryus/p/1580108508", "asOf": "2026-12-22" },
     { "label": "Magalu: página da marca Xeryus (preços)", "url": "https://www.magazineluiza.com.br/marcas/xeryus", "asOf": "2026-12-22" },
-    { "label": "Mercado Livre Blog: reviews das mochilas Sestini Rolling, Luxcel e Clio", "url": "https://www.mercadolivre.com.br/blog/reviews/mochila-escolar-sestini-rolling", "asOf": "2026-12-22" },
-    { "label": "Reclame Aqui: páginas de Sestini, Clio Style, Kipling e Xeryus", "url": "https://www.reclameaqui.com.br/empresa/clio-style/lista-reclamacoes/", "asOf": "2026-12-22" }
+    { "label": "Mercado Livre Blog: review da mochila Sestini Rolling", "url": "https://www.mercadolivre.com.br/blog/reviews/mochila-escolar-sestini-rolling", "asOf": "2026-12-22" },
+    { "label": "Mercado Livre Blog: review da mochila escolar Clio", "url": "https://www.mercadolivre.com.br/blog/reviews/mochila-escolar-clio", "asOf": "2026-12-22" },
+    { "label": "Mercado Livre Blog: review da mochila escolar Luxcel", "url": "https://www.mercadolivre.com.br/blog/reviews/mochila-escolar-luxcel", "asOf": "2026-12-22" },
+    { "label": "Buscapé: Mochila Escolar Clio Style Luccas Neto LN9004J (ficha e menor preço)", "url": "https://www.buscape.com.br/mochila/mochila-escolar-clio-style-luccas-neto-ln9004j", "asOf": "2026-12-22" },
+    { "label": "Reclame Aqui: Clio Style (nota de 01/02/2026 a 31/07/2026)", "url": "https://www.reclameaqui.com.br/empresa/clio-style/lista-reclamacoes/", "asOf": "2026-12-22" },
+    { "label": "Reclame Aqui: Sestini Loja Física (nota de 01/01/2026 a 30/06/2026)", "url": "https://www.reclameaqui.com.br/empresa/sestini-loja-fisica/lista-reclamacoes/", "asOf": "2026-12-22" },
+    { "label": "Reclame Aqui: Kipling (nota de 01/02/2026 a 31/07/2026)", "url": "https://www.reclameaqui.com.br/empresa/kipling/lista-reclamacoes", "asOf": "2026-12-22" },
+    { "label": "Reclame Aqui: Xeryus (nota de 01/05/2026 a 31/10/2026)", "url": "https://www.reclameaqui.com.br/compare/xeryus/", "asOf": "2026-12-22" }
   ],
   "keywords": [
     "melhor mochila escolar",
