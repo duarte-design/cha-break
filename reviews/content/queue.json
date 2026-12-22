@@ -25,7 +25,7 @@
   ],
   "season": "Dez a fev",
   "testIdea": "Tempo de montagem, vazamento, resistência no uso. Teste prático com fotos.",
-  "status": "queued"
+  "status": "done"
  },
  {
   "slug": "melhor-climatizador",
@@ -39,7 +39,7 @@
   ],
   "season": "Dez a fev",
   "testIdea": "Ruído, umidade medida, consumo na tomada medidora.",
-  "status": "queued"
+  "status": "done"
  },
  {
   "slug": "melhor-repelente-infantil",
@@ -67,7 +67,7 @@
   ],
   "season": "Jan a fev",
   "testIdea": "Peso carregada, alças, rodinhas na escada.",
-  "status": "queued"
+  "status": "done"
  },
  {
   "slug": "melhor-lancheira-termica",
@@ -80,7 +80,8 @@
   ],
   "season": "Jan a fev",
   "testIdea": "Temperatura do gelo após 4 h, teste de vazamento.",
-  "status": "queued"
+  "status": "hold",
+  "holdReason": "Rascunho em content/guides/_melhor-lancheira-termica.json: evidência fraca (poucas avaliações, nenhum teste). Reforçar antes de publicar."
  },
  {
   "slug": "melhor-garrafa-termica-infantil",
@@ -131,7 +132,7 @@
   ],
   "season": "Outono e inverno",
   "testIdea": "Feijão, arroz, tempo até pressurizar.",
-  "status": "queued"
+  "status": "done"
  },
  {
   "slug": "melhor-bebe-conforto",
@@ -193,7 +194,7 @@
   ],
   "season": "Ano todo, verão",
   "testIdea": "Gelo, vitamina, ruído.",
-  "status": "queued"
+  "status": "done"
  },
  {
   "slug": "melhor-jogo-de-panelas",
