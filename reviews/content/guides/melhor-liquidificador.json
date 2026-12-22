@@ -1,674 +1,576 @@
 {
- "slug": "melhor-liquidificador",
- "category": "cozinha",
- "title": "O melhor liquidificador",
- "seoTitle": "Melhor liquidificador de 2026: 4 escolhas comparadas",
- "metaDescription": "Cruzamos análises publicadas e mais de 430 mil avaliações de clientes para achar o melhor liquidificador para cada bolso e tipo de uso.",
- "dek": "Para a maioria das casas, o Philips Walita Série 5000 RI2242 é o liquidificador mais equilibrado: 1200 W, jarra de 3 L, lâminas removíveis e nota 4,8 no Mercado Livre e 4,7 na Magazine Luiza.",
- "published": "2026-12-22",
- "updated": "2026-12-22",
- "status": "analisado",
- "readingMinutes": 10,
- "bottomLine": "Se você usa o liquidificador várias vezes por semana, compre o Philips Walita Série 5000 RI2242: 1200 W, jarra de 3 L, 12 velocidades, nota 4,8 no Mercado Livre e 4,7 com cerca de 3,1 mil avaliações na Magazine Luiza. Se o uso é vitamina, suco e massa de panqueca, o Mondial Turbo Power L-99 de 550 W basta e custa bem menos, mas não conte com ele para gelo. Quem faz questão de jarra de vidro deve olhar o Mondial Turbo Glass L-1400 GI. O KitchenAid K400 só compensa para uso pesado e diário: custa várias vezes mais, mas tem 5 anos de garantia.",
- "reviewsAnalyzed": 435535,
- "sourcesCount": 29,
- "picks": [
-  {
-   "id": "philips-walita-serie-5000-ri2242",
-   "role": "top",
-   "name": "Philips Walita Série 5000 RI2242 3 L",
-   "brand": "Philips Walita",
-   "model": "RI2242",
-   "summary": "Potência de sobra para o dia a dia, jarra grande e lâminas que saem para lavar, com nota alta nas duas grandes lojas que consultamos.",
-   "why": [
-    "É o modelo de 1200 W que melhor equilibra ficha técnica e avaliações entre os que analisamos. No Mercado Livre, a página do modelo mostra nota 4,8; não conseguimos confirmar o número de opiniões exibido ali, por isso ele não entra na nossa conta. Na Magazine Luiza, os anúncios do RI2242 aparecem com nota 4,7 e cerca de 3,1 mil avaliações (3.170 no anúncio que consultamos). Entre os comentários que apareceram na nossa pesquisa, há elogio ao barulho menor do que o esperado.",
-    "A ficha explica boa parte disso: motor de 1200 W, 12 velocidades mais a função pulsar, jarra de 3 L em Tritan (plástico resistente, anunciado pelas lojas como inquebrável) e seis lâminas removíveis, o conjunto que a Philips chama de ProBlend 6. Lâmina removível faz diferença real na rotina, porque é embaixo dela que o resto de vitamina gruda. O guia do Buscapé inclui o modelo entre os que mais valem a pena, e a análise do AnalisaMelhor trata o custo-benefício como voltado para o longo prazo.",
-    "Os pontos fracos que conseguimos confirmar são poucos. Os 3 L são a capacidade total: a ficha citada pelo AnalisaMelhor indica 2 L úteis. O aparelho não é bivolt, e as lojas misturam versões com o mesmo nome (jarra de vidro de 2 L, jarra de 3 L, 110 V, 220 V), o que pede atenção na hora de comprar. Também não confirmamos o prazo de garantia em fonte oficial. Guarde a nota fiscal e teste o aparelho assim que chegar."
-   ],
-   "goodFor": "Famílias de três ou mais pessoas e quem usa o liquidificador várias vezes por semana para vitamina, sopa, massa e gelo de vez em quando.",
-   "pros": [
-    "Nota 4,8 no Mercado Livre e 4,7 com cerca de 3,1 mil avaliações na Magazine Luiza",
-    "1200 W e 12 velocidades mais pulsar",
-    "Jarra de 3 L em Tritan, plástico resistente a quedas",
-    "Seis lâminas removíveis, o que facilita a limpeza",
-    "Vendido em 127 V e em 220 V nas grandes lojas"
-   ],
-   "cons": [
-    "Capacidade útil de 2 L, bem menos que os 3 L anunciados",
-    "Não é bivolt: confira a voltagem no anúncio",
-    "Não confirmamos o prazo de garantia em fonte oficial",
-    "Não confirmamos o número de opiniões no Mercado Livre",
-    "Anúncios misturam versões (jarra de vidro de 2 L, jarra de 3 L), o que pede atenção na compra"
-   ],
-   "specs": {
-    "Potência": "1200 W",
-    "Jarra": "3 L (total), 2 L úteis, Tritan",
-    "Velocidades": "12 mais pulsar",
-    "Lâminas": "6, removíveis",
-    "Voltagem": "127 V ou 220 V (confira o código e a voltagem no anúncio)",
-    "Garantia": "não informado"
-   },
-   "price": null,
-   "consensus": {
-    "sources": [
-     {
-      "name": "Mercado Livre",
-      "rating": 4.8,
-      "count": null,
+  "slug": "melhor-liquidificador",
+  "category": "cozinha",
+  "title": "O melhor liquidificador",
+  "seoTitle": "Melhor liquidificador de 2026: 4 escolhas comparadas",
+  "metaDescription": "Cruzamos análises publicadas e mais de 430 mil avaliações de clientes para achar o melhor liquidificador para cada bolso e tipo de uso.",
+  "dek": "Para a maioria das casas, o Philips Walita Série 5000 RI2242 é o liquidificador mais equilibrado: 1200 W, jarra de 3 L, lâminas removíveis e nota 4,8 no Mercado Livre e 4,7 na Magazine Luiza.",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "status": "analisado",
+  "readingMinutes": 10,
+  "bottomLine": "Se você usa o liquidificador várias vezes por semana, compre o Philips Walita Série 5000 RI2242: 1200 W, jarra de 3 L, 12 velocidades, nota 4,8 no Mercado Livre e 4,7 com cerca de 3,1 mil avaliações na Magazine Luiza. Se o uso é vitamina, suco e massa de panqueca, o Mondial Turbo Power L-99 de 550 W basta e custa bem menos, mas não conte com ele para gelo. Quem faz questão de jarra de vidro deve olhar o Mondial Turbo Glass L-1400 GI. O KitchenAid K400 só compensa para uso pesado e diário: custa várias vezes mais, mas tem 5 anos de garantia.",
+  "reviewsAnalyzed": 435535,
+  "sourcesCount": 28,
+  "picks": [
+    {
+      "id": "philips-walita-serie-5000-ri2242",
+      "role": "top",
+      "name": "Philips Walita Série 5000 RI2242 3 L",
+      "brand": "Philips Walita",
+      "model": "RI2242",
+      "summary": "Potência de sobra para o dia a dia, jarra grande e lâminas que saem para lavar, com nota alta nas duas grandes lojas que consultamos.",
+      "why": [
+        "É o modelo de 1200 W que melhor equilibra ficha técnica e avaliações entre os que analisamos. No Mercado Livre, a página do modelo mostra nota 4,8; não conseguimos confirmar o número de opiniões exibido ali, por isso ele não entra na nossa conta. Na Magazine Luiza, os anúncios do RI2242 aparecem com nota 4,7 e cerca de 3,1 mil avaliações (3.170 no anúncio que consultamos). Entre os comentários que apareceram na nossa pesquisa, há elogio ao barulho menor do que o esperado.",
+        "A ficha explica boa parte disso: motor de 1200 W, 12 velocidades mais a função pulsar, jarra de 3 L em Tritan (plástico resistente, anunciado pelas lojas como inquebrável) e seis lâminas removíveis, o conjunto que a Philips chama de ProBlend 6. Lâmina removível faz diferença real na rotina, porque é embaixo dela que o resto de vitamina gruda. O guia do Buscapé inclui o modelo entre os que mais valem a pena, e a análise do AnalisaMelhor trata o custo-benefício como voltado para o longo prazo.",
+        "Os pontos fracos que conseguimos confirmar são poucos. Os 3 L são a capacidade total: a ficha citada pelo AnalisaMelhor indica 2 L úteis. O aparelho não é bivolt, e as lojas misturam versões com o mesmo nome (jarra de vidro de 2 L, jarra de 3 L, 110 V, 220 V), o que pede atenção na hora de comprar. Também não confirmamos o prazo de garantia em fonte oficial. Guarde a nota fiscal e teste o aparelho assim que chegar."
+      ],
+      "goodFor": "Famílias de três ou mais pessoas e quem usa o liquidificador várias vezes por semana para vitamina, sopa, massa e gelo de vez em quando.",
+      "pros": [
+        "Nota 4,8 no Mercado Livre e 4,7 com cerca de 3,1 mil avaliações na Magazine Luiza",
+        "1200 W e 12 velocidades mais pulsar",
+        "Jarra de 3 L em Tritan, plástico resistente a quedas",
+        "Seis lâminas removíveis, o que facilita a limpeza",
+        "Vendido em 127 V e em 220 V nas grandes lojas"
+      ],
+      "cons": [
+        "Capacidade útil de 2 L, bem menos que os 3 L anunciados",
+        "Não é bivolt: confira a voltagem no anúncio",
+        "Não confirmamos o prazo de garantia em fonte oficial",
+        "Não confirmamos o número de opiniões no Mercado Livre",
+        "Anúncios misturam versões (jarra de vidro de 2 L, jarra de 3 L), o que pede atenção na compra"
+      ],
+      "specs": {
+        "Potência": "1200 W",
+        "Jarra": "3 L (total), 2 L úteis, Tritan",
+        "Velocidades": "12 mais pulsar",
+        "Lâminas": "6, removíveis",
+        "Voltagem": "127 V ou 220 V (confira o código e a voltagem no anúncio)",
+        "Garantia": "não informado"
+      },
+      "price": null,
+      "consensus": {
+        "sources": [
+          {
+            "name": "Mercado Livre",
+            "rating": 4.8,
+            "count": null,
+            "url": "https://www.mercadolivre.com.br/liquidificador-serie-5000-ri2242-3l-preto-philips-walita-110v/p/MLB17852312",
+            "asOf": "2026-12-22"
+          },
+          {
+            "name": "Magalu",
+            "rating": 4.7,
+            "count": 3170,
+            "url": "https://www.magazineluiza.com.br/busca/ri2242",
+            "asOf": "2026-12-22"
+          }
+        ]
+      },
+      "expert": [
+        {
+          "outlet": "Buscapé",
+          "verdict": "Inclui o RI2242 na lista de liquidificadores que mais valem a pena. As fichas do comparador indicam 3 L, 12 velocidades mais pulsar, jarra de Tritan e conjunto removível de seis lâminas.",
+          "url": "https://www.buscape.com.br/liquidificador/conteudo/melhor-liquidificador",
+          "score": null
+        },
+        {
+          "outlet": "AnalisaMelhor",
+          "verdict": "Análise do RI2242/90 que trata o custo-benefício como voltado para o longo prazo e destaca a jarra de Tritan, mais resistente a quedas. Informa 3 L totais e 2 L úteis. O site publica links de afiliado, então pesamos a opinião junto com as avaliações de compradores.",
+          "url": "https://analisamelhor.com.br/revisao-liquidificador-philips-walita-serie-5000-problend-6-ri224290-1200w",
+          "score": null
+        }
+      ],
+      "complaints": [
+        "Capacidade útil de 2 L, abaixo dos 3 L totais anunciados (ficha citada pelo AnalisaMelhor)",
+        "Versões e voltagens diferentes anunciadas com o mesmo nome, o que pede atenção na compra (anúncios na Magazine Luiza)"
+      ],
+      "reputation": null,
+      "offers": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/liquidificador-serie-5000-ri2242-3l-preto-philips-walita-110v/p/MLB17852312"
+        },
+        {
+          "store": "magalu",
+          "url": "https://www.magazineluiza.com.br/liquidificador-philips-walita-serie-5000-ri2242-91-preto-12-velocidades-pulsar-1200w/p/021734000/ep/liqu/"
+        },
+        {
+          "store": "casasbahia",
+          "url": "https://www.casasbahia.com.br/liquidificador-philips-walita-serie-5000-ri2242-3l-12-velocidades-1200w/p/1562605083"
+        },
+        {
+          "store": "fastshop",
+          "url": "https://site.fastshop.com.br/liquidificador-philips-walita-serie-5000-ri2242-3l-1200w-12-velocidades-preto-131011/p"
+        }
+      ],
+      "melissa": {
+        "tested": false
+      }
+    },
+    {
+      "id": "kitchenaid-k400",
+      "role": "upgrade",
+      "name": "KitchenAid K400",
+      "brand": "KitchenAid",
+      "model": "KUA35",
+      "summary": "Motor de 1200 W com construção pesada e 5 anos de garantia, para quem bate todo dia e quer textura fina.",
+      "why": [
+        "O K400 é o único desta lista com análise publicada por veículo de tecnologia brasileiro e por um laboratório independente de fora. O Canaltech descreve um aparelho potente e resistente, com motor de 1200 W. O RTINGS, que mede desempenho com protocolo fixo, o classifica como um ótimo liquidificador de uso geral, com resultado forte em ingredientes fibrosos como couve.",
+        "Ele é construído de outro jeito: pesa 5,44 kg sem a embalagem, segundo a Fast Shop, tem cinco velocidades e vem com 5 anos de garantia, prazo informado pelo Canaltech e pela Fast Shop (60 meses). Nas lojas brasileiras, a amostra de avaliações de clientes é pequena: não conseguimos confirmar nota nem volume no Mercado Livre, e por isso este modelo não entra na nossa conta de avaliações.",
+        "O problema é o preço. Na Fast Shop, os anúncios que apareceram na nossa pesquisa de dezembro de 2026 passavam de R$ 2.000, várias vezes o valor da nossa escolha principal. O Tom's Guide questiona justamente o custo-benefício frente a um concorrente mais barato, e o RTINGS aponta que as lâminas são difíceis de limpar à mão. A jarra também é menor que a do Philips Walita: 1,6 L ou 1,7 L, conforme o anúncio. Só vale se você bate todos os dias e quer um aparelho para muitos anos."
+      ],
+      "goodFor": "Quem usa o liquidificador todos os dias para receitas exigentes (vitamina com folhas, gelo, pastas) e aceita pagar bem mais por durabilidade e garantia longa.",
+      "pros": [
+        "5 anos de garantia, a mais longa entre as escolhas",
+        "Motor de 1200 W bem avaliado por Canaltech e RTINGS",
+        "Bom resultado com ingredientes fibrosos, segundo o RTINGS",
+        "Construção pesada e estável: 5,44 kg",
+        "Versões em 127 V e em 220 V"
+      ],
+      "cons": [
+        "Preço várias vezes maior que o da escolha principal",
+        "Jarra menor: 1,6 L ou 1,7 L, conforme o anúncio",
+        "Lâminas difíceis de limpar à mão, segundo o RTINGS",
+        "Poucas avaliações de clientes nas lojas brasileiras; não confirmamos nota nem volume",
+        "Pesado para tirar do armário todos os dias, segundo o AnalisaMelhor"
+      ],
+      "specs": {
+        "Potência": "1200 W",
+        "Jarra": "1,6 L ou 1,7 L, conforme o anúncio; plástico",
+        "Velocidades": "5",
+        "Lâminas": "não informado",
+        "Voltagem": "127 V ou 220 V",
+        "Garantia": "5 anos"
+      },
+      "price": null,
+      "consensus": {
+        "sources": []
+      },
+      "expert": [
+        {
+          "outlet": "Canaltech",
+          "verdict": "Avaliou o K400 e o descreve como potente e resistente, com motor de 1200 W, jarra de 1,6 L e garantia de cinco anos.",
+          "url": "https://canaltech.com.br/liquidificadores/analise/review-kitchenaid-k400-um-liquidificador-potente-e-resistente/",
+          "score": null
+        },
+        {
+          "outlet": "RTINGS",
+          "verdict": "Classifica o K400 como ótimo liquidificador de uso geral, com bom resultado em ingredientes fibrosos como couve. Aponta que as lâminas são difíceis de limpar à mão.",
+          "url": "https://www.rtings.com/blender/reviews/kitchenaid/k400",
+          "score": null
+        },
+        {
+          "outlet": "Tom's Guide",
+          "verdict": "Reconhece a qualidade, mas questiona o custo-benefício: na avaliação do site, um concorrente mais barato teve desempenho melhor.",
+          "url": "https://tomsguide.com/home/home-appliances/kitchenaid-k400-review",
+          "score": null
+        }
+      ],
+      "complaints": [
+        "Preço muito acima do de modelos convencionais (AnalisaMelhor e Tom's Guide)",
+        "Aparelho pesado para tirar do armário todos os dias (AnalisaMelhor)",
+        "Lâminas difíceis de limpar à mão (RTINGS)"
+      ],
+      "reputation": null,
+      "offers": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/liquidificador-kitchenaid-kua35a-16-l-empire-red-com-jarra-de-policarbonato/p/MLB18569605"
+        },
+        {
+          "store": "fastshop",
+          "url": "https://site.fastshop.com.br/liquidificador-k400-kitchenaid-black-matte---kua35ap-71989/p"
+        },
+        {
+          "store": "magalu",
+          "url": "https://m.magazineluiza.com.br/liquidificador-k400-kitchenaid-empire-red-kua35av/p/fe7be82362/ep/liqu/"
+        }
+      ],
+      "melissa": {
+        "tested": false
+      }
+    },
+    {
+      "id": "mondial-turbo-glass-l-1400-gi",
+      "role": "also-great",
+      "name": "Mondial Turbo Glass L-1400 GI",
+      "brand": "Mondial",
+      "model": "L-1400 GI",
+      "summary": "A opção com jarra de vidro: 1400 W, não pega cheiro nem mancha, mas é pesada e não foi feita para bater por longos períodos sem pausa.",
+      "why": [
+        "Se você bate sopa quente, molho de tomate ou açafrão, a jarra de vidro faz diferença: não mancha, não guarda cheiro e não risca. O Turbo Glass junta jarra de vidro de 2,2 L (1,5 L úteis), motor de 1400 W, 12 velocidades e seis lâminas de inox removíveis. Dois guias de 2026, o AnalisaMelhor e a Casa dos Eletrodomésticos, o apontam como boa compra: o primeiro como melhor custo-benefício entre os modelos de vidro, o segundo no topo da sua lista.",
+        "As notas são boas, mas ficam um pouco abaixo das do Philips Walita. Na Magazine Luiza, a listagem que consultamos mostra 4,6 com 3.313 avaliações. No Mercado Livre, não conseguimos confirmar a nota.",
+        "Por que não é a escolha principal: o conjunto pesa 3,25 kg e a jarra de vidro é pesada para quem tem pouca força nas mãos. O AnalisaMelhor também avisa que ele não é a melhor opção para quem precisa bater por longos períodos sem pausa. A garantia informada pelas lojas é de 1 ano. Prefira comprar em loja com troca fácil e teste nos primeiros dias."
+      ],
+      "goodFor": "Quem faz questão de jarra de vidro para preparos quentes ou que mancham e quer potência alta sem pagar preço de marca premium.",
+      "pros": [
+        "Jarra de vidro de 2,2 L, que não mancha nem guarda cheiro",
+        "1400 W e 12 velocidades",
+        "Seis lâminas de inox removíveis",
+        "Nota 4,6 com 3.313 avaliações na Magazine Luiza",
+        "Marca com reputação RA1000 no Reclame Aqui"
+      ],
+      "cons": [
+        "Não é indicado para bater por longos períodos sem pausa, segundo o AnalisaMelhor",
+        "Jarra de vidro pesada; o conjunto tem 3,25 kg",
+        "Vidro quebra se cair, e a reposição da jarra tem custo",
+        "Capacidade útil de 1,5 L, abaixo dos 2,2 L anunciados",
+        "Não encontramos análise publicada com medições de ruído ou de trituração"
+      ],
+      "specs": {
+        "Potência": "1400 W",
+        "Jarra": "2,2 L (total), 1,5 L úteis, vidro",
+        "Velocidades": "12",
+        "Lâminas": "6, inox, removíveis",
+        "Voltagem": "127 V ou 220 V",
+        "Garantia": "1 ano (informado por lojas)"
+      },
+      "price": null,
+      "consensus": {
+        "sources": [
+          {
+            "name": "Magalu",
+            "rating": 4.6,
+            "count": 3313,
+            "url": "https://m.magazineluiza.com.br/busca/liquidificador/",
+            "asOf": "2026-12-22"
+          }
+        ]
+      },
+      "expert": [
+        {
+          "outlet": "AnalisaMelhor",
+          "verdict": "No guia de junho de 2026, aponta o Turbo Glass L-1400 GI como o melhor custo-benefício entre os modelos com jarra de vidro. O site publica links de afiliado.",
+          "url": "https://analisamelhor.com.br/melhor-liquidificador-custo-beneficio",
+          "score": null
+        },
+        {
+          "outlet": "Casa dos Eletrodomésticos",
+          "verdict": "Coloca o modelo no topo da sua lista, pelos 1400 W e pela jarra de vidro de 2,2 L.",
+          "url": "https://www.casadoseletrodomesticos.com.br/melhores-liquidificadores/",
+          "score": null
+        }
+      ],
+      "complaints": [
+        "Jarra de vidro pesada para quem tem limitação nas mãos (AnalisaMelhor)",
+        "Não é indicado para longos períodos de uso contínuo (AnalisaMelhor)"
+      ],
+      "reputation": {
+        "source": "Reclame Aqui",
+        "brand": "Mondial",
+        "score": null,
+        "label": "RA1000",
+        "url": "https://www.reclameaqui.com.br/empresa/mondial-eletrodomestico",
+        "asOf": "2026-12-22"
+      },
+      "offers": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/liquidificador-turbo-glass-jarra-de-vidro-l-1400-gi-mondial-cor-preto-110v/p/MLB24167786"
+        },
+        {
+          "store": "magalu",
+          "url": "https://www.magazineluiza.com.br/liquidificador-mondial-turbo-glass-l-1400-gi/p/kda1c5hjdg/ep/liqu/"
+        },
+        {
+          "store": "fastshop",
+          "url": "https://site.fastshop.com.br/liquidificador-mondial-turbo-glass-l-1400-gi-54121/p"
+        },
+        {
+          "store": "casasbahia",
+          "url": "https://www.casasbahia.com.br/liquidificador-mondial-turbo-glass-l-1400-gi/p/1559300090"
+        }
+      ],
+      "melissa": {
+        "tested": false
+      }
+    }
+  ],
+  "whoFor": [
+    "Liquidificador é um dos poucos eletroportáteis que quase toda casa usa de verdade. Se o seu ainda funciona, não vaza e dá conta do que você prepara, não há motivo para trocar: o ganho entre um modelo de 900 W e um de 1200 W é pequeno em vitamina e suco.",
+    "Vale trocar se o motor cheira a queimado, se a jarra trincou ou vaza pela base, ou se você passou a fazer receitas que o aparelho antigo não aguenta, como gelo triturado, fruta congelada e pastas. E se o seu uso é só suco e vitamina, o mais barato basta: não pague por potência que vai ficar parada."
+  ],
+  "howWePicked": [
+    "Volume e consistência das avaliações: demos preferência a modelos com milhares de avaliações em pelo menos uma grande loja, e lemos os padrões que se repetem nas notas baixas.",
+    "Potência adequada ao uso: 500 a 700 W para suco e vitamina, 1000 W ou mais para gelo, fruta congelada e massa pesada.",
+    "Limpeza: lâminas removíveis e jarra larga contam pontos, porque resto de alimento embaixo da lâmina é a queixa clássica.",
+    "Material da jarra: plástico resistente para o uso geral, vidro para quem bate preparos quentes ou que mancham.",
+    "Atendimento da marca: consultamos o Reclame Aqui de cada fabricante e demos peso a quem responde e resolve.",
+    "Voltagem: só entraram modelos vendidos em 127 V e em 220 V.",
+    "Preço justo para o que entrega, sem pagar por velocidades e funções que ninguém usa."
+  ],
+  "howWeAnalyzed": [
+    "Estes liquidificadores ainda não passaram por teste prático da equipe. Este guia é uma análise: reunimos as avaliações publicadas por Canaltech, RTINGS, Tom's Guide, Buscapé, AnalisaMelhor e Casa dos Eletrodomésticos e cruzamos com cerca de 435 mil avaliações de clientes no Mercado Livre e na Magazine Luiza, vistas em 22 de dezembro de 2026. Quase 384 mil delas são do Mondial L-99 no Mercado Livre, o que mostra o peso desse modelo no mercado. Também consultamos o Reclame Aqui dos fabricantes.",
+    "Lemos as notas por anúncio, porque o mesmo liquidificador aparece com números diferentes conforme cor, voltagem e vendedor. Quando uma loja mostrava vários anúncios do mesmo modelo, usamos um só e não somamos os demais. Onde o número exato de avaliações não ficou claro, deixamos o volume em branco em vez de estimar: é o caso do Philips Walita RI2242 no Mercado Livre e do KitchenAid K400.",
+    "Tratamos com cautela os guias que vivem de links de afiliado e não mostram método. Também não encontramos comparativo recente de liquidificadores da Proteste."
+  ],
+  "sections": [
+    {
+      "h": "Quantos watts você precisa de verdade",
+      "body": [
+        "Potência alta virou argumento de venda, mas o número da caixa é a potência que o motor consome, não a força que chega à lâmina. Ainda assim, ele serve de régua. Para suco, vitamina, molho e massa de panqueca, 500 a 700 W resolvem. Para gelo, fruta congelada, massa de pão de queijo e pastas, procure 1000 W ou mais.",
+        "Desconfie de diferenças pequenas. Entre 1200 W e 1400 W, o formato da jarra e o desenho das lâminas pesam mais que os 200 W. E repare na divergência entre anúncios: encontramos o mesmo modelo anunciado com potências diferentes em lojas diferentes. Na dúvida, vale o que está na etiqueta do produto e no manual."
+      ]
+    },
+    {
+      "h": "Jarra de plástico ou de vidro?",
+      "body": [
+        "Plástico resistente, como Tritan e SAN, é leve, não quebra em queda comum e deixa o aparelho mais fácil de manusear. Com o tempo, risca, fica opaco e pode pegar cor de cenoura, tomate e açafrão.",
+        "Vidro não mancha, não guarda cheiro e aguenta melhor preparos quentes, mas é pesado e quebra se cair. O Mondial Turbo Glass, por exemplo, pesa 3,25 kg no conjunto, ainda vazio. Se alguém da casa tem pouca força nas mãos, o plástico é a escolha mais segura. Em qualquer material, espere a sopa amornar antes de bater e nunca encha até a boca com líquido quente."
+      ]
+    },
+    {
+      "h": "Barulho: o que o Selo Ruído diz",
+      "body": [
+        "Liquidificador é barulhento por natureza. Como referência, o Canaltech registrou cerca de 80 decibéis em média, com pico de 85 na velocidade máxima, na análise de um liquidificador da Philco.",
+        "No Brasil, liquidificadores devem trazer o Selo Ruído, programa do Inmetro com o Ibama que informa a potência sonora em decibéis e classifica o aparelho de 1 (mais silencioso) a 5 (mais barulhento). Segundo reportagem sobre a certificação do selo para a categoria, a faixa mais silenciosa ficava abaixo de 85 dB(A) e a mais barulhenta acima de 95 dB(A). Esses limites podem ter sido revisados, então use o selo para comparar dois modelos lado a lado na loja, não como número absoluto.",
+        "Não encontramos a classificação do Selo Ruído publicada de forma confiável para as nossas escolhas, por isso não citamos decibéis por modelo. Medir o ruído de todas com o mesmo aparelho, à mesma distância, está no plano do teste prático."
+      ]
+    },
+    {
+      "h": "127 V ou 220 V",
+      "body": [
+        "Liquidificador quase nunca é bivolt. Ligar um aparelho de 127 V em tomada de 220 V pode queimar o motor, e o contrário deixa o aparelho fraco. Confira a tomada da sua cozinha e escolha a versão certa no anúncio.",
+        "Atenção aos códigos: nos anúncios do Philips Walita, RI2242/91 costuma aparecer como a versão de 127 V e RI2242/90 como a de 220 V, mas também encontramos anúncio do RI2242/90 como 110 V. Muitos anúncios escrevem 110 V para a versão de 127 V. Na dúvida, vale a voltagem escrita no anúncio e na etiqueta do produto."
+      ]
+    }
+  ],
+  "competition": [
+    {
+      "name": "Oster 1400 Full (OLIQ610)",
+      "why": "Tem 1400 W, jarra de plástico de 3,2 L e nota 4,7 com cerca de 12 mil avaliações na Magazine Luiza. Ficou de fora por dois motivos: a análise do AnalisaMelhor aponta que o manual limita o uso contínuo a cerca de 30 segundos, e a Newell Brands Brasil, empresa que recebe reclamações de produtos Oster no Reclame Aqui, aparecia como não recomendada no período de janeiro a junho de 2026, com menos da metade das reclamações respondidas."
+    },
+    {
+      "name": "Philco PH900",
+      "why": "1200 W nas versões mais anunciadas, 12 velocidades, 3 L e preço baixo, com uma base grande de avaliações no Mercado Livre. O Canaltech concluiu que vale a compra, mas apontou desempenho limitado com alimentos mais duros e ruído acima da média. É uma alternativa razoável ao Philips Walita se o orçamento estiver apertado; essas duas ressalvas nos fizeram manter o RI2242 como escolha principal."
+    },
+    {
+      "name": "Britânia BLQ970 Turbo",
+      "why": "900 W, 2,6 L e quatro velocidades. O Canaltech o considerou bem construído para a faixa de preço e capaz até de triturar gelo. Boa opção barata; ficou atrás do Mondial L-99 apenas porque não conseguimos ler um volume de avaliações comparável nas lojas."
+    },
+    {
+      "name": "Mondial Turbo L-900",
+      "why": "O Canaltech aprovou o desempenho dos 900 W para receitas simples, mas apontou que a jarra não trava na base e fica solta. Na análise do site, o Britânia BLQ970 costuma custar menos e entrega o mesmo."
+    },
+    {
+      "name": "Cadence Hit 800 W",
+      "why": "O Canaltech o descreve como básico, com dificuldade até em frutas leves, e desaconselha a compra pelo preço acima dos rivais diretos."
+    },
+    {
+      "name": "Philips Walita Série 5000 RI2244",
+      "why": "Aparece em guias de compra como opção de 3 L com 12 velocidades, mas é descrito com 1200 W em algumas fontes e com 1400 W em outras. Sem conseguir confirmar a ficha e sem um volume de avaliações que pudéssemos atribuir ao modelo, ficamos com o RI2242."
+    },
+    {
+      "name": "Arno Power Mix LQ11",
+      "why": "Modelo básico, com duas velocidades mais pulsar e copo de 2 L, segundo a ficha da Magazine Luiza. Não encontramos análise publicada com medições nem um conjunto de avaliações que conseguíssemos ler com segurança."
+    },
+    {
+      "name": "Electrolux EBS30",
+      "why": "Tem 700 W e copo de vidro de 1,95 L, segundo as fichas das lojas. Não achamos teste com medições nem volume de avaliações suficiente para comparar com as escolhas."
+    }
+  ],
+  "care": [
+    "Lave logo depois de usar: encha a jarra até a metade com água morna, uma gota de detergente e bata por 20 segundos. Depois enxágue.",
+    "Se as lâminas forem removíveis, tire o conjunto de vez em quando e lave a borracha de vedação. É ali que junta resíduo e começa o vazamento.",
+    "Coloque primeiro os líquidos e depois os sólidos. O motor trabalha com menos esforço e a mistura gira melhor.",
+    "Para gelo, use a função pulsar em toques curtos e sempre com um pouco de líquido, a menos que o manual libere gelo seco.",
+    "Respeite o tempo máximo de uso contínuo indicado no manual e dê intervalos. Cheiro de queimado é sinal para parar e deixar o motor esfriar.",
+    "Nunca encha a jarra até a boca com líquido quente: o vapor empurra a tampa. Bata em porções menores e segure a tampa com um pano.",
+    "Nunca molhe a base do motor. Limpe com pano úmido, com o aparelho fora da tomada.",
+    "Guarde a nota fiscal e teste o aparelho nos primeiros dias. Pelo Código de Defesa do Consumidor, compras pela internet podem ser devolvidas em até 7 dias após o recebimento."
+  ],
+  "faq": [
+    {
+      "q": "Qual o melhor liquidificador custo-benefício?",
+      "a": "Para a maioria das casas, o Philips Walita Série 5000 RI2242: 1200 W, jarra de 3 L, lâminas removíveis, nota 4,8 no Mercado Livre e 4,7 na Magazine Luiza. Se você só faz suco e vitamina, o Mondial Turbo Power L-99 custa bem menos e dá conta."
+    },
+    {
+      "q": "Quantos watts um liquidificador precisa ter para triturar gelo?",
+      "a": "Procure 1000 W ou mais e use a função pulsar com um pouco de líquido. Modelos de 500 a 600 W até quebram gelo em pequenas quantidades, mas forçam o motor."
+    },
+    {
+      "q": "Liquidificador com jarra de vidro é melhor?",
+      "a": "Depende do uso. Vidro não mancha, não guarda cheiro e lida melhor com preparos quentes, mas é pesado e quebra se cair. Plástico resistente, como o Tritan, é leve e seguro para o dia a dia, mas risca e pode manchar com o tempo."
+    },
+    {
+      "q": "Liquidificador é bivolt?",
+      "a": "Quase nunca. A maioria é vendida em 127 V ou em 220 V, e ligar na voltagem errada pode queimar o motor. Confira a tomada antes de comprar e escolha a versão certa no anúncio."
+    },
+    {
+      "q": "Qual liquidificador faz menos barulho?",
+      "a": "Não há dado público confiável para comparar as nossas escolhas. Na loja, compare o Selo Ruído, que classifica o aparelho de 1 (mais silencioso) a 5 (mais barulhento). Nos comentários que encontramos, o Philips Walita RI2242 recebe elogio por ser menos barulhento do que o esperado, mas isso não substitui uma medição."
+    },
+    {
+      "q": "Vale a pena pagar mais de mil reais em um liquidificador?",
+      "a": "Só para uso pesado e diário. Um modelo como o KitchenAid K400 entrega construção mais robusta e 5 anos de garantia, mas para vitamina, suco e sopa um liquidificador de 1200 W na faixa intermediária faz o mesmo trabalho."
+    },
+    {
+      "q": "Pode bater alimento quente no liquidificador?",
+      "a": "Pode, com cuidado. Espere amornar, encha no máximo até a metade, comece na velocidade mais baixa e segure a tampa com um pano. Jarra de vidro lida melhor com calor; em jarra de plástico, siga o limite de temperatura do manual."
+    },
+    {
+      "q": "Quanto tempo dura um liquidificador?",
+      "a": "Não há número oficial. O que mais encurta a vida do aparelho é usar além do tempo contínuo indicado no manual e forçar o motor com mistura muito densa. Lâminas removíveis e peças de reposição fáceis de achar, como jarra e borracha de vedação, ajudam a estender o uso."
+    }
+  ],
+  "upcoming": [
+    "Teste prático planejado: todas as escolhas com o mesmo roteiro (gelo, vitamina com fruta congelada e ruído medido com o mesmo aparelho e à mesma distância).",
+    "Vamos conferir na embalagem a classificação do Selo Ruído de cada escolha e o prazo de garantia do Philips Walita RI2242, que não confirmamos em fonte oficial.",
+    "Acompanhamos o Philips Walita RI2244 e o Britânia BLQ970 Turbo, que podem entrar no guia se conseguirmos confirmar ficha técnica e volume de avaliações."
+  ],
+  "sources": [
+    {
+      "label": "Mercado Livre: Philips Walita Série 5000 RI2242 3 L (nota)",
       "url": "https://www.mercadolivre.com.br/liquidificador-serie-5000-ri2242-3l-preto-philips-walita-110v/p/MLB17852312",
       "asOf": "2026-12-22"
-     },
-     {
-      "name": "Magalu",
-      "rating": 4.7,
-      "count": 3170,
+    },
+    {
+      "label": "Magazine Luiza: anúncios do Philips Walita RI2242 (nota e avaliações)",
       "url": "https://www.magazineluiza.com.br/busca/ri2242",
       "asOf": "2026-12-22"
-     }
-    ]
-   },
-   "expert": [
-    {
-     "outlet": "Buscapé",
-     "verdict": "Inclui o RI2242 na lista de liquidificadores que mais valem a pena. As fichas do comparador indicam 3 L, 12 velocidades mais pulsar, jarra de Tritan e conjunto removível de seis lâminas.",
-     "url": "https://www.buscape.com.br/liquidificador/conteudo/melhor-liquidificador",
-     "score": null
     },
     {
-     "outlet": "AnalisaMelhor",
-     "verdict": "Análise do RI2242/90 que trata o custo-benefício como voltado para o longo prazo e destaca a jarra de Tritan, mais resistente a quedas. Informa 3 L totais e 2 L úteis. O site publica links de afiliado, então pesamos a opinião junto com as avaliações de compradores.",
-     "url": "https://analisamelhor.com.br/revisao-liquidificador-philips-walita-serie-5000-problend-6-ri224290-1200w",
-     "score": null
-    }
-   ],
-   "complaints": [
-    "Capacidade útil de 2 L, abaixo dos 3 L totais anunciados (ficha citada pelo AnalisaMelhor)",
-    "Versões e voltagens diferentes anunciadas com o mesmo nome, o que pede atenção na compra (anúncios na Magazine Luiza)"
-   ],
-   "reputation": null,
-   "offers": [
-    {
-     "store": "mercadolivre",
-     "url": "https://www.mercadolivre.com.br/liquidificador-serie-5000-ri2242-3l-preto-philips-walita-110v/p/MLB17852312"
+      "label": "Casas Bahia: ficha do Philips Walita Série 5000 RI2242 (jarra de 3 L em Tritan)",
+      "url": "https://www.casasbahia.com.br/liquidificador-philips-walita-serie-5000-ri2242-3l-12-velocidades-1200w/p/1562605083",
+      "asOf": "2026-12-22"
     },
     {
-     "store": "magalu",
-     "url": "https://www.magazineluiza.com.br/liquidificador-philips-walita-serie-5000-ri2242-91-preto-12-velocidades-pulsar-1200w/p/021734000/ep/liqu/"
+      "label": "Buscapé: melhor liquidificador, modelos que mais valem a pena",
+      "url": "https://www.buscape.com.br/liquidificador/conteudo/melhor-liquidificador",
+      "asOf": "2026-12-22"
     },
     {
-     "store": "casasbahia",
-     "url": "https://www.casasbahia.com.br/liquidificador-philips-walita-serie-5000-ri2242-3l-12-velocidades-1200w/p/1562605083"
+      "label": "AnalisaMelhor: análise do Philips Walita Série 5000 RI2242/90",
+      "url": "https://analisamelhor.com.br/revisao-liquidificador-philips-walita-serie-5000-problend-6-ri224290-1200w",
+      "asOf": "2026-12-22"
     },
     {
-     "store": "fastshop",
-     "url": "https://site.fastshop.com.br/liquidificador-philips-walita-serie-5000-ri2242-3l-1200w-12-velocidades-preto-131011/p"
-    }
-   ],
-   "melissa": {
-    "tested": false
-   }
-  },
-  {
-   "id": "mondial-turbo-power-l-99",
-   "role": "budget",
-   "name": "Mondial Turbo Power L-99 2,2 L",
-   "brand": "Mondial",
-   "model": "L-99 FB (preto) ou L-99 FR (vermelho)",
-   "summary": "Um dos liquidificadores mais avaliados do país: simples, barato e suficiente para suco, vitamina e massa leve.",
-   "why": [
-    "Poucos liquidificadores têm tanto histórico de compra no Brasil. A página do L-99 no Mercado Livre mostra nota 4,8 com 383.708 opiniões, e o anúncio do L-99 FB na Magazine Luiza tem nota 4,7 com mais de 45 mil avaliações (45.344 na listagem que consultamos). Com esse volume, a nota deixa de ser sorte de anúncio. O resumo de opiniões do Mercado Livre destaca a praticidade no preparo de sucos e vitaminas.",
-    "O que ele promete é pouco, e isso é bom saber antes. São 550 W (alguns anúncios falam em 500 W), três velocidades mais pulsar e uma jarra de plástico de 2,2 L no total, com 1,6 L úteis. Vem com filtro para separar bagaço e semente, segundo as fichas das lojas, e há versão com tampa medidora. Para vitamina de banana, suco com filtro, molho e massa de panqueca, não é preciso mais do que isso.",
-    "O limite é a potência: 550 W é pouco para gelo, fruta congelada e massa pesada. Uma análise de avaliações de compradores também aponta queixas de durabilidade, embora a nota média siga alta. Se você pretende triturar gelo ou fruta congelada toda semana, pule para a nossa escolha principal. A favor do L-99, a Mondial aparecia com reputação RA1000 no Reclame Aqui e, segundo a ABC da Comunicação, venceu o Prêmio Reclame Aqui 2026 entre os fabricantes de eletrodomésticos, o que ajuda quando algo dá errado dentro da garantia."
-   ],
-   "goodFor": "Quem usa o liquidificador para o básico, mora sozinho ou em casal, ou quer gastar o mínimo sem cair em marca desconhecida.",
-   "pros": [
-    "Uma das maiores bases de avaliações da categoria: nota 4,8 com 383.708 opiniões no Mercado Livre",
-    "Nota 4,7 com mais de 45 mil avaliações na Magazine Luiza",
-    "Vem com filtro para suco; há versão com tampa medidora",
-    "Garantia de 1 ano informada pelas lojas",
-    "Marca com reputação RA1000 no Reclame Aqui"
-   ],
-   "cons": [
-    "550 W é pouco para gelo, fruta congelada e massa pesada",
-    "Só três velocidades mais pulsar",
-    "Capacidade útil de 1,6 L, apesar dos 2,2 L anunciados",
-    "Queixas de durabilidade em parte das avaliações de compradores",
-    "Não encontramos análise publicada com medições para este modelo"
-   ],
-   "specs": {
-    "Potência": "550 W",
-    "Jarra": "2,2 L (total), 1,6 L úteis, plástico",
-    "Velocidades": "3 mais pulsar",
-    "Lâminas": "não informado",
-    "Voltagem": "127 V ou 220 V",
-    "Garantia": "1 ano (informado por lojas)"
-   },
-   "price": null,
-   "consensus": {
-    "sources": [
-     {
-      "name": "Mercado Livre",
-      "rating": 4.8,
-      "count": 383708,
+      "label": "Mercado Livre: Mondial Turbo Power L-99 (nota e opiniões)",
       "url": "https://www.mercadolivre.com.br/p/MLB15699907",
       "asOf": "2026-12-22"
-     },
-     {
-      "name": "Magalu",
-      "rating": 4.7,
-      "count": 45344,
+    },
+    {
+      "label": "Reclame Aqui: Mondial Eletrodomésticos",
+      "url": "https://www.reclameaqui.com.br/empresa/mondial-eletrodomestico",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "ABC da Comunicação: Mondial vence o Prêmio Reclame Aqui 2026 (dezembro de 2026)",
+      "url": "https://www.abcdacomunicacao.com.br/?p=359980",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "AnalisaMelhor: melhor liquidificador custo-benefício (junho de 2026)",
+      "url": "https://analisamelhor.com.br/melhor-liquidificador-custo-beneficio",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Casa dos Eletrodomésticos: melhores liquidificadores",
+      "url": "https://www.casadoseletrodomesticos.com.br/melhores-liquidificadores/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Canaltech: review do KitchenAid K400",
+      "url": "https://canaltech.com.br/liquidificadores/analise/review-kitchenaid-k400-um-liquidificador-potente-e-resistente/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "RTINGS: KitchenAid K400 Blender Review",
+      "url": "https://www.rtings.com/blender/reviews/kitchenaid/k400",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Fast Shop: KitchenAid K400 Black Matte (ficha e peso)",
+      "url": "https://site.fastshop.com.br/liquidificador-k400-kitchenaid-black-matte---kua35ap-71989/p",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Canaltech: review do Britânia BLQ970 Turbo (e reviews relacionados do Mondial Turbo L900 e do Cadence Hit)",
+      "url": "https://canaltech.com.br/liquidificadores/analise/review-britania-blq970-turbo-liquidificador-com-bom-custo-beneficio/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Reclame Aqui: Newell Brands Brasil (Oster)",
+      "url": "https://www.reclameaqui.com.br/empresa/newell-brands-brasil-ltda/lista-reclamacoes/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Folha Vitória: melhores liquidificadores para comprar em 2026",
+      "url": "https://www.folhavitoria.com.br/viralizou/melhores-liquidificadores-para-comprar-em-2026-viral/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Governo Federal: autorização para uso do Selo Ruído (Inmetro e Ibama)",
+      "url": "https://www.gov.br/pt-br/servicos/obter-autorizacao-para-uso-do-selo-ruido",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Magazine Luiza: busca por L-99 (nota e avaliações do Mondial Turbo Power L-99 FB)",
       "url": "https://www.magazineluiza.com.br/busca/l99/",
       "asOf": "2026-12-22"
-     }
-    ]
-   },
-   "expert": [
-    {
-     "outlet": "Buscapé",
-     "verdict": "Inclui o Turbo Power L-99 no guia geral de liquidificadores que mais valem a pena. A ficha do comparador informa 2,2 L, três velocidades e 500 W, enquanto as lojas anunciam 550 W.",
-     "url": "https://www.buscape.com.br/liquidificador/conteudo/melhor-liquidificador",
-     "score": null
-    }
-   ],
-   "complaints": [
-    "Queixas de durabilidade com o uso (análise de avaliações de compradores publicada pela Kimola)",
-    "Jarra de 2,2 L com apenas 1,6 L úteis (ficha do produto no Mercado Livre)",
-    "Potência anunciada como 500 W em alguns anúncios e 550 W em outros (Buscapé e lojas)"
-   ],
-   "reputation": {
-    "source": "Reclame Aqui",
-    "brand": "Mondial",
-    "score": null,
-    "label": "RA1000",
-    "url": "https://www.reclameaqui.com.br/empresa/mondial-eletrodomestico",
-    "asOf": "2026-12-22"
-   },
-   "offers": [
-    {
-     "store": "mercadolivre",
-     "url": "https://www.mercadolivre.com.br/p/MLB15699907"
     },
     {
-     "store": "magalu",
-     "url": "https://www.magazineluiza.com.br/liquidificador-mondial-turbo-power-l-99-fb-preto-com-filtro-3-velocidades-550w/p/021756600/ep/liqu/"
-    },
-    {
-     "store": "fastshop",
-     "url": "https://site.fastshop.com.br/liquidificador-mondial-turbo-power-l-99-fr-54027/p"
-    }
-   ],
-   "melissa": {
-    "tested": false
-   }
-  },
-  {
-   "id": "kitchenaid-k400",
-   "role": "upgrade",
-   "name": "KitchenAid K400",
-   "brand": "KitchenAid",
-   "model": "KUA35",
-   "summary": "Motor de 1200 W com construção pesada e 5 anos de garantia, para quem bate todo dia e quer textura fina.",
-   "why": [
-    "O K400 é o único desta lista com análise publicada por veículo de tecnologia brasileiro e por um laboratório independente de fora. O Canaltech descreve um aparelho potente e resistente, com motor de 1200 W. O RTINGS, que mede desempenho com protocolo fixo, o classifica como um ótimo liquidificador de uso geral, com resultado forte em ingredientes fibrosos como couve.",
-    "Ele é construído de outro jeito: pesa 5,44 kg sem a embalagem, segundo a Fast Shop, tem cinco velocidades e vem com 5 anos de garantia, prazo informado pelo Canaltech e pela Fast Shop (60 meses). Nas lojas brasileiras, a amostra de avaliações de clientes é pequena: não conseguimos confirmar nota nem volume no Mercado Livre, e por isso este modelo não entra na nossa conta de avaliações.",
-    "O problema é o preço. Na Fast Shop, os anúncios que apareceram na nossa pesquisa de dezembro de 2026 passavam de R$ 2.000, várias vezes o valor da nossa escolha principal. O Tom's Guide questiona justamente o custo-benefício frente a um concorrente mais barato, e o RTINGS aponta que as lâminas são difíceis de limpar à mão. A jarra também é menor que a do Philips Walita: 1,6 L ou 1,7 L, conforme o anúncio. Só vale se você bate todos os dias e quer um aparelho para muitos anos."
-   ],
-   "goodFor": "Quem usa o liquidificador todos os dias para receitas exigentes (vitamina com folhas, gelo, pastas) e aceita pagar bem mais por durabilidade e garantia longa.",
-   "pros": [
-    "5 anos de garantia, a mais longa entre as escolhas",
-    "Motor de 1200 W bem avaliado por Canaltech e RTINGS",
-    "Bom resultado com ingredientes fibrosos, segundo o RTINGS",
-    "Construção pesada e estável: 5,44 kg",
-    "Versões em 127 V e em 220 V"
-   ],
-   "cons": [
-    "Preço várias vezes maior que o da escolha principal",
-    "Jarra menor: 1,6 L ou 1,7 L, conforme o anúncio",
-    "Lâminas difíceis de limpar à mão, segundo o RTINGS",
-    "Poucas avaliações de clientes nas lojas brasileiras; não confirmamos nota nem volume",
-    "Pesado para tirar do armário todos os dias, segundo o AnalisaMelhor"
-   ],
-   "specs": {
-    "Potência": "1200 W",
-    "Jarra": "1,6 L ou 1,7 L, conforme o anúncio; plástico",
-    "Velocidades": "5",
-    "Lâminas": "não informado",
-    "Voltagem": "127 V ou 220 V",
-    "Garantia": "5 anos"
-   },
-   "price": null,
-   "consensus": {
-    "sources": []
-   },
-   "expert": [
-    {
-     "outlet": "Canaltech",
-     "verdict": "Avaliou o K400 e o descreve como potente e resistente, com motor de 1200 W, jarra de 1,6 L e garantia de cinco anos.",
-     "url": "https://canaltech.com.br/liquidificadores/analise/review-kitchenaid-k400-um-liquidificador-potente-e-resistente/",
-     "score": null
-    },
-    {
-     "outlet": "RTINGS",
-     "verdict": "Classifica o K400 como ótimo liquidificador de uso geral, com bom resultado em ingredientes fibrosos como couve. Aponta que as lâminas são difíceis de limpar à mão.",
-     "url": "https://www.rtings.com/blender/reviews/kitchenaid/k400",
-     "score": null
-    },
-    {
-     "outlet": "Tom's Guide",
-     "verdict": "Reconhece a qualidade, mas questiona o custo-benefício: na avaliação do site, um concorrente mais barato teve desempenho melhor.",
-     "url": "https://tomsguide.com/home/home-appliances/kitchenaid-k400-review",
-     "score": null
-    }
-   ],
-   "complaints": [
-    "Preço muito acima do de modelos convencionais (AnalisaMelhor e Tom's Guide)",
-    "Aparelho pesado para tirar do armário todos os dias (AnalisaMelhor)",
-    "Lâminas difíceis de limpar à mão (RTINGS)"
-   ],
-   "reputation": null,
-   "offers": [
-    {
-     "store": "mercadolivre",
-     "url": "https://www.mercadolivre.com.br/liquidificador-kitchenaid-kua35a-16-l-empire-red-com-jarra-de-policarbonato/p/MLB18569605"
-    },
-    {
-     "store": "fastshop",
-     "url": "https://site.fastshop.com.br/liquidificador-k400-kitchenaid-black-matte---kua35ap-71989/p"
-    },
-    {
-     "store": "magalu",
-     "url": "https://m.magazineluiza.com.br/liquidificador-k400-kitchenaid-empire-red-kua35av/p/fe7be82362/ep/liqu/"
-    }
-   ],
-   "melissa": {
-    "tested": false
-   }
-  },
-  {
-   "id": "mondial-turbo-glass-l-1400-gi",
-   "role": "also-great",
-   "name": "Mondial Turbo Glass L-1400 GI",
-   "brand": "Mondial",
-   "model": "L-1400 GI",
-   "summary": "A opção com jarra de vidro: 1400 W, não pega cheiro nem mancha, mas é pesada e não foi feita para bater por longos períodos sem pausa.",
-   "why": [
-    "Se você bate sopa quente, molho de tomate ou açafrão, a jarra de vidro faz diferença: não mancha, não guarda cheiro e não risca. O Turbo Glass junta jarra de vidro de 2,2 L (1,5 L úteis), motor de 1400 W, 12 velocidades e seis lâminas de inox removíveis. Dois guias de 2026, o AnalisaMelhor e a Casa dos Eletrodomésticos, o apontam como boa compra: o primeiro como melhor custo-benefício entre os modelos de vidro, o segundo no topo da sua lista.",
-    "As notas são boas, mas ficam um pouco abaixo das do Philips Walita. Na Magazine Luiza, a listagem que consultamos mostra 4,6 com 3.313 avaliações. No Mercado Livre, não conseguimos confirmar a nota.",
-    "Por que não é a escolha principal: o conjunto pesa 3,25 kg e a jarra de vidro é pesada para quem tem pouca força nas mãos. O AnalisaMelhor também avisa que ele não é a melhor opção para quem precisa bater por longos períodos sem pausa. A garantia informada pelas lojas é de 1 ano. Prefira comprar em loja com troca fácil e teste nos primeiros dias."
-   ],
-   "goodFor": "Quem faz questão de jarra de vidro para preparos quentes ou que mancham e quer potência alta sem pagar preço de marca premium.",
-   "pros": [
-    "Jarra de vidro de 2,2 L, que não mancha nem guarda cheiro",
-    "1400 W e 12 velocidades",
-    "Seis lâminas de inox removíveis",
-    "Nota 4,6 com 3.313 avaliações na Magazine Luiza",
-    "Marca com reputação RA1000 no Reclame Aqui"
-   ],
-   "cons": [
-    "Não é indicado para bater por longos períodos sem pausa, segundo o AnalisaMelhor",
-    "Jarra de vidro pesada; o conjunto tem 3,25 kg",
-    "Vidro quebra se cair, e a reposição da jarra tem custo",
-    "Capacidade útil de 1,5 L, abaixo dos 2,2 L anunciados",
-    "Não encontramos análise publicada com medições de ruído ou de trituração"
-   ],
-   "specs": {
-    "Potência": "1400 W",
-    "Jarra": "2,2 L (total), 1,5 L úteis, vidro",
-    "Velocidades": "12",
-    "Lâminas": "6, inox, removíveis",
-    "Voltagem": "127 V ou 220 V",
-    "Garantia": "1 ano (informado por lojas)"
-   },
-   "price": null,
-   "consensus": {
-    "sources": [
-     {
-      "name": "Magalu",
-      "rating": 4.6,
-      "count": 3313,
+      "label": "Magazine Luiza: listagem de liquidificadores (nota e avaliações do Mondial Turbo Glass L-1400 GI)",
       "url": "https://m.magazineluiza.com.br/busca/liquidificador/",
       "asOf": "2026-12-22"
-     }
-    ]
-   },
-   "expert": [
-    {
-     "outlet": "AnalisaMelhor",
-     "verdict": "No guia de junho de 2026, aponta o Turbo Glass L-1400 GI como o melhor custo-benefício entre os modelos com jarra de vidro. O site publica links de afiliado.",
-     "url": "https://analisamelhor.com.br/melhor-liquidificador-custo-beneficio",
-     "score": null
     },
     {
-     "outlet": "Casa dos Eletrodomésticos",
-     "verdict": "Coloca o modelo no topo da sua lista, pelos 1400 W e pela jarra de vidro de 2,2 L.",
-     "url": "https://www.casadoseletrodomesticos.com.br/melhores-liquidificadores/",
-     "score": null
+      "label": "AnalisaMelhor: análise do Mondial Turbo Glass L-1400 GI",
+      "url": "https://analisamelhor.com.br/revisao-mondial-turbo-glass-l-1400-gi",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Gazin: ficha do Mondial Turbo Glass L-1400 GI (garantia)",
+      "url": "https://www.gazin.com.br/produto/liquidificador-mondial-turbo-glass-l-1400-gi-22l-12-velocidades-1400w/7274/preto-inox/110-volts",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Casas Bahia: ficha do Mondial Turbo Power L-99 FB (potência, filtro e garantia)",
+      "url": "https://www.casasbahia.com.br/liquidificador-mondial-turbo-power-l-99-fb-550w-3-velocidades-preto-110v/p/50004213",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "AnalisaMelhor: análise do KitchenAid K400 KUA35AV",
+      "url": "https://analisamelhor.com.br/revisao-kitchenaid-k400-kua35av",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Tom's Guide: KitchenAid K400 review",
+      "url": "https://tomsguide.com/home/home-appliances/kitchenaid-k400-review",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Canaltech: review do Philco PH900 (desempenho e ruído medido)",
+      "url": "https://canaltech.com.br/liquidificadores/analise/review-philco-ph9000-liquidificador-basico-com-12-velocidades/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "AnalisaMelhor: análise do Oster 1400 Full OLIQ610",
+      "url": "https://analisamelhor.com.br/revisao-oster-oliq610-1400-full",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Magazine Luiza: Oster 1400 Full OLIQ610 (nota e avaliações)",
+      "url": "https://m.magazineluiza.com.br/liquidificador-oster-1400-full-oliq610-preto-15-velocidades-pulsar-1400w/p/021799000/ep/liqu/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "Brasil Engenharia: certificação do nível de ruído de eletrodomésticos (faixas do Selo Ruído)",
+      "url": "https://www.brasilengenharia.com/portal/noticias/noticias-da-engenharia/10195-tuev-rheinland-certifica-nivel-de-ruido-de-eletrodomesticos?format=pdf",
+      "asOf": "2026-12-22"
     }
-   ],
-   "complaints": [
-    "Jarra de vidro pesada para quem tem limitação nas mãos (AnalisaMelhor)",
-    "Não é indicado para longos períodos de uso contínuo (AnalisaMelhor)"
-   ],
-   "reputation": {
-    "source": "Reclame Aqui",
-    "brand": "Mondial",
-    "score": null,
-    "label": "RA1000",
-    "url": "https://www.reclameaqui.com.br/empresa/mondial-eletrodomestico",
-    "asOf": "2026-12-22"
-   },
-   "offers": [
-    {
-     "store": "mercadolivre",
-     "url": "https://www.mercadolivre.com.br/liquidificador-turbo-glass-jarra-de-vidro-l-1400-gi-mondial-cor-preto-110v/p/MLB24167786"
-    },
-    {
-     "store": "magalu",
-     "url": "https://www.magazineluiza.com.br/liquidificador-mondial-turbo-glass-l-1400-gi/p/kda1c5hjdg/ep/liqu/"
-    },
-    {
-     "store": "fastshop",
-     "url": "https://site.fastshop.com.br/liquidificador-mondial-turbo-glass-l-1400-gi-54121/p"
-    },
-    {
-     "store": "casasbahia",
-     "url": "https://www.casasbahia.com.br/liquidificador-mondial-turbo-glass-l-1400-gi/p/1559300090"
-    }
-   ],
-   "melissa": {
-    "tested": false
-   }
-  }
- ],
- "whoFor": [
-  "Liquidificador é um dos poucos eletroportáteis que quase toda casa usa de verdade. Se o seu ainda funciona, não vaza e dá conta do que você prepara, não há motivo para trocar: o ganho entre um modelo de 900 W e um de 1200 W é pequeno em vitamina e suco.",
-  "Vale trocar se o motor cheira a queimado, se a jarra trincou ou vaza pela base, ou se você passou a fazer receitas que o aparelho antigo não aguenta, como gelo triturado, fruta congelada e pastas. E se o seu uso é só suco e vitamina, o mais barato basta: não pague por potência que vai ficar parada."
- ],
- "howWePicked": [
-  "Volume e consistência das avaliações: demos preferência a modelos com milhares de avaliações em pelo menos uma grande loja, e lemos os padrões que se repetem nas notas baixas.",
-  "Potência adequada ao uso: 500 a 700 W para suco e vitamina, 1000 W ou mais para gelo, fruta congelada e massa pesada.",
-  "Limpeza: lâminas removíveis e jarra larga contam pontos, porque resto de alimento embaixo da lâmina é a queixa clássica.",
-  "Material da jarra: plástico resistente para o uso geral, vidro para quem bate preparos quentes ou que mancham.",
-  "Atendimento da marca: consultamos o Reclame Aqui de cada fabricante e demos peso a quem responde e resolve.",
-  "Voltagem: só entraram modelos vendidos em 127 V e em 220 V.",
-  "Preço justo para o que entrega, sem pagar por velocidades e funções que ninguém usa."
- ],
- "howWeAnalyzed": [
-  "Estes liquidificadores ainda não passaram por teste prático da equipe. Este guia é uma análise: reunimos as avaliações publicadas por Canaltech, RTINGS, Tom's Guide, Buscapé, AnalisaMelhor e Casa dos Eletrodomésticos e cruzamos com cerca de 435 mil avaliações de clientes no Mercado Livre e na Magazine Luiza, vistas em 22 de dezembro de 2026. Quase 384 mil delas são do Mondial L-99 no Mercado Livre, o que mostra o peso desse modelo no mercado. Também consultamos o Reclame Aqui dos fabricantes.",
-  "Lemos as notas por anúncio, porque o mesmo liquidificador aparece com números diferentes conforme cor, voltagem e vendedor. Quando uma loja mostrava vários anúncios do mesmo modelo, usamos um só e não somamos os demais. Onde o número exato de avaliações não ficou claro, deixamos o volume em branco em vez de estimar: é o caso do Philips Walita RI2242 no Mercado Livre e do KitchenAid K400.",
-  "Tratamos com cautela os guias que vivem de links de afiliado e não mostram método. Também não encontramos comparativo recente de liquidificadores da Proteste."
- ],
- "sections": [
-  {
-   "h": "Quantos watts você precisa de verdade",
-   "body": [
-    "Potência alta virou argumento de venda, mas o número da caixa é a potência que o motor consome, não a força que chega à lâmina. Ainda assim, ele serve de régua. Para suco, vitamina, molho e massa de panqueca, 500 a 700 W resolvem. Para gelo, fruta congelada, massa de pão de queijo e pastas, procure 1000 W ou mais.",
-    "Desconfie de diferenças pequenas. Entre 1200 W e 1400 W, o formato da jarra e o desenho das lâminas pesam mais que os 200 W. E repare na divergência entre anúncios: encontramos o mesmo modelo anunciado com potências diferentes em lojas diferentes. Na dúvida, vale o que está na etiqueta do produto e no manual."
-   ]
-  },
-  {
-   "h": "Jarra de plástico ou de vidro?",
-   "body": [
-    "Plástico resistente, como Tritan e SAN, é leve, não quebra em queda comum e deixa o aparelho mais fácil de manusear. Com o tempo, risca, fica opaco e pode pegar cor de cenoura, tomate e açafrão.",
-    "Vidro não mancha, não guarda cheiro e aguenta melhor preparos quentes, mas é pesado e quebra se cair. O Mondial Turbo Glass, por exemplo, pesa 3,25 kg no conjunto, ainda vazio. Se alguém da casa tem pouca força nas mãos, o plástico é a escolha mais segura. Em qualquer material, espere a sopa amornar antes de bater e nunca encha até a boca com líquido quente."
-   ]
-  },
-  {
-   "h": "Barulho: o que o Selo Ruído diz",
-   "body": [
-    "Liquidificador é barulhento por natureza. Como referência, o Canaltech registrou cerca de 80 decibéis em média, com pico de 85 na velocidade máxima, na análise de um liquidificador da Philco.",
-    "No Brasil, liquidificadores devem trazer o Selo Ruído, programa do Inmetro com o Ibama que informa a potência sonora em decibéis e classifica o aparelho de 1 (mais silencioso) a 5 (mais barulhento). Segundo reportagem sobre a certificação do selo para a categoria, a faixa mais silenciosa ficava abaixo de 85 dB(A) e a mais barulhenta acima de 95 dB(A). Esses limites podem ter sido revisados, então use o selo para comparar dois modelos lado a lado na loja, não como número absoluto.",
-    "Não encontramos a classificação do Selo Ruído publicada de forma confiável para as nossas escolhas, por isso não citamos decibéis por modelo. Medir o ruído de todas com o mesmo aparelho, à mesma distância, está no plano do teste prático."
-   ]
-  },
-  {
-   "h": "127 V ou 220 V",
-   "body": [
-    "Liquidificador quase nunca é bivolt. Ligar um aparelho de 127 V em tomada de 220 V pode queimar o motor, e o contrário deixa o aparelho fraco. Confira a tomada da sua cozinha e escolha a versão certa no anúncio.",
-    "Atenção aos códigos: nos anúncios do Philips Walita, RI2242/91 costuma aparecer como a versão de 127 V e RI2242/90 como a de 220 V, mas também encontramos anúncio do RI2242/90 como 110 V. Muitos anúncios escrevem 110 V para a versão de 127 V. Na dúvida, vale a voltagem escrita no anúncio e na etiqueta do produto."
-   ]
-  }
- ],
- "competition": [
-  {
-   "name": "Oster 1400 Full (OLIQ610)",
-   "why": "Tem 1400 W, jarra de plástico de 3,2 L e nota 4,7 com cerca de 12 mil avaliações na Magazine Luiza. Ficou de fora por dois motivos: a análise do AnalisaMelhor aponta que o manual limita o uso contínuo a cerca de 30 segundos, e a Newell Brands Brasil, empresa que recebe reclamações de produtos Oster no Reclame Aqui, aparecia como não recomendada no período de janeiro a junho de 2026, com menos da metade das reclamações respondidas."
-  },
-  {
-   "name": "Philco PH900",
-   "why": "1200 W nas versões mais anunciadas, 12 velocidades, 3 L e preço baixo, com uma base grande de avaliações no Mercado Livre. O Canaltech concluiu que vale a compra, mas apontou desempenho limitado com alimentos mais duros e ruído acima da média. É uma alternativa razoável ao Philips Walita se o orçamento estiver apertado; essas duas ressalvas nos fizeram manter o RI2242 como escolha principal."
-  },
-  {
-   "name": "Britânia BLQ970 Turbo",
-   "why": "900 W, 2,6 L e quatro velocidades. O Canaltech o considerou bem construído para a faixa de preço e capaz até de triturar gelo. Boa opção barata; ficou atrás do Mondial L-99 apenas porque não conseguimos ler um volume de avaliações comparável nas lojas."
-  },
-  {
-   "name": "Mondial Turbo L-900",
-   "why": "O Canaltech aprovou o desempenho dos 900 W para receitas simples, mas apontou que a jarra não trava na base e fica solta. Na análise do site, o Britânia BLQ970 costuma custar menos e entrega o mesmo."
-  },
-  {
-   "name": "Cadence Hit 800 W",
-   "why": "O Canaltech o descreve como básico, com dificuldade até em frutas leves, e desaconselha a compra pelo preço acima dos rivais diretos."
-  },
-  {
-   "name": "Philips Walita Série 5000 RI2244",
-   "why": "Aparece em guias de compra como opção de 3 L com 12 velocidades, mas é descrito com 1200 W em algumas fontes e com 1400 W em outras. Sem conseguir confirmar a ficha e sem um volume de avaliações que pudéssemos atribuir ao modelo, ficamos com o RI2242."
-  },
-  {
-   "name": "Arno Power Mix LQ11",
-   "why": "Modelo básico, com duas velocidades mais pulsar e copo de 2 L, segundo a ficha da Magazine Luiza. Não encontramos análise publicada com medições nem um conjunto de avaliações que conseguíssemos ler com segurança."
-  },
-  {
-   "name": "Electrolux EBS30",
-   "why": "Tem 700 W e copo de vidro de 1,95 L, segundo as fichas das lojas. Não achamos teste com medições nem volume de avaliações suficiente para comparar com as escolhas."
-  }
- ],
- "care": [
-  "Lave logo depois de usar: encha a jarra até a metade com água morna, uma gota de detergente e bata por 20 segundos. Depois enxágue.",
-  "Se as lâminas forem removíveis, tire o conjunto de vez em quando e lave a borracha de vedação. É ali que junta resíduo e começa o vazamento.",
-  "Coloque primeiro os líquidos e depois os sólidos. O motor trabalha com menos esforço e a mistura gira melhor.",
-  "Para gelo, use a função pulsar em toques curtos e sempre com um pouco de líquido, a menos que o manual libere gelo seco.",
-  "Respeite o tempo máximo de uso contínuo indicado no manual e dê intervalos. Cheiro de queimado é sinal para parar e deixar o motor esfriar.",
-  "Nunca encha a jarra até a boca com líquido quente: o vapor empurra a tampa. Bata em porções menores e segure a tampa com um pano.",
-  "Nunca molhe a base do motor. Limpe com pano úmido, com o aparelho fora da tomada.",
-  "Guarde a nota fiscal e teste o aparelho nos primeiros dias. Pelo Código de Defesa do Consumidor, compras pela internet podem ser devolvidas em até 7 dias após o recebimento."
- ],
- "faq": [
-  {
-   "q": "Qual o melhor liquidificador custo-benefício?",
-   "a": "Para a maioria das casas, o Philips Walita Série 5000 RI2242: 1200 W, jarra de 3 L, lâminas removíveis, nota 4,8 no Mercado Livre e 4,7 na Magazine Luiza. Se você só faz suco e vitamina, o Mondial Turbo Power L-99 custa bem menos e dá conta."
-  },
-  {
-   "q": "Quantos watts um liquidificador precisa ter para triturar gelo?",
-   "a": "Procure 1000 W ou mais e use a função pulsar com um pouco de líquido. Modelos de 500 a 600 W até quebram gelo em pequenas quantidades, mas forçam o motor."
-  },
-  {
-   "q": "Liquidificador com jarra de vidro é melhor?",
-   "a": "Depende do uso. Vidro não mancha, não guarda cheiro e lida melhor com preparos quentes, mas é pesado e quebra se cair. Plástico resistente, como o Tritan, é leve e seguro para o dia a dia, mas risca e pode manchar com o tempo."
-  },
-  {
-   "q": "Liquidificador é bivolt?",
-   "a": "Quase nunca. A maioria é vendida em 127 V ou em 220 V, e ligar na voltagem errada pode queimar o motor. Confira a tomada antes de comprar e escolha a versão certa no anúncio."
-  },
-  {
-   "q": "Qual liquidificador faz menos barulho?",
-   "a": "Não há dado público confiável para comparar as nossas escolhas. Na loja, compare o Selo Ruído, que classifica o aparelho de 1 (mais silencioso) a 5 (mais barulhento). Nos comentários que encontramos, o Philips Walita RI2242 recebe elogio por ser menos barulhento do que o esperado, mas isso não substitui uma medição."
-  },
-  {
-   "q": "Vale a pena pagar mais de mil reais em um liquidificador?",
-   "a": "Só para uso pesado e diário. Um modelo como o KitchenAid K400 entrega construção mais robusta e 5 anos de garantia, mas para vitamina, suco e sopa um liquidificador de 1200 W na faixa intermediária faz o mesmo trabalho."
-  },
-  {
-   "q": "Pode bater alimento quente no liquidificador?",
-   "a": "Pode, com cuidado. Espere amornar, encha no máximo até a metade, comece na velocidade mais baixa e segure a tampa com um pano. Jarra de vidro lida melhor com calor; em jarra de plástico, siga o limite de temperatura do manual."
-  },
-  {
-   "q": "Quanto tempo dura um liquidificador?",
-   "a": "Não há número oficial. O que mais encurta a vida do aparelho é usar além do tempo contínuo indicado no manual e forçar o motor com mistura muito densa. Lâminas removíveis e peças de reposição fáceis de achar, como jarra e borracha de vedação, ajudam a estender o uso."
-  }
- ],
- "upcoming": [
-  "Teste prático planejado: todas as escolhas com o mesmo roteiro (gelo, vitamina com fruta congelada e ruído medido com o mesmo aparelho e à mesma distância).",
-  "Vamos conferir na embalagem a classificação do Selo Ruído de cada escolha e o prazo de garantia do Philips Walita RI2242, que não confirmamos em fonte oficial.",
-  "Acompanhamos o Philips Walita RI2244 e o Britânia BLQ970 Turbo, que podem entrar no guia se conseguirmos confirmar ficha técnica e volume de avaliações."
- ],
- "sources": [
-  {
-   "label": "Mercado Livre: Philips Walita Série 5000 RI2242 3 L (nota)",
-   "url": "https://www.mercadolivre.com.br/liquidificador-serie-5000-ri2242-3l-preto-philips-walita-110v/p/MLB17852312",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Magazine Luiza: anúncios do Philips Walita RI2242 (nota e avaliações)",
-   "url": "https://www.magazineluiza.com.br/busca/ri2242",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Casas Bahia: ficha do Philips Walita Série 5000 RI2242 (jarra de 3 L em Tritan)",
-   "url": "https://www.casasbahia.com.br/liquidificador-philips-walita-serie-5000-ri2242-3l-12-velocidades-1200w/p/1562605083",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Buscapé: melhor liquidificador, modelos que mais valem a pena",
-   "url": "https://www.buscape.com.br/liquidificador/conteudo/melhor-liquidificador",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "AnalisaMelhor: análise do Philips Walita Série 5000 RI2242/90",
-   "url": "https://analisamelhor.com.br/revisao-liquidificador-philips-walita-serie-5000-problend-6-ri224290-1200w",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Mercado Livre: Mondial Turbo Power L-99 (nota e opiniões)",
-   "url": "https://www.mercadolivre.com.br/p/MLB15699907",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Reclame Aqui: Mondial Eletrodomésticos",
-   "url": "https://www.reclameaqui.com.br/empresa/mondial-eletrodomestico",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "ABC da Comunicação: Mondial vence o Prêmio Reclame Aqui 2026 (dezembro de 2026)",
-   "url": "https://www.abcdacomunicacao.com.br/?p=359980",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "AnalisaMelhor: melhor liquidificador custo-benefício (junho de 2026)",
-   "url": "https://analisamelhor.com.br/melhor-liquidificador-custo-beneficio",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Casa dos Eletrodomésticos: melhores liquidificadores",
-   "url": "https://www.casadoseletrodomesticos.com.br/melhores-liquidificadores/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Canaltech: review do KitchenAid K400",
-   "url": "https://canaltech.com.br/liquidificadores/analise/review-kitchenaid-k400-um-liquidificador-potente-e-resistente/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "RTINGS: KitchenAid K400 Blender Review",
-   "url": "https://www.rtings.com/blender/reviews/kitchenaid/k400",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Fast Shop: KitchenAid K400 Black Matte (ficha e peso)",
-   "url": "https://site.fastshop.com.br/liquidificador-k400-kitchenaid-black-matte---kua35ap-71989/p",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Canaltech: review do Britânia BLQ970 Turbo (e reviews relacionados do Mondial Turbo L900 e do Cadence Hit)",
-   "url": "https://canaltech.com.br/liquidificadores/analise/review-britania-blq970-turbo-liquidificador-com-bom-custo-beneficio/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Reclame Aqui: Newell Brands Brasil (Oster)",
-   "url": "https://www.reclameaqui.com.br/empresa/newell-brands-brasil-ltda/lista-reclamacoes/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Folha Vitória: melhores liquidificadores para comprar em 2026",
-   "url": "https://www.folhavitoria.com.br/viralizou/melhores-liquidificadores-para-comprar-em-2026-viral/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Governo Federal: autorização para uso do Selo Ruído (Inmetro e Ibama)",
-   "url": "https://www.gov.br/pt-br/servicos/obter-autorizacao-para-uso-do-selo-ruido",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Magazine Luiza: busca por L-99 (nota e avaliações do Mondial Turbo Power L-99 FB)",
-   "url": "https://www.magazineluiza.com.br/busca/l99/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Kimola: análise de avaliações de compradores do Mondial Turbo Power L-99",
-   "url": "https://kimola.com/reports/uncover-the-truth-mondial-liquidificador-turbo-power-review-analysis-amazon-pt-br-153583",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Magazine Luiza: listagem de liquidificadores (nota e avaliações do Mondial Turbo Glass L-1400 GI)",
-   "url": "https://m.magazineluiza.com.br/busca/liquidificador/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "AnalisaMelhor: análise do Mondial Turbo Glass L-1400 GI",
-   "url": "https://analisamelhor.com.br/revisao-mondial-turbo-glass-l-1400-gi",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Gazin: ficha do Mondial Turbo Glass L-1400 GI (garantia)",
-   "url": "https://www.gazin.com.br/produto/liquidificador-mondial-turbo-glass-l-1400-gi-22l-12-velocidades-1400w/7274/preto-inox/110-volts",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Casas Bahia: ficha do Mondial Turbo Power L-99 FB (potência, filtro e garantia)",
-   "url": "https://www.casasbahia.com.br/liquidificador-mondial-turbo-power-l-99-fb-550w-3-velocidades-preto-110v/p/50004213",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "AnalisaMelhor: análise do KitchenAid K400 KUA35AV",
-   "url": "https://analisamelhor.com.br/revisao-kitchenaid-k400-kua35av",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Tom's Guide: KitchenAid K400 review",
-   "url": "https://tomsguide.com/home/home-appliances/kitchenaid-k400-review",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Canaltech: review do Philco PH900 (desempenho e ruído medido)",
-   "url": "https://canaltech.com.br/liquidificadores/analise/review-philco-ph9000-liquidificador-basico-com-12-velocidades/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "AnalisaMelhor: análise do Oster 1400 Full OLIQ610",
-   "url": "https://analisamelhor.com.br/revisao-oster-oliq610-1400-full",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Magazine Luiza: Oster 1400 Full OLIQ610 (nota e avaliações)",
-   "url": "https://m.magazineluiza.com.br/liquidificador-oster-1400-full-oliq610-preto-15-velocidades-pulsar-1400w/p/021799000/ep/liqu/",
-   "asOf": "2026-12-22"
-  },
-  {
-   "label": "Brasil Engenharia: certificação do nível de ruído de eletrodomésticos (faixas do Selo Ruído)",
-   "url": "https://www.brasilengenharia.com/portal/noticias/noticias-da-engenharia/10195-tuev-rheinland-certifica-nivel-de-ruido-de-eletrodomesticos?format=pdf",
-   "asOf": "2026-12-22"
-  }
- ],
- "keywords": [
-  "melhor liquidificador",
-  "melhor liquidificador custo-benefício",
-  "melhor liquidificador 2026",
-  "qual liquidificador comprar",
-  "liquidificador philips walita ri2242",
-  "liquidificador mondial l-99",
-  "liquidificador com jarra de vidro",
-  "liquidificador para triturar gelo",
-  "liquidificador silencioso",
-  "liquidificador 127v ou 220v"
- ]
+  ],
+  "keywords": [
+    "melhor liquidificador",
+    "melhor liquidificador custo-benefício",
+    "melhor liquidificador 2026",
+    "qual liquidificador comprar",
+    "liquidificador philips walita ri2242",
+    "liquidificador mondial l-99",
+    "liquidificador com jarra de vidro",
+    "liquidificador para triturar gelo",
+    "liquidificador silencioso",
+    "liquidificador 127v ou 220v"
+  ]
 }
