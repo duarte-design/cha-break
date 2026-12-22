@@ -1,5 +1,5 @@
 // HTML templates. Every page is static HTML with relative links, so the site runs on any host.
-import { esc, inline, rel, fmtDate, fmtShortDate, fmtMoney, fmtInt, fmtDec, ROLE, consensus, affiliateUrl, storeLabel, daysBetween } from './lib.mjs';
+import { esc, inline, rel, fmtDate, fmtShortDate, fmtMoney, fmtInt, fmtDec, ROLE, consensus, affiliateUrl, offersWithSearch, storeLabel, daysBetween } from './lib.mjs';
 import { art, artKey, heroArt } from './icons.mjs';
 
 const P = (paras) => (paras || []).map((p) => `<p>${inline(p)}</p>`).join('');
@@ -132,11 +132,12 @@ const stamp = (g) => {
 };
 
 function buyButtons(pick, ctx, { primaryOnly = false } = {}) {
-  const offers = pick.offers || [];
+  const offers = offersWithSearch(pick, ctx.cfg);
   if (!offers.length) return `<p class="muted small">Sem loja verificada no momento.</p>`;
   const btn = (o, i) => {
     const where = `${storePrep(o.store)} ${storeLabel(o.store, ctx.cfg)}`;
-    return `<a class="${i === 0 ? 'btn btn-buy' : 'btn btn-alt'}" href="${esc(affiliateUrl(o, ctx.cfg))}" rel="sponsored nofollow noopener" target="_blank" data-store="${esc(o.store)}" data-pick="${esc(pick.id)}" aria-label="Ver ${esc(where)}: ${esc(pick.name)} (abre em nova aba)">Ver ${esc(where)}</a>`;
+    const verb = o.search ? 'Buscar' : 'Ver';
+    return `<a class="${i === 0 ? 'btn btn-buy' : 'btn btn-alt'}" href="${esc(affiliateUrl(o, ctx.cfg))}" rel="sponsored nofollow noopener" target="_blank" data-store="${esc(o.store)}" data-pick="${esc(pick.id)}"${o.search ? ' data-search="1"' : ''} aria-label="${verb} ${esc(where)}: ${esc(pick.name)} (abre em nova aba)">${verb} ${esc(where)}</a>`;
   };
   return `<div class="buy">${(primaryOnly ? offers.slice(0, 2) : offers).map(btn).join('')}</div>`;
 }

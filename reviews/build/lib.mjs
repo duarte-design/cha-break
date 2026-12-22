@@ -142,6 +142,23 @@ export function affiliateUrl(offer, cfg) {
   for (const [k, v] of Object.entries(a.params || {})) if (v) url.searchParams.set(k, v);
   return url.toString();
 }
+// Buy links for a pick: the verified offers first, then a store search for each big store that has no
+// verified product page yet (display.searchFallback). A search link is honest (the label says "Buscar")
+// and keeps a pick from being a dead end. Amazon search links carry the affiliate tag like any other.
+const SEARCH_URL = {
+  amazon: (q) => `https://www.amazon.com.br/s?k=${encodeURIComponent(q)}`,
+  mercadolivre: (q) => `https://lista.mercadolivre.com.br/${encodeURIComponent(q.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, ''))}`,
+};
+export function offersWithSearch(pick, cfg) {
+  const offers = [...(pick.offers || [])];
+  const q = String(pick.name || '').replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!q) return offers;
+  for (const store of cfg.display?.searchFallback || []) {
+    if (!SEARCH_URL[store] || offers.some((o) => o.store === store)) continue;
+    offers.push({ store, url: SEARCH_URL[store](q), search: true });
+  }
+  return offers;
+}
 export const storeLabel = (store, cfg) => cfg.affiliates?.[store]?.label || String(store).replace(/^./, (c) => c.toUpperCase());
 
 export function writeFile(outDir, rp, content) {

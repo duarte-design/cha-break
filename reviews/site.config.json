@@ -100,6 +100,10 @@
       "Amazon"
     ],
     "showPriceRanges": true,
+    "searchFallback": [
+      "amazon",
+      "mercadolivre"
+    ],
     "hideExpertScoresFrom": [
       "Proteste",
       "PROTESTE",
@@ -126,6 +130,7 @@
   "agents": {
     "model": "claude-opus-5-5",
     "autopublish": true,
+    "approveFirst": 5,
     "newGuidesPerWeek": 2,
     "refreshAfterDays": 45,
     "humanReview": [

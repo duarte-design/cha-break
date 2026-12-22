@@ -91,10 +91,21 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           MSG="Pente Fino: ${{ steps.pick.outputs.task }} $(date +%Y-%m-%d)"
           AUTO=$(node -p "require('./reviews/site.config.json').agents.autopublish !== false")
+          # The first N new guides go through a human before autopublish takes over (agents.approveFirst).
+          # The counter lives in the review PR itself, so it only goes up when the PR is merged.
+          FIRST=$(node -p "Number(require('./reviews/site.config.json').agents.approveFirst)||0")
+          DONE=$(node -p "try{Number(require('./reviews/content/approved-count.json').count)||0}catch(e){0}")
+          WHY="Guia de categoria sensível ou publicação automática desligada."
+          if [ "${{ steps.pick.outputs.task }}" = "novo-guia" ] && [ "$DONE" -lt "$FIRST" ]; then
+            AUTO=false
+            WHY="Guia $((DONE+1)) de $FIRST com aprovação humana antes da publicação automática."
+            echo "{\"count\": $((DONE+1))}" > reviews/content/approved-count.json
+            git add reviews/content/approved-count.json
+          fi
           if [ "${{ steps.run.outputs.review }}" = "true" ] || [ "$AUTO" != "true" ]; then
             BR="pentefino/revisao-$(date +%Y%m%d-%H%M)"
             git checkout -b "$BR" && git commit -m "$MSG" && git push origin "$BR"
-            gh pr create --base "$REF" --head "$BR" --title "$MSG (precisa de revisão humana)" --body "Guia de categoria sensível ou publicação automática desligada. Leia, confira as fontes e faça o merge para publicar."
+            gh pr create --base "$REF" --head "$BR" --title "$MSG (precisa de revisão humana)" --body "$WHY Leia, confira as fontes e faça o merge para publicar."
             # Tell the scheduled agents on the main branch to leave this guide alone while the PR is open.
             git checkout "$REF"
             SLUG="$PENDING_SLUG" node -e "const f='reviews/content/review-pending.json',fs=require('fs');const l=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):[];const s=process.env.SLUG;if(s&&!l.some(x=>x.slug===s))l.push({slug:s,since:new Date().toISOString().slice(0,10)});fs.writeFileSync(f,JSON.stringify(l,null,1)+'\n')"
