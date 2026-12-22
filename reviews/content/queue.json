@@ -132,7 +132,8 @@
   ],
   "season": "Outono e inverno",
   "testIdea": "Feijão, arroz, tempo até pressurizar.",
-  "status": "done"
+  "status": "hold",
+  "holdReason": "Rascunho checado em content/guides/_melhor-panela-de-pressao-eletrica.json. Produto de segurança: falta confirmar qual regra do Inmetro vale para panela elétrica e se os modelos têm certificação. Publicar só com revisão humana."
  },
  {
   "slug": "melhor-bebe-conforto",
