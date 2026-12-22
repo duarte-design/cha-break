@@ -76,7 +76,21 @@
         "Bateria da tela que dura pouco (TechTudo, 2026)"
       ],
       "reputation": null,
-      "offers": [],
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B0B5VZRSBW",
+          "url": "https://www.amazon.com.br/dp/B0B5VZRSBW"
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/motorola-vm483-baba-eletrnica-tela-28-lcd-com-zoom-digital-cor-branco/p/MLB26918236"
+        },
+        {
+          "store": "magalu",
+          "url": "https://m.magazineluiza.com.br/baba-eletronica-vm483-tela-2-8-lcd-c-zoom-digital-motorola/p/egkj7fcg5g/bb/bael/"
+        }
+      ],
       "melissa": {
         "tested": false
       }
@@ -133,6 +147,14 @@
           "store": "amazon",
           "asin": "B07XLML2YS",
           "url": "https://www.amazon.com.br/dp/B07XLML2YS"
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/tp-link-tapo-c200-cmera-de-seguranca-wifi-1080p-360-pantilt/p/MLB18593981"
+        },
+        {
+          "store": "kabum",
+          "url": "https://www.kabum.com.br/produto/543703/camera-de-seguranca-tp-link-tapo-c200-wi-fi-full-hd-branco-tapo-c200-br"
         }
       ],
       "melissa": {
@@ -176,7 +198,17 @@
       "expert": [],
       "complaints": [],
       "reputation": null,
-      "offers": [],
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B0DDZGB6W4",
+          "url": "https://www.amazon.com.br/dp/B0DDZGB6W4"
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/baba-eletronica-com-wifi-monitor-colorido-pip1510-motorola/up/MLBU1745592234"
+        }
+      ],
       "melissa": {
         "tested": false
       }
@@ -216,7 +248,17 @@
       "expert": [],
       "complaints": [],
       "reputation": null,
-      "offers": [],
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B0C2Z63CMP",
+          "url": "https://www.amazon.com.br/dp/B0C2Z63CMP"
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/baba-eletrnica-sem-fio-taktark-bm813-com-cmera-voltagem-branco/p/MLB36975512"
+        }
+      ],
       "melissa": {
         "tested": false
       }

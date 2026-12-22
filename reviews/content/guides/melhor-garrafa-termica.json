@@ -76,8 +76,17 @@
       "reputation": null,
       "offers": [
         {
+          "store": "amazon",
+          "asin": "B0BTHPZ9J4",
+          "url": "https://www.amazon.com.br/dp/B0BTHPZ9J4"
+        },
+        {
           "store": "kabum",
           "url": "https://www.kabum.com.br/produto/1012160/copo-termico-quencher-protour-stanley-ash-fade-1-18l-8661"
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/copo-termico-stanley-the-quencher-h20-flowstate-cor-rose-quartz-118l/p/MLB38611458"
         }
       ],
       "melissa": { "tested": false }
@@ -128,7 +137,12 @@
       ],
       "complaints": [],
       "reputation": null,
-      "offers": [],
+      "offers": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/garrafa-termica-de-aco-inoxidavel-coleman-freeflow-12l-cor-cinza/p/MLB28878221"
+        }
+      ],
       "melissa": { "tested": false }
     },
     {
@@ -174,7 +188,16 @@
         "Ampola de vidro que quebra com quedas ou pancadas, o defeito mais citado em garrafas desse tipo (guias de compra e relatos de compradores)"
       ],
       "reputation": null,
-      "offers": [],
+      "offers": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/garrafa-termica-termolar-magic-pump-1l-preta/p/MLB11571344"
+        },
+        {
+          "store": "magalu",
+          "url": "https://www.magazineluiza.com.br/garrafa-termica-1l-termolar-magic-pump/p/145615200/ud/gate/"
+        }
+      ],
       "melissa": { "tested": false }
     },
     {
@@ -226,8 +249,17 @@
       "reputation": null,
       "offers": [
         {
+          "store": "amazon",
+          "asin": "B0783R4XYZ",
+          "url": "https://www.amazon.com.br/dp/B0783R4XYZ"
+        },
+        {
           "store": "kabum",
           "url": "https://www.kabum.com.br/produto/1084112/copo-termico-com-tampa-inox-473ml-stanley"
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/copo-stanley-termico-de-cerveja-com-tampa-preto-473ml/p/MLB19599359"
         }
       ],
       "melissa": { "tested": false }

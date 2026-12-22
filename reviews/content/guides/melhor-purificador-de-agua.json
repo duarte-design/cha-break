@@ -74,6 +74,10 @@
         {
           "store": "magalu",
           "url": "https://www.magazineluiza.com.br/purificador-de-agua-consul-cpb34-as/p/010351000/ep/pams/"
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/purificador-de-agua-consul-branco-refrigerado-com-proteco-antibacterias-cpb34asvna-127v220v/p/MLB23463576"
         }
       ],
       "melissa": {
@@ -147,8 +151,17 @@
       },
       "offers": [
         {
+          "store": "amazon",
+          "asin": "B076FCGWQK",
+          "url": "https://www.amazon.com.br/dp/B076FCGWQK"
+        },
+        {
           "store": "mercadolivre",
           "url": "https://www.mercadolivre.com.br/purificador-de-agua-fr600-speciale-branco-ibbl/p/MLB22338049"
+        },
+        {
+          "store": "magalu",
+          "url": "https://www.magazineluiza.com.br/purificador-de-agua-ibbl-speciale-fr600-branco/p/hgg3e992d4/ep/papd/"
         }
       ],
       "melissa": {
@@ -199,7 +212,21 @@
         "url": "https://www.reclameaqui.com.br/empresa/electrolux/",
         "asOf": "2026-12-20"
       },
-      "offers": [],
+      "offers": [
+        {
+          "store": "amazon",
+          "asin": "B08X66RQ48",
+          "url": "https://www.amazon.com.br/dp/B08X66RQ48"
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/purificador-de-agua-gelada-fria-e-natural-eletrnico-placa-compacto-electrolux-pe12g-com-filtro-carvo-6-meses-ou-3000l-painel-touch-cinza-bivolt/p/MLB24804661"
+        },
+        {
+          "store": "magalu",
+          "url": "https://www.magazineluiza.com.br/purificador-de-agua-electrolux-de-mesa-cinza-acqua-pure4x-agua-gelada-e-natural-pe12g/p/010302900/ep/pams/"
+        }
+      ],
       "melissa": {
         "tested": false
       }

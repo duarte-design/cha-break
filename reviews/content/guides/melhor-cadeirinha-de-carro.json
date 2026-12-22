@@ -92,7 +92,12 @@
         "Não aceita instalação com o cinto do carro, só com ISOFIX (ficha técnica do fabricante)"
       ],
       "reputation": null,
-      "offers": [],
+      "offers": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/cadeira-para-auto-joie-i-spin-360/p/MLB40690942"
+        }
+      ],
       "melissa": {
         "tested": false
       }
