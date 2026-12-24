@@ -362,13 +362,13 @@
   "category": "casa",
   "priority": 30,
   "keywords": [
-   "melhor protetor solar infantil",
-   "protetor solar para bebê",
-   "protetor solar infantil fps 50"
+   "melhor aspirador robô",
+   "aspirador robô custo-benefício",
+   "robô aspirador que passa pano"
   ],
-  "season": "Dez a fev",
-  "testIdea": "Textura, mancha branca, aceitação no uso. FPS só de testes de laboratório.",
-  "status": "queued",
+  "season": "Ano todo",
+  "testIdea": "Tapete, pelo de animal, cantos, ruído, tempo até voltar à base.",
+  "status": "done",
   "notes": "Reescrever do zero. Revisão de 23/12/2026: nenhuma nota de loja confirmada (0 avaliações somadas), Roborock S8 e S8 MaxV Ultra parecem só importados, o E10 ficou mais caro que o S20 e o teste que sustentava o S8 não foi reconfirmado. Candidatos: Xiaomi S40 e S40C, KaBuM! Smart 700, Roborock Q10. Rascunho antigo em content/guides/_melhor-aspirador-robo.json."
  }
 ]
