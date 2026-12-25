@@ -370,5 +370,19 @@
   "testIdea": "Tapete, pelo de animal, cantos, ruído, tempo até voltar à base.",
   "status": "done",
   "notes": "Reescrever do zero. Revisão de 23/12/2026: nenhuma nota de loja confirmada (0 avaliações somadas), Roborock S8 e S8 MaxV Ultra parecem só importados, o E10 ficou mais caro que o S20 e o teste que sustentava o S8 não foi reconfirmado. Candidatos: Xiaomi S40 e S40C, KaBuM! Smart 700, Roborock Q10. Rascunho antigo em content/guides/_melhor-aspirador-robo.json."
+ },
+ {
+  "slug": "melhor-cadeirinha-de-carro",
+  "title": "A melhor cadeirinha de carro",
+  "category": "bebe-e-criancas",
+  "priority": 25,
+  "keywords": [
+   "melhor cadeirinha de carro",
+   "cadeirinha 360 isofix"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Instalação em dois carros, ajuste do cinto, giro com a criança.",
+  "status": "hold",
+  "holdReason": "Rascunho revisado em 25/12/2026 em content/guides/_melhor-cadeirinha-de-carro.json. Produto de segurança, só com revisão humana. Falta: confirmar registro no Inmetro da Joie i-Spin 360 e da Maxi-Cosi Pearl 360 Pro (etiqueta ou base do Inmetro); a nota PESRI da Joie não foi reconfirmada; Pearl 360 Pro sem preço no Brasil e com ressalva do ADAC 2023 sobre o tecido do Pebble 360 Pro; nenhuma nota de loja fixada em página de produto."
  }
 ]
