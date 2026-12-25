@@ -384,5 +384,20 @@
   "testIdea": "Instalação em dois carros, ajuste do cinto, giro com a criança.",
   "status": "hold",
   "holdReason": "Rascunho revisado em 25/12/2026 em content/guides/_melhor-cadeirinha-de-carro.json. Produto de segurança, só com revisão humana. Falta: confirmar registro no Inmetro da Joie i-Spin 360 e da Maxi-Cosi Pearl 360 Pro (etiqueta ou base do Inmetro); a nota PESRI da Joie não foi reconfirmada; Pearl 360 Pro sem preço no Brasil e com ressalva do ADAC 2023 sobre o tecido do Pebble 360 Pro; nenhuma nota de loja fixada em página de produto."
+ },
+ {
+  "slug": "melhor-baba-eletronica",
+  "title": "A melhor babá eletrônica",
+  "category": "bebe-e-criancas",
+  "priority": 29,
+  "keywords": [
+   "melhor babá eletrônica",
+   "babá eletrônica com câmera",
+   "babá eletrônica sem wi-fi"
+  ],
+  "season": "Ano todo",
+  "testIdea": "Alcance entre cômodos, bateria numa noite, visão noturna.",
+  "status": "queued",
+  "notes": "Reescrever. Revisão de 25/12/2026: TakTark BM813 ficou mais cara que a VM483 (candidatas mais baratas: TakTark BM612 e BM603); Motorola PIP1510 sem preço visível e talvez só importada; VM483 com bateria de cerca de 1h30 de tela e nota 3,9 na Magalu. Manter Tapo C200 como opção barata. O guia atual segue no ar com as ressalvas escritas."
  }
 ]
