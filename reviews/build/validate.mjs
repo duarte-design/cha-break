@@ -115,16 +115,19 @@ export function validateAll(guides = loadGuides()) {
 
 // CLI
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const files = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  const strict = args.includes('--strict'); // avisos também reprovam
+  const files = args.filter((a) => !a.startsWith('--'));
   const guides = files.length ? files.map((f) => ({ ...JSON.parse(fs.readFileSync(f, 'utf8')), _file: f })) : loadGuides();
   const report = validateAll(guides);
   let bad = 0;
   for (const r of report) {
-    const mark = r.errors.length ? 'FALHOU' : 'ok';
+    const failed = r.errors.length || (strict && r.warnings.length);
+    const mark = failed ? 'FALHOU' : 'ok';
     console.log(`${mark.padEnd(6)} ${r.file}`);
     r.errors.forEach((e) => console.log(`   erro: ${e}`));
     r.warnings.forEach((w) => console.log(`   aviso: ${w}`));
-    if (r.errors.length) bad++;
+    if (failed) bad++;
   }
   process.exit(bad ? 1 : 0);
 }
