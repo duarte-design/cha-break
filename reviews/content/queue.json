@@ -426,7 +426,7 @@
   ],
   "season": "Ano todo",
   "testIdea": "Vazão, temperatura da água gelada, troca do refil.",
-  "status": "queued",
+  "status": "done",
   "priority": 30,
   "notes": "Reescrever do zero (auditoria de 27/12/2026). Erro factual: vida do refil do Consul CPB34AS é 1.500 L nas lojas, não 3.750 L, o que dobra o custo anual. Notas do Reclame Aqui desatualizadas, preço do refil Electrolux errado, certificação Inmetro por modelo sem fonte, regra do Inmetro pode ter mudado (Portaria 188/2026). Não usar avaliações da Amazon como fonte. Rascunho antigo em content/guides/_melhor-purificador-de-agua.json."
  },
