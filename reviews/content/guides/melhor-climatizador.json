@@ -6,12 +6,12 @@
   "metaDescription": "Climatizador só refresca de verdade em ar seco. Veja quando ele funciona, quando um ventilador basta e os 3 modelos que mais se sustentam nos dados.",
   "dek": "Em clima seco, um bom climatizador refresca gastando quase o mesmo que um ventilador. Em clima úmido, ele vira um ventilador caro que deixa o quarto abafado.",
   "published": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-30",
   "status": "analisado",
   "readingMinutes": 12,
-  "bottomLine": "Antes de escolher o modelo, olhe o clima: climatizador resfria por evaporação de água e perde força quando a umidade do ar passa de 60% a 70%. Se você mora no litoral ou em região de verão abafado, compre um ventilador (ou junte dinheiro para um ar-condicionado) e não um climatizador. Se o seu calor é seco, o Midea Liva AKAF é a escolha mais segura: 60 W, reservatório de 7 litros nominais e nota 4,8 em 4.901 opiniões no Mercado Livre. O Mondial Fresh Air CL-03 só compensa por até R$ 400 e para uso bem de perto; para sala de 10 a 20 m², o Ventisol CLIN16 de 16 litros tem vazão anunciada de 1.100 m³/h, cerca de três vezes a do Midea.",
-  "reviewsAnalyzed": 7931,
-  "sourcesCount": 36,
+  "bottomLine": "Antes de escolher o modelo, olhe o clima: climatizador resfria por evaporação de água e perde força quando a umidade do ar passa de 60% a 70%. Se você mora no litoral ou em região de verão abafado, compre um ventilador (ou junte dinheiro para um ar-condicionado) e não um climatizador. Se o seu calor é seco, o Midea Liva AKAF é a escolha com mais evidência a favor: 60 W, reservatório de 7 litros nominais e nota 4,7 em 1.075 opiniões no Mercado Livre, a menor das capturas que vimos da página (a maior mostrava 4,8 em 4.901). A ressalva é a marca: a Midea do Brasil aparece com nota 5,4/10 e reputação Ruim no Reclame Aqui. O Mondial Fresh Air CL-03 só compensa por até R$ 400 e para uso bem de perto; para sala de 10 a 20 m², o Ventisol CLIN16 de 16 litros tem vazão anunciada de 1.100 m³/h, cerca de três vezes a do Midea.",
+  "reviewsAnalyzed": 4274,
+  "sourcesCount": 41,
   "picks": [
     {
       "id": "midea-liva-akaf",
@@ -19,25 +19,26 @@
       "name": "Midea Liva AKAF1 (127 V) ou AKAF2 (220 V)",
       "brand": "Midea",
       "model": "AKAF1 / AKAF2",
-      "summary": "O climatizador doméstico mais bem avaliado por quem comprou, silencioso para dormir e com consumo de ventilador pequeno.",
+      "summary": "O climatizador doméstico com as notas de compradores mais altas entre os que analisamos, descrito como silencioso pelo AnalisaMelhor e com 60 W de potência.",
       "why": [
-        "Entre os climatizadores residenciais à venda no Brasil em dezembro de 2026, o Midea Liva é o que reúne mais evidência a favor. A página do produto no Mercado Livre mostrava nota 4,8 em 4.901 opiniões e mais de 10 mil vendas, e uma página de busca do Magalu exibia a versão de 220 V com nota 4,6 em 906 avaliações. Nenhum outro modelo que analisamos tem tanto volume de compradores satisfeitos em duas lojas diferentes.",
+        "Entre os climatizadores residenciais à venda no Brasil em dezembro de 2026, o Midea Liva é o que reúne mais evidência a favor. Na busca de 30/12/2026, as capturas da página do produto no Mercado Livre divergiam: a mais baixa mostrava nota 4,7 em 1.075 opiniões, outra 4,7 em 2.304, e a mais alta 4,8 em 4.901 opiniões, com mais de 10 mil vendas. Ficamos com a mais baixa. No Magalu, a página do AKAF1 exibia nota 4,6 em 1.075 avaliações. É o único modelo deste guia com nota conferida em página de produto de duas lojas diferentes.",
         "O AnalisaMelhor, que publicou várias análises do aparelho em 2026 e o indica como melhor opção para quarto, destaca o funcionamento silencioso e a limpeza simples. A ficha reproduzida pelo site aponta 60 W de potência e vazão de 370 m³/h (outra página do mesmo site fala em 360 m³/h). Em oito horas por noite, 60 W somam perto de 14 kWh por mês, uma fração do consumo de qualquer ar-condicionado.",
         "Os defeitos são conhecidos. O reservatório é anunciado com 7 litros, mas o AnalisaMelhor e a ficha da Casas Bahia indicam cerca de 4,5 litros úteis, e o volume cai para perto de 4 litros quando as caixas de gelo reutilizável estão dentro. Segundo o AnalisaMelhor, não há bocal de abastecimento na parte de cima, o que obriga a puxar a gaveta do tanque. E, como todo climatizador, ele não gela o cômodo: entrega uma brisa mais fresca, não efeito de ar-condicionado."
       ],
       "goodFor": "Para quarto ou escritório de quem mora em região de calor seco e quer algo mais fresco que um ventilador sem instalar ar-condicionado.",
       "pros": [
-        "Nota 4,8 em 4.901 opiniões no Mercado Livre e 4,6 em 906 avaliações no Magalu",
+        "Nota 4,7 em 1.075 opiniões no Mercado Livre (menor captura da página; a maior mostrava 4,8 em 4.901) e 4,6 em 1.075 avaliações no Magalu",
         "60 W de potência, consumo parecido com o de um ventilador pequeno",
         "Indicado pelo AnalisaMelhor como a melhor opção para quarto, pelo silêncio e pela limpeza simples",
-        "Vendido em várias lojas grandes, nas versões de 127 V e de 220 V"
+        "Vendido na loja da Midea e em várias lojas grandes, nas versões de 127 V e de 220 V"
       ],
       "cons": [
         "Volume útil de água de cerca de 4,5 litros, abaixo dos 7 litros anunciados",
         "Sem abastecimento superior: é preciso puxar o reservatório para completar a água",
         "Não é bivolt; é preciso escolher AKAF1 (127 V) ou AKAF2 (220 V)",
         "Em dia úmido funciona só como ventilador e ainda umedece o ar",
-        "Não encontramos medição independente de ruído em decibéis nem de queda de temperatura"
+        "Não encontramos medição independente de ruído em decibéis nem de queda de temperatura",
+        "A Midea do Brasil tem nota 5,4/10 e reputação Ruim no Reclame Aqui (junho a novembro de 2026)"
       ],
       "specs": {
         "Reservatório": "7 L nominais (cerca de 4,5 L úteis, segundo análise publicada)",
@@ -49,15 +50,15 @@
         "Garantia": "12 meses, segundo os anúncios da Casas Bahia e do Kabum"
       },
       "price": {
-        "min": 521.55,
-        "max": 589,
-        "asOf": "2026-12-22",
-        "note": "Faixa exibida nas páginas da Midea (R$ 521,55 no Pix), do Magalu (R$ 569) e da Casas Bahia (R$ 589) que apareceram na busca em 22/12/2026. Em anúncios de vendedores do Mercado Livre o mesmo aparelho aparecia de cerca de R$ 795 a mais de R$ 1.000; compare antes de fechar."
+        "min": 429,
+        "max": 609,
+        "asOf": "2026-12-30",
+        "note": "Faixa das capturas que apareceram na busca de 30/12/2026, que não trazem data e divergem entre si. Na loja da Midea, R$ 609 no Pix para o AKAF1 e para o AKAF2, e R$ 521,55 e R$ 549 em outras capturas; no Magalu, R$ 599; na Casas Bahia, R$ 589 em uma captura, R$ 429 em outra e sem estoque em uma terceira. Fora da faixa, o Kabum mostrava o AKAF1 por R$ 839 a R$ 939 e anúncios de vendedores do Mercado Livre iam de R$ 799,90 a R$ 1.097. Confirme o valor na página antes de fechar."
       },
       "consensus": {
         "sources": [
-          { "name": "Mercado Livre", "rating": 4.8, "count": 4901, "url": "https://www.mercadolivre.com.br/p/MLB15458887", "asOf": "2026-12-22" },
-          { "name": "Magalu", "rating": 4.6, "count": 906, "url": "https://m.magazineluiza.com.br/busca/midea+akaf+220v", "asOf": "2026-12-22" }
+          { "name": "Mercado Livre", "rating": 4.7, "count": 1075, "url": "https://www.mercadolivre.com.br/p/MLB15458887", "asOf": "2026-12-30" },
+          { "name": "Magalu", "rating": 4.6, "count": 1075, "url": "https://www.magazineluiza.com.br/climatizador-de-ar-midea-frio-umidificador-3-velocidades-akaf1/p/020489000/ar/arcl/", "asOf": "2026-12-30" }
         ]
       },
       "expert": [
@@ -76,14 +77,23 @@
       ],
       "complaints": [
             "Reservatório que rende menos do que os 7 litros anunciados, principalmente com as caixas de gelo dentro (AnalisaMelhor)",
-        "Abastecimento pouco prático, sem entrada de água pela parte de cima, e gaveta do tanque de manuseio travado (AnalisaMelhor)"
+        "Abastecimento pouco prático, sem entrada de água pela parte de cima, e gaveta do tanque de manuseio travado (AnalisaMelhor)",
+        "Parte dos compradores diz que o nível de ruído poderia ser menor (resumo das avaliações na página do AKAF1 no Magalu, visto em 30/12/2026)"
       ],
-      "reputation": null,
+      "reputation": {
+        "source": "Reclame Aqui",
+        "brand": "Midea do Brasil",
+        "score": "5,4/10",
+        "label": "Ruim, período de 01/06/2026 a 30/11/2026",
+        "url": "https://www.reclameaqui.com.br/empresa/midea/",
+        "asOf": "2026-12-30"
+      },
       "offers": [
         { "store": "mercadolivre", "url": "https://www.mercadolivre.com.br/p/MLB15458887" },
-        { "store": "magalu", "url": "https://www.magazineluiza.com.br/busca/midea+akaf/" },
+        { "store": "magalu", "url": "https://www.magazineluiza.com.br/climatizador-de-ar-midea-frio-umidificador-3-velocidades-akaf1/p/020489000/ar/arcl/" },
         { "store": "casasbahia", "url": "https://www.casasbahia.com.br/climatizador-de-ar-frio-midea-branco-akaf1-127v/p/1576052210" },
-        { "store": "kabum", "url": "https://www.kabum.com.br/produto/267343/climatizador-de-ar-frio-midea-branco-akaf1-127v" }
+        { "store": "kabum", "url": "https://www.kabum.com.br/produto/267343/climatizador-de-ar-frio-midea-branco-akaf1-127v" },
+        { "store": "loja", "url": "https://www.midea.com.br/climatizador-de-ar-frio-midea-branco/p" }
       ],
       "melissa": { "tested": false }
     },
@@ -93,9 +103,9 @@
       "name": "Mondial Fresh Air CL-03",
       "brand": "Mondial",
       "model": "CL-03",
-      "summary": "O mais barato que ainda traz controle remoto e timer, mas só refresca quem fica bem perto dele.",
+      "summary": "Modelo de entrada com controle remoto e timer, que só compensa em promoção e só refresca quem fica bem perto dele.",
       "why": [
-        "O CL-03 é um dos climatizadores mais simples e baratos do país, e é o único desta lista com teste publicado pelo Canaltech, feito há cerca de três anos. O veredito de lá serve de régua: controle remoto, timer e modo econômico contam a favor, o desempenho baixo conta contra, e a recomendação vale só para ambientes pequenos e se o preço ficar em até R$ 400.",
+        "O CL-03 é, segundo o Canaltech, um dos climatizadores mais simples e baratos do país, e é o único desta lista com teste publicado pelo Canaltech, feito há cerca de três anos. O veredito de lá serve de régua: controle remoto, timer e modo econômico contam a favor, o desempenho baixo conta contra, e a recomendação vale só para ambientes pequenos e se o preço ficar em até R$ 400.",
         "No mesmo teste, o aparelho consumiu 0,108 kWh em duas horas na potência máxima, com resfriamento e oscilação ligados. É consumo de ventilador. A temperatura do ambiente não caiu durante o teste, e a umidade subiu de 53% para 62%. O AnalisaMelhor acrescenta dois limites práticos: em cômodos acima de 12 m² ele frustra, e o reservatório de 3,2 litros não dura uma noite inteira, o que obriga a repor água de madrugada.",
         "Por isso a indicação vem com condição. Se você quer experimentar um climatizador gastando pouco, para usar a cerca de um metro, na mesa de trabalho ou ao lado da cama, ele cumpre. Se a ideia é refrescar um quarto inteiro, um bom ventilador de 40 cm custa menos e venta mais."
       ],
@@ -104,7 +114,7 @@
         "Um dos mais baratos da categoria, com controle remoto e timer de até 7h30",
         "Consumo medido pelo Canaltech de 0,108 kWh em duas horas na potência máxima",
         "Compacto, pensado para cômodos pequenos",
-        "Mondial tem nota 9,4/10 e reputação RA1000 no Reclame Aqui (março a agosto de 2026)"
+        "Mondial tem nota 9,3/10 e reputação RA1000 no Reclame Aqui (maio a outubro de 2026)"
       ],
       "cons": [
         "Desempenho baixo no teste do Canaltech: a temperatura do ambiente não caiu e a umidade subiu de 53% para 62%",
@@ -119,13 +129,13 @@
         "Velocidades": "3",
         "Funções": "ventilar, umidificar e climatizar (só frio)",
         "Voltagem": "127 V ou 220 V; não é bivolt",
-        "Garantia": "não informado"
+        "Garantia": "12 meses, segundo anúncios da Fast Shop e do Magalu"
       },
       "price": {
-        "min": 429.9,
+        "min": 368.91,
         "max": 599.9,
-        "asOf": "2026-12-22",
-        "note": "Valores exibidos pela Fast Shop (à vista no Pix e preço cheio) na busca de 22/12/2026; um vendedor parceiro na mesma loja mostrava R$ 368,91 no Pix pela versão de 127 V. O Canaltech só recomenda o modelo por até R$ 400, então vale esperar promoção."
+        "asOf": "2026-12-30",
+        "note": "Valores das páginas da Fast Shop que apareceram na busca de 30/12/2026, sem data na captura: a versão de 127 V por R$ 429,90, ou R$ 368,91 no Pix, e outro anúncio da mesma loja por R$ 599,90, ou R$ 429,90 no Pix. No Mercado Livre, anúncios da versão de 220 V iam de cerca de R$ 409 a R$ 490, e um anúncio de 220 V no Magalu mostrava R$ 629,90. A Americanas e a Telhanorte exibiam o modelo sem estoque. Só o menor preço fica abaixo dos R$ 400 que o Canaltech usa como limite, e a faixa se sobrepõe à do Midea Liva (R$ 429 a R$ 609): pelo preço cheio, o CL-03 não sai mais barato que a escolha principal."
       },
       "consensus": { "sources": [] },
       "expert": [
@@ -150,44 +160,44 @@
       "reputation": {
         "source": "Reclame Aqui",
         "brand": "Mondial",
-        "score": "9,4/10",
-        "label": "RA1000, período de 01/03/2026 a 31/08/2026",
+        "score": "9,3/10",
+        "label": "RA1000, período de 01/05/2026 a 31/10/2026",
         "url": "https://www.reclameaqui.com.br/empresa/mondial-eletrodomestico",
-        "asOf": "2026-12-22"
+        "asOf": "2026-12-30"
       },
       "offers": [
         { "store": "fastshop", "url": "https://site.fastshop.com.br/climatizador-mondial-fresh-air-cl-03-branco-preto-127v-162310/p" },
-        { "store": "mercadolivre", "url": "https://lista.mercadolivre.com.br/climatizador-mondial-fresh-air-cl-03" },
-        { "store": "magalu", "url": "https://www.magazineluiza.com.br/busca/climatizador+mondial+cl-03/" }
+        { "store": "mercadolivre", "url": "https://www.mercadolivre.com.br/climatizador-mondial-fresh-air-cl-03-cor-brancopreto-127v/p/MLB15457953" },
+        { "store": "magalu", "url": "https://www.magazineluiza.com.br/climatizador-de-ar-mondial-frio-circulador-umidificador-3-velocidades-cl-03/p/024000200/ar/arcl/" }
       ],
       "melissa": { "tested": false }
     },
     {
       "id": "ventisol-clin16",
-      "role": "upgrade",
+      "role": "also-great",
       "name": "Ventisol CLIN16 (16 litros)",
       "brand": "Ventisol",
       "model": "CLIN16-01 / CLIN16-02",
-      "summary": "Para sala ou quarto grande em clima seco: vazão anunciada de 1.100 m³/h e tanque de 16 litros que atravessa a noite.",
+      "summary": "Para sala ou quarto grande em clima seco: vazão anunciada de 1.100 m³/h e tanque de 16 litros que, pela conta do consumo informado pelas lojas, rende de 5 a 16 horas.",
       "why": [
         "Climatizador pequeno refresca uma pessoa; para refrescar um cômodo é preciso mover muito mais ar. O Ventisol CLIN16 é o degrau acima entre os modelos residenciais fáceis de achar: as fichas publicadas pelas lojas indicam 130 W e área indicada de 10 a 20 m², e os anúncios da versão de 220 V informam vazão de 1.100 m³/h, cerca de três vezes a do Midea Liva.",
-        "O reservatório de 16 litros resolve a principal queixa dos modelos compactos. Com o consumo de água informado pelas lojas, de 1 a 3 litros por hora, a conta dá de 5 a 16 horas sem reabastecer. No Magalu, a página do produto mostrava nota 4,5 em 2.124 avaliações, com 117 notas de uma estrela, um volume alto para a categoria.",
+        "O reservatório de 16 litros resolve a principal queixa dos modelos compactos. Com o consumo de água informado pelas lojas, de 1 a 3 litros por hora, a conta dá de 5 a 16 horas sem reabastecer. No Magalu, a página do produto mostrava em 22/12/2026 nota 4,5 em 2.124 avaliações, com 117 notas de uma estrela, um volume alto para a categoria. Na busca de 30/12/2026 não conseguimos rever esse número na mesma página; outras páginas do Magalu para o CLIN16 também exibiam nota 4,5, com contagens diferentes.",
         "As ressalvas: não encontramos teste independente deste modelo, então vazão e área são números de fabricante. Ele é maior, mais pesado de mover com o tanque cheio e gasta mais que o dobro de energia do Midea, embora 130 W ainda seja pouco. E a regra do clima vale em dobro: um aparelho que evapora até 3 litros de água por hora em quarto fechado e úmido piora o abafamento."
       ],
       "goodFor": "Para sala ou quarto de 10 a 20 m² em região de calor seco, com janela ou porta aberta para o ar circular.",
       "pros": [
         "Vazão anunciada de 1.100 m³/h, cerca de três vezes a do Midea Liva",
         "Reservatório de 16 litros, que pela conta do consumo informado rende de 5 a 16 horas",
-        "Nota 4,5 em 2.124 avaliações no Magalu",
-        "Ventisol tem nota 8,8/10 no Reclame Aqui (fevereiro a julho de 2026)"
+        "Nota 4,5 em 2.124 avaliações no Magalu (vista em 22/12/2026)",
+        "Ventisol tem nota 9,0/10 e reputação máxima no Reclame Aqui (junho a novembro de 2026)"
       ],
       "cons": [
         "Sem teste independente publicado: vazão e área indicada são dados de fabricante",
-        "117 avaliações de uma estrela no Magalu; há queixas sobre tamanho real menor do que o esperado",
+        "117 avaliações de uma estrela no Magalu em 22/12/2026; há queixas sobre tamanho real menor do que o esperado",
         "Garantia informada de formas diferentes conforme a loja",
         "Volumoso e pesado com o tanque cheio",
         "Várias versões e voltagens (CLIN16-01, CLIN16-02), o que pede atenção ao anúncio",
-        "Não conseguimos confirmar preço atual"
+        "A versão de 220 V aparecia mais cara que a de 127 V nas capturas de 30/12/2026: R$ 501,50 em anúncio da Casas Bahia e de R$ 879 a R$ 927 no Ponto Frio"
       ],
       "specs": {
         "Reservatório": "16 L",
@@ -196,9 +206,14 @@
         "Velocidades": "3",
         "Funções": "ventilar, climatizar, umidificar, filtrar e circular o ar (5 em 1 na maioria das lojas; o Kabum lista 3 em 1)",
         "Voltagem": "127 V (também anunciado como 110 V) ou 220 V; não é bivolt",
-        "Garantia": "as lojas divergem: 12 meses na página do Magalu, 3 meses em anúncio do Kabum"
+        "Garantia": "as lojas divergem: 12 meses na página do Magalu e em anúncio da Casas Bahia; o anúncio do Kabum cita 12 meses e também 3 meses de garantia do fornecedor"
       },
-      "price": null,
+      "price": {
+        "min": 384.15,
+        "max": 579.9,
+        "asOf": "2026-12-30",
+        "note": "Faixa das capturas de 30/12/2026 para as versões de 110 V e 127 V, sem data na captura: R$ 384,15 em anúncio de 110 V da Casas Bahia, R$ 409 no Pix no Kabum, R$ 429,90 (R$ 408,40 no Pix) em outro anúncio da Casas Bahia e R$ 579,90 no Pix em outro anúncio do Kabum. A versão de 220 V aparecia por R$ 501,50 na Casas Bahia e de R$ 879 a R$ 927 no Ponto Frio. Nessas capturas, o CLIN16 de 127 V ficava na mesma faixa do Midea Liva ou abaixo dela. Confirme a voltagem e o valor na página."
+      },
       "consensus": {
         "sources": [
           { "name": "Magalu", "rating": 4.5, "count": 2124, "url": "https://www.magazineluiza.com.br/climatizador-ar-frio-portatil-umidificador-16-litros-220v-ventisol/p/bf700bfh5e/ar/arcl/", "asOf": "2026-12-22" }
@@ -207,15 +222,16 @@
       "expert": [],
       "complaints": [
         "Aparelho menor ou mais baixo do que o comprador imaginava pela descrição do anúncio (avaliações no Magalu e na Loja do Mecânico)",
+        "Barulho que aumenta com a velocidade, a queixa mais recorrente nas avaliações do CLIN16 no Magalu vistas em 30/12/2026, além de relatos de pouco resfriamento e de vazamento de água",
         "Reparos em garantia e assistência técnica que demoram ou não resolvem, em reclamações sobre a marca em geral (Reclame Aqui)"
       ],
       "reputation": {
         "source": "Reclame Aqui",
         "brand": "Ventisol",
-        "score": "8,8/10",
-        "label": "reputação máxima, período de 01/02/2026 a 31/07/2026",
-        "url": "https://www.reclameaqui.com.br/empresa/ventisol/lista-reclamacoes/",
-        "asOf": "2026-12-22"
+        "score": "9,0/10",
+        "label": "reputação máxima, período de 01/06/2026 a 30/11/2026",
+        "url": "https://www.reclameaqui.com.br/empresa/ventisol/",
+        "asOf": "2026-12-30"
       },
       "offers": [
         { "store": "magalu", "url": "https://www.magazineluiza.com.br/climatizador-ar-frio-portatil-umidificador-16-litros-220v-ventisol/p/bf700bfh5e/ar/arcl/" },
@@ -241,8 +257,8 @@
   ],
   "howWeAnalyzed": [
     "Este guia ainda não inclui teste prático da equipe: ele reúne o que já foi publicado. Lemos as três análises de climatizadores do Canaltech (Mondial Fresh Air CL-03, Britânia BCL01F e Ventisol Nobille CLM10), publicadas há cerca de três anos, que informam consumo em duas horas de uso e avaliam desempenho, as análises e comparativos do AnalisaMelhor publicados em 2026, as fichas e análises do Buscapé e textos técnicos sobre resfriamento evaporativo da Embrapa, da Universidade de Brasília e da Abrava.",
-    "Somamos 7.931 avaliações de clientes: 4.901 do Midea Liva no Mercado Livre, 906 do mesmo modelo no Magalu e 2.124 do Ventisol CLIN16 no Magalu, todas consultadas em 22 de dezembro de 2026. Não usamos nota, contagem nem preço da Amazon. Para o Mondial CL-03 não conseguimos ler uma nota de loja que pudéssemos publicar, por isso o quadro dele fica sem esse dado.",
-    "Onde as fontes divergem, dizemos. O reservatório do Midea aparece com 7 litros, 6 litros e 4,5 litros conforme a página; não conseguimos confirmar a nota da Midea no Reclame Aqui, então deixamos a reputação da marca em branco. A garantia do Ventisol CLIN16 também muda conforme a loja. Vazão, área indicada e autonomia são números de fabricante ou de loja, não medições independentes. Onde falta dado, escrevemos não informado."
+    "Somamos 4.274 avaliações de clientes: 1.075 do Midea Liva no Mercado Livre e 1.075 do mesmo modelo no Magalu, revistas em 30 de dezembro de 2026, e 2.124 do Ventisol CLIN16 no Magalu, vistas em 22 de dezembro de 2026. Na revisão de 30 de dezembro, feita por resultados de busca, as capturas da página do Midea no Mercado Livre mostravam de 1.075 a 4.901 opiniões; contamos a menor. Não usamos nota, contagem nem preço da Amazon. Para o Mondial CL-03 não conseguimos ler uma nota de loja que pudéssemos publicar, por isso o quadro dele fica sem esse dado.",
+    "Onde as fontes divergem, dizemos. O reservatório do Midea aparece com 7 litros, 6 litros e 4,5 litros conforme a página; a nota da Midea no Reclame Aqui vem do perfil Midea do Brasil (5,4/10, Ruim, de junho a novembro de 2026), lido em resultado de busca. A garantia do Ventisol CLIN16 também muda conforme a loja. Vazão, área indicada e autonomia são números de fabricante ou de loja, não medições independentes. Onde falta dado, escrevemos não informado."
   ],
   "sections": [
     {
@@ -283,7 +299,7 @@
   "competition": [
     { "name": "Britânia BCL01F", "why": "É barato, mas no teste do Canaltech não conseguiu baixar a temperatura do ambiente e só refrescou quem estava muito perto. O veículo o indica apenas para quem é pouco exigente e tem cômodo pequeno. O consumo medido em duas horas foi parecido com o do Mondial CL-03 (0,113 kWh contra 0,108 kWh)." },
     { "name": "Ventisol Nobille CLM10", "why": "Recebeu análise positiva do Canaltech, com boa vazão e tanque de 10 litros, apesar do reservatório fixo que dificulta a lavagem. Nem ele baixou a temperatura do ambiente no teste. Ficou de fora porque não encontramos anúncio com preço atual na busca de dezembro de 2026." },
-    { "name": "Mondial Fresh Air CL-07L", "why": "Tem 7 litros, 90 W e timer de 12 horas, e aparecia em várias lojas por cerca de R$ 411 a R$ 461. Não entrou porque não encontramos teste publicado nem nota de clientes que pudéssemos conferir." },
+    { "name": "Mondial Fresh Air CL-07L", "why": "Tem 7 litros, 90 W e timer de 12 horas, e em 22/12/2026 aparecia em várias lojas por cerca de R$ 411 a R$ 461. Não entrou porque não encontramos teste publicado nem nota de clientes que pudéssemos conferir." },
     { "name": "Britânia BCL05FI", "why": "Aparece no topo de algumas listas de 2026, mas a capacidade útil do reservatório é de 3,2 litros, segundo lojas e o AnalisaMelhor, e não achamos teste independente. Com tanque desse tamanho, sofre do mesmo limite do Mondial CL-03." },
     { "name": "Electrolux CL07F", "why": "O AnalisaMelhor o descreve como silencioso, com cerca de 8 horas de umidificação, mas com fluxo de ar suave demais para cômodos grandes e filtro trabalhoso de limpar. O reservatório é de 6,6 litros segundo o mesmo site, e não encontramos preço atual." },
       { "name": "Oster OCLI300 (5,3 litros)", "why": "O AnalisaMelhor informa 80 W e autonomia estimada de 7 a 8 horas, e avisa que o modelo vendido como OCLI300 corresponde ao OCLI100 da marca. Faltaram nota de clientes e preço que pudéssemos confirmar, por isso fica como opção a observar." },
@@ -334,46 +350,51 @@
   "upcoming": [
     "Teste prático da equipe planejado para o verão de 2027: ruído com decibelímetro, umidade do cômodo medida com higrômetro antes e depois do uso e consumo na tomada medidora, com os três modelos indicados.",
     "Vamos procurar o Ventisol Nobille CLM10 e o Mondial Fresh Air CL-07L nas lojas ao longo de janeiro e reavaliar se entram no guia.",
-    "Pretendemos confirmar na página oficial do Reclame Aqui a nota da Midea e atualizar o quadro de reputação.",
+    "A nota da Midea no Reclame Aqui foi lida em resultado de busca; vamos reconferir na página oficial e atualizar o quadro de reputação.",
     "Os preços costumam subir nas ondas de calor de janeiro e fevereiro; a faixa de cada modelo será revista."
   ],
   "sources": [
-    { "label": "Canaltech: review do Mondial Fresh Air CL-03", "url": "https://canaltech.com.br/climatizadores/analise/review-mondial-fresh-air-cl-03-climatizador-simples-com-visual-moderno/", "asOf": "2026-12-22" },
-    { "label": "Canaltech: review do Britânia BCL01F", "url": "https://canaltech.com.br/climatizadores/analise/review-britania-bcl01f-climatizador-basico-com-controle-remoto/", "asOf": "2026-12-22" },
-    { "label": "Canaltech: review do Ventisol Nobille CLM10", "url": "https://canaltech.com.br/climatizadores/analise/review-ventisol-nobille-clm10-boa-vazao-e-timer-decente/", "asOf": "2026-12-22" },
-    { "label": "AnalisaMelhor: melhor climatizador de ar para quarto (2026)", "url": "https://analisamelhor.com.br/melhor-climatizador-de-ar-para-quarto", "asOf": "2026-12-22" },
-    { "label": "AnalisaMelhor: análise do Midea Liva AKAF1 (ficha com 60 W, 370 m³/h e volume útil)", "url": "https://analisamelhor.com.br/revisao-midea-liva-frio-akaf1-branco-127-v-60-w-reservatorio-nominal-de-7-l", "asOf": "2026-12-22" },
-    { "label": "AnalisaMelhor: análise do Mondial Fresh Air CL-03", "url": "https://analisamelhor.com.br/revisao-climatizador-de-ar-mondial-fresh-air-cl-03-frio-32-litros", "asOf": "2026-12-22" },
-    { "label": "Buscapé: análise de ficha técnica do Midea AKAF", "url": "https://www.buscape.com.br/climatizador-ar/conteudo/climatizador-midea-akaf-analise-de-ficha-tecnica", "asOf": "2026-12-22" },
-    { "label": "Mercado Livre: página do Midea AKAF1 (nota e opiniões)", "url": "https://www.mercadolivre.com.br/p/MLB15458887", "asOf": "2026-12-22" },
-    { "label": "Magalu: busca do Midea AKAF 220 V (nota, avaliações e preço)", "url": "https://m.magazineluiza.com.br/busca/midea+akaf+220v", "asOf": "2026-12-22" },
+    { "label": "Canaltech: review do Mondial Fresh Air CL-03", "url": "https://canaltech.com.br/climatizadores/analise/review-mondial-fresh-air-cl-03-climatizador-simples-com-visual-moderno/", "asOf": "2026-12-30" },
+    { "label": "Canaltech: review do Britânia BCL01F", "url": "https://canaltech.com.br/climatizadores/analise/review-britania-bcl01f-climatizador-basico-com-controle-remoto/", "asOf": "2026-12-30" },
+    { "label": "Canaltech: review do Ventisol Nobille CLM10", "url": "https://canaltech.com.br/climatizadores/analise/review-ventisol-nobille-clm10-boa-vazao-e-timer-decente/", "asOf": "2026-12-30" },
+    { "label": "AnalisaMelhor: melhor climatizador de ar para quarto (2026)", "url": "https://analisamelhor.com.br/melhor-climatizador-de-ar-para-quarto", "asOf": "2026-12-30" },
+    { "label": "AnalisaMelhor: análise do Midea Liva AKAF1 (ficha com 60 W, 370 m³/h e volume útil)", "url": "https://analisamelhor.com.br/revisao-midea-liva-frio-akaf1-branco-127-v-60-w-reservatorio-nominal-de-7-l", "asOf": "2026-12-30" },
+    { "label": "AnalisaMelhor: análise do Mondial Fresh Air CL-03", "url": "https://analisamelhor.com.br/revisao-climatizador-de-ar-mondial-fresh-air-cl-03-frio-32-litros", "asOf": "2026-12-30" },
+    { "label": "Buscapé: análise de ficha técnica do Midea AKAF", "url": "https://www.buscape.com.br/climatizador-ar/conteudo/climatizador-midea-akaf-analise-de-ficha-tecnica", "asOf": "2026-12-30" },
+    { "label": "Mercado Livre: página do Midea AKAF1 (nota e opiniões)", "url": "https://www.mercadolivre.com.br/p/MLB15458887", "asOf": "2026-12-30" },
+    { "label": "Magalu: página do Midea AKAF1 (nota, avaliações e preço)", "url": "https://www.magazineluiza.com.br/climatizador-de-ar-midea-frio-umidificador-3-velocidades-akaf1/p/020489000/ar/arcl/", "asOf": "2026-12-30" },
     { "label": "Magalu: página do Ventisol CLIN16 (nota e avaliações)", "url": "https://www.magazineluiza.com.br/climatizador-ar-frio-portatil-umidificador-16-litros-220v-ventisol/p/bf700bfh5e/ar/arcl/", "asOf": "2026-12-22" },
-    { "label": "Ponto Frio: ficha do Ventisol CLIN16-02 (130 W, 1.100 m³/h, 10 a 20 m²)", "url": "https://www.pontofrio.com.br/climatizador-ventisol-clin16-02-branco-cinza-220v/p/1582871679", "asOf": "2026-12-22" },
-    { "label": "Midea: página oficial do climatizador de ar frio (preço)", "url": "https://www.midea.com.br/climatizador-de-ar-frio-midea-branco/p", "asOf": "2026-12-22" },
-    { "label": "Casas Bahia: Midea AKAF1 (preço, reservatório de 4,5 L e garantia)", "url": "https://www.casasbahia.com.br/climatizador-de-ar-frio-midea-branco-akaf1-127v/p/1576052210", "asOf": "2026-12-22" },
-    { "label": "Kabum: Midea AKAF1 (vazão e garantia)", "url": "https://www.kabum.com.br/produto/267343/climatizador-de-ar-frio-midea-branco-akaf1-127v", "asOf": "2026-12-22" },
-    { "label": "Kabum: Ventisol CLIN16 127 V (funções e garantia)", "url": "https://www.kabum.com.br/produto/503127/climatizador-ventisol-clin16-130w-c-regulagem-bidirecional-c-oscilacao-vertical-e-horizontal-127v", "asOf": "2026-12-22" },
+    { "label": "Ponto Frio: ficha do Ventisol CLIN16-02 (130 W, 1.100 m³/h, 10 a 20 m²)", "url": "https://www.pontofrio.com.br/climatizador-ventisol-clin16-02-branco-cinza-220v/p/1582871679", "asOf": "2026-12-30" },
+    { "label": "Midea: página oficial do climatizador de ar frio (preço)", "url": "https://www.midea.com.br/climatizador-de-ar-frio-midea-branco/p", "asOf": "2026-12-30" },
+    { "label": "Casas Bahia: Midea AKAF1 (preço, reservatório de 4,5 L e garantia)", "url": "https://www.casasbahia.com.br/climatizador-de-ar-frio-midea-branco-akaf1-127v/p/1576052210", "asOf": "2026-12-30" },
+    { "label": "Kabum: Midea AKAF1 (vazão e garantia)", "url": "https://www.kabum.com.br/produto/267343/climatizador-de-ar-frio-midea-branco-akaf1-127v", "asOf": "2026-12-30" },
+    { "label": "Kabum: Ventisol CLIN16 127 V (funções e garantia)", "url": "https://www.kabum.com.br/produto/503127/climatizador-ventisol-clin16-130w-c-regulagem-bidirecional-c-oscilacao-vertical-e-horizontal-127v", "asOf": "2026-12-30" },
+    { "label": "Casas Bahia: Ventisol CLIN16 110 V (preço)", "url": "https://www.casasbahia.com.br/climatizador-ventisol-16-litros-130w-110v/p/1580593016", "asOf": "2026-12-30" },
+    { "label": "Casas Bahia: Ventisol 16 litros 220 V (preço)", "url": "https://www.casasbahia.com.br/climatizador-ar-frio-portatil-ventisol-16l-umidificador-130w-220v/p/1581569583", "asOf": "2026-12-30" },
+    { "label": "Kabum: Ventisol 16 litros 127 V, outro anúncio (preço)", "url": "https://www.kabum.com.br/produto/1022938/climatizador-de-ar-ventisol-16-litros-130w-127v", "asOf": "2026-12-30" },
     { "label": "Loja do Mecânico: Ventisol CLIN16 (avaliações)", "url": "https://www.lojadomecanico.com.br/produto/597371/49/554/climatizador-de-ar-clin16-16-litros-branco-e-cinza-130w-220v-ventisol-15664", "asOf": "2026-12-22" },
     { "label": "Casas Bahia: Mondial Fresh Air CL-07L (ficha e preço)", "url": "https://www.casasbahia.com.br/climatizador-mondial-fresh-air-7l-90w-cl-7l-branco-220v/p/1580736336", "asOf": "2026-12-22" },
     { "label": "AnalisaMelhor: análise do Britânia BCL05FI", "url": "https://analisamelhor.com.br/revisao-climatizador-de-ar-britania-frio-com-ionizador-bcl05fi", "asOf": "2026-12-22" },
     { "label": "AnalisaMelhor: análise do Electrolux CL07F", "url": "https://analisamelhor.com.br/revisao-climatizador-de-ar-electrolux-frio-resfriar-com-controle-remoto-cl07f", "asOf": "2026-12-22" },
     { "label": "AnalisaMelhor: análise do Oster OCLI300", "url": "https://analisamelhor.com.br/revisao-climatizador-de-ar-oster-ocli300-3-em-1-frio-53-litros-brancopreto", "asOf": "2026-12-22" },
     { "label": "AnalisaMelhor: análise do WAP Air Fresh 4 em 1", "url": "https://analisamelhor.com.br/revisao-wap-air-fresh-4-em-1-frio-3-litros-110v127v", "asOf": "2026-12-22" },
-    { "label": "Casa dos Eletrodomésticos: temperatura mínima que um climatizador atinge", "url": "https://www.casadoseletrodomesticos.com.br/qual-e-a-temperatura-minima-que-um-climatizador-de-ar-consegue-atingir", "asOf": "2026-12-22" },
+    { "label": "Casa dos Eletrodomésticos: temperatura mínima que um climatizador atinge", "url": "https://www.casadoseletrodomesticos.com.br/qual-e-a-temperatura-minima-que-um-climatizador-de-ar-consegue-atingir", "asOf": "2026-12-30" },
     { "label": "Buscapé: ficha do ventilador Arno VB40 de 40 cm (126 W)", "url": "https://www.buscape.com.br/ventilador-circulador/ventilador-de-mesa-arno-xtreme-force-breeze-vb40-40-cm-6-pas-3-velocidades", "asOf": "2026-12-22" },
     { "label": "Casas Bahia: ventilador Britânia BVT400 de 40 cm (150 W)", "url": "https://www.casasbahia.com.br/ventilador-de-mesa-britania-maxx-force-bvt400-40cm-3-velocidades-6-pas-preto/p/55064125", "asOf": "2026-12-22" },
-    { "label": "Fast Shop: Mondial Fresh Air CL-03 (preço)", "url": "https://site.fastshop.com.br/climatizador-mondial-fresh-air-cl-03-branco-preto-127v-162310/p", "asOf": "2026-12-22" },
-    { "label": "Reclame Aqui: Ventisol", "url": "https://www.reclameaqui.com.br/empresa/ventisol/lista-reclamacoes/", "asOf": "2026-12-22" },
-    { "label": "Reclame Aqui: Mondial Eletrodomésticos", "url": "https://www.reclameaqui.com.br/empresa/mondial-eletrodomestico", "asOf": "2026-12-22" },
-    { "label": "Casa dos Eletrodomésticos: climatizador evaporativo em cidade úmida", "url": "https://www.casadoseletrodomesticos.com.br/climatizador-evaporativo-funciona-em-cidade-umida-como-sao-paulo", "asOf": "2026-12-22" },
+    { "label": "Fast Shop: Mondial Fresh Air CL-03 (preço)", "url": "https://site.fastshop.com.br/climatizador-mondial-fresh-air-cl-03-branco-preto-127v-162310/p", "asOf": "2026-12-30" },
+    { "label": "Fast Shop: Mondial CL-03, segundo anúncio (preço cheio e garantia)", "url": "https://site.fastshop.com.br/climatizador-mondial-fresh-air-cl-03-64521-68026/p", "asOf": "2026-12-30" },
+    { "label": "Reclame Aqui: Ventisol", "url": "https://www.reclameaqui.com.br/empresa/ventisol/", "asOf": "2026-12-30" },
+    { "label": "Reclame Aqui: Mondial Eletrodomésticos", "url": "https://www.reclameaqui.com.br/empresa/mondial-eletrodomestico", "asOf": "2026-12-30" },
+    { "label": "Reclame Aqui: Midea do Brasil", "url": "https://www.reclameaqui.com.br/empresa/midea/", "asOf": "2026-12-30" },
+    { "label": "Casa dos Eletrodomésticos: climatizador evaporativo em cidade úmida", "url": "https://www.casadoseletrodomesticos.com.br/climatizador-evaporativo-funciona-em-cidade-umida-como-sao-paulo", "asOf": "2026-12-30" },
     { "label": "Casa dos Eletrodomésticos: como limpar o reservatório do climatizador", "url": "https://www.casadoseletrodomesticos.com.br/como-limpar-o-reservatorio-de-agua-do-climatizador-para-evitar-mofo", "asOf": "2026-12-22" },
-    { "label": "Embrapa: resfriamento evaporativo (Documentos 59)", "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/437183/1/doc59.pdf", "asOf": "2026-12-22" },
-    { "label": "Universidade de Brasília: dissertação de 2017 sobre resfriamento evaporativo (potencial no Centro-Oeste e no Nordeste)", "url": "https://repositorio.unb.br/bitstream/10482/31082/1/2017_Jo%c3%a3oMarcelloPereira.pdf", "asOf": "2026-12-22" },
-    { "label": "Abrava: artigo técnico sobre resfriamento evaporativo", "url": "https://abrava.com.br/wp-content/uploads/2025/04/DN-Ventilacao-Artigo-Resfriamento-Evaporativo-R04.pdf", "asOf": "2026-12-22" },
+    { "label": "Embrapa: resfriamento evaporativo (Documentos 59)", "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/437183/1/doc59.pdf", "asOf": "2026-12-30" },
+    { "label": "Universidade de Brasília: dissertação de 2017 sobre resfriamento evaporativo (potencial no Centro-Oeste e no Nordeste)", "url": "https://repositorio.unb.br/bitstream/10482/31082/1/2017_Jo%c3%a3oMarcelloPereira.pdf", "asOf": "2026-12-30" },
+    { "label": "Abrava: artigo técnico sobre resfriamento evaporativo", "url": "https://abrava.com.br/wp-content/uploads/2025/04/DN-Ventilacao-Artigo-Resfriamento-Evaporativo-R04.pdf", "asOf": "2026-12-30" },
     { "label": "Magalu, Blog da Lu: como funciona o climatizador e quando usar", "url": "https://www.magazineluiza.com.br/blog-da-lu/c/ar/arar/climatizador-saiba-como-usar/5027/", "asOf": "2026-12-22" },
     { "label": "WebArCondicionado: climatizador funciona?", "url": "https://webarcondicionado.com.br/climatizador-funciona", "asOf": "2026-12-22" },
     { "label": "UAI: estimativa de potência de split de 9.000 BTUs", "url": "https://www.uai.com.br/?p=183404", "asOf": "2026-12-22" },
-    { "label": "Inmetro: perguntas frequentes sobre regulamentação de ventiladores", "url": "https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/avaliacao-da-conformidade/ventiladores-de-mesa/ventiladores-estao-regulamentados-pelo-inmetro", "asOf": "2026-12-22" }
+    { "label": "Inmetro: perguntas frequentes sobre regulamentação de ventiladores", "url": "https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/avaliacao-da-conformidade/ventiladores-de-mesa/ventiladores-estao-regulamentados-pelo-inmetro", "asOf": "2026-12-30" }
   ],
   "keywords": [
     "climatizador vale a pena",
@@ -386,5 +407,11 @@
     "Ventisol CLIN16 é bom",
     "quanto gasta um climatizador",
     "climatizador precisa de janela aberta"
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "note": "Revisão de dados feita por resultados de busca, sem abrir as páginas; as capturas não trazem data. As três escolhas seguem à venda e os papéis não mudaram. Midea Liva: fixamos a nota do Mercado Livre na menor captura da página (4,7 em 1.075 opiniões; outras mostravam 4,7 em 2.304 e 4,8 em 4.901), trocamos a busca do Magalu pela página do AKAF1 (4,6 em 1.075 avaliações), refizemos a faixa de preço (de R$ 521,55 a R$ 589 para R$ 429 a R$ 609), incluímos a loja da Midea entre as ofertas e registramos a reputação da Midea do Brasil no Reclame Aqui (5,4/10, Ruim, de junho a novembro de 2026). Mondial CL-03: nota no Reclame Aqui corrigida de 9,4 para 9,3 (maio a outubro de 2026), garantia de 12 meses preenchida, faixa de preço refeita (de R$ 429,90 a R$ 599,90 para R$ 368,91 a R$ 599,90) com aviso de que ela se sobrepõe à do Midea e de falta de estoque na Americanas e na Telhanorte, e links de busca do Mercado Livre e do Magalu trocados por páginas de produto. Ventisol CLIN16: incluímos faixa de preço (R$ 384,15 a R$ 579,90 nas versões de 110 V e 127 V), atualizamos a nota no Reclame Aqui de 8,8 para 9,0 (junho a novembro de 2026), ajustamos o texto da garantia e marcamos que a nota do Magalu (4,5 em 2.124) é de 22/12/2026, porque não foi revista. O total de avaliações consideradas caiu de 7.931 para 4.274 e o de fontes subiu de 36 para 41."
+    }
   ]
 }
